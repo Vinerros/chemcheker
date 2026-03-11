@@ -94,3 +94,29 @@ Generated React Query hooks and fetch client from the OpenAPI spec (e.g. `useHea
 ### `scripts` (`@workspace/scripts`)
 
 Utility scripts package. Each script is a `.ts` file in `src/` with a corresponding npm script in `package.json`. Run scripts via `pnpm --filter @workspace/scripts run <script>`. Scripts can import any workspace package (e.g., `@workspace/db`) by adding it as a dependency in `scripts/package.json`.
+
+### `artifacts/chem-checker` (`@workspace/chem-checker`)
+
+React + Vite web app for automated analytical chemistry lab report checking. Served at `/`.
+
+- Upload page: file upload (docx/pdf) or paste raw text, triggers checking, shows results
+- Reference DB page: searchable table of all 30 substances in the database
+- Calls `/api/reports/check` (file upload) and `/api/reports/check-text` (text input)
+
+### Chemistry Checker Backend
+
+The report checking logic is implemented in Python (`artifacts/api-server/src/python/checker.py`):
+- **Parsing**: `python-docx` for DOCX, `PyMuPDF` for PDF, plain text fallback
+- **Reference DB**: `reference_db.json` with 30 substances (formulas, melting points, colors, molar masses)
+- **Reference check**: Compares extracted melting points/colors vs database values
+- **Equation check**: Parses and counts atoms on both sides of reaction arrows
+- **Calculation check**: Verifies arithmetic in C=n/V style expressions using sympy
+- **Originality**: Cosine similarity vs template report fragments
+
+Node.js routes in `artifacts/api-server/src/routes/`:
+- `reports.ts`: POST `/api/reports/check` (file upload via multer), POST `/api/reports/check-text`
+- `reference.ts`: GET `/api/reference/substances`
+
+Python packages used: `python-docx`, `PyMuPDF`, `sympy`, `scikit-learn`, `numpy`, `reportlab`
+
+Test reports: `artifacts/api-server/src/python/test_reports/` (2 sample reports)

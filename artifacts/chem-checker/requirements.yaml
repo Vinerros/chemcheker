@@ -1,0 +1,15 @@
+packages:
+  "framer-motion": "Smooth entry animations for results and loading states"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility for merging tailwind classes without style conflicts"
+  "date-fns": "For formatting timestamps on reports"
+
+images:
+  - path: "artifacts/chem-checker/public/images/hero-bg.png"
+    description: "Abstract modern geometric background with subtle deep blue and cyan gradients, reminiscent of molecular structures or clean scientific grids, very light and professional"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using provided API hooks from @workspace/api-client-react
+  - File upload uses standard Blob/File object
+  - HTML download is handled client-side using Blob URLs

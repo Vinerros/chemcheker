@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Analytical Chemistry Report Checker"
+version = "1.0.0"
+id = "artifacts/chem-checker"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+localPort = 19996
+name = "web"
+paths = ["/"]
+
+[services.development]
+run = "pnpm --filter @workspace/chem-checker run dev"
+
+[services.env]
+PORT = "19996"
+BASE_PATH = "/"
+
+[services.production]
+build = ["pnpm", "--filter", "@workspace/chem-checker", "run", "build"]
+publicDir = "artifacts/chem-checker/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"

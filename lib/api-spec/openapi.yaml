@@ -1,15 +1,18 @@
 openapi: 3.1.0
 info:
-  # Do not change the title, if the title changes, the import paths will be broken
   title: Api
   version: 0.1.0
-  description: API specification
+  description: Analytical Chemistry Report Checker API
 servers:
   - url: /api
     description: Base API path
 tags:
   - name: health
     description: Health operations
+  - name: reports
+    description: Report checking operations
+  - name: reference
+    description: Reference data operations
 paths:
   /healthz:
     get:
@@ -24,6 +27,88 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/HealthStatus"
+
+  /reports/check:
+    post:
+      operationId: checkReport
+      tags: [reports]
+      summary: Check a lab report
+      description: Upload and analyze a lab report file (docx or pdf)
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              type: object
+              properties:
+                file:
+                  type: string
+                  format: binary
+                  description: The report file (docx or pdf)
+              required:
+                - file
+      responses:
+        "200":
+          description: Report analysis results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ReportCheckResult"
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+        "500":
+          description: Server error
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /reports/check-text:
+    post:
+      operationId: checkReportText
+      tags: [reports]
+      summary: Check a report from raw text
+      description: Analyze a lab report provided as raw text
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CheckTextRequest"
+      responses:
+        "200":
+          description: Report analysis results
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ReportCheckResult"
+        "400":
+          description: Bad request
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/ErrorResponse"
+
+  /reference/substances:
+    get:
+      operationId: getReferenceSubstances
+      tags: [reference]
+      summary: Get reference substances database
+      description: Returns the built-in reference database of substances
+      responses:
+        "200":
+          description: List of reference substances
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Substance"
+
 components:
   schemas:
     HealthStatus:
@@ -34,3 +119,183 @@ components:
       required:
         - status
 
+    ErrorResponse:
+      type: object
+      properties:
+        error:
+          type: string
+      required:
+        - error
+
+    CheckTextRequest:
+      type: object
+      properties:
+        text:
+          type: string
+          description: Raw text content of the lab report
+        filename:
+          type: string
+          description: Optional filename for reference
+      required:
+        - text
+
+    Substance:
+      type: object
+      properties:
+        formula:
+          type: string
+          description: Chemical formula (e.g. NaCl)
+        name:
+          type: string
+          description: Common name of the substance
+        meltingPoint:
+          type: ["number", "null"]
+          description: Melting point in degrees Celsius
+        boilingPoint:
+          type: ["number", "null"]
+          description: Boiling point in degrees Celsius
+        color:
+          type: string
+          description: Appearance/color of the substance
+        molarMass:
+          type: number
+          description: Molar mass in g/mol
+        solubility:
+          type: ["string", "null"]
+          description: Solubility in water
+      required:
+        - formula
+        - name
+        - color
+        - molarMass
+
+    CheckIssue:
+      type: object
+      properties:
+        severity:
+          type: string
+          enum: [error, warning, ok]
+          description: Severity level of the issue
+        category:
+          type: string
+          enum: [reference_data, equation, calculation, originality, parsing]
+          description: Category of the check
+        message:
+          type: string
+          description: Human-readable message about the issue
+        detail:
+          type: ["string", "null"]
+          description: Additional detail or context
+        found:
+          type: ["string", "null"]
+          description: What was found in the report
+        expected:
+          type: ["string", "null"]
+          description: What was expected
+      required:
+        - severity
+        - category
+        - message
+
+    ExtractedData:
+      type: object
+      properties:
+        substances:
+          type: array
+          items:
+            type: object
+            properties:
+              name:
+                type: string
+              formula:
+                type: string
+              properties:
+                type: object
+                additionalProperties:
+                  type: string
+            required:
+              - name
+        equations:
+          type: array
+          items:
+            type: string
+        calculations:
+          type: array
+          items:
+            type: object
+            properties:
+              formula:
+                type: string
+              result:
+                type: string
+              context:
+                type: string
+            required:
+              - formula
+              - result
+        text:
+          type: string
+      required:
+        - substances
+        - equations
+        - calculations
+        - text
+
+    OriginalityResult:
+      type: object
+      properties:
+        score:
+          type: number
+          description: Originality score from 0 to 1 (1 = completely unique)
+        isOriginal:
+          type: boolean
+          description: Whether the text appears to be original
+        suspiciousFragments:
+          type: array
+          items:
+            type: string
+          description: Text fragments that matched templates
+      required:
+        - score
+        - isOriginal
+        - suspiciousFragments
+
+    ReportCheckResult:
+      type: object
+      properties:
+        filename:
+          type: string
+        extractedData:
+          $ref: "#/components/schemas/ExtractedData"
+        issues:
+          type: array
+          items:
+            $ref: "#/components/schemas/CheckIssue"
+        originality:
+          $ref: "#/components/schemas/OriginalityResult"
+        summary:
+          type: object
+          properties:
+            total:
+              type: integer
+            errors:
+              type: integer
+            warnings:
+              type: integer
+            passed:
+              type: integer
+          required:
+            - total
+            - errors
+            - warnings
+            - passed
+        htmlReport:
+          type: string
+          description: Full HTML report content
+      required:
+        - filename
+        - extractedData
+        - issues
+        - originality
+        - summary
+        - htmlReport

@@ -1,0 +1,313 @@
+{
+  "substances": [
+    {
+      "formula": "NaCl",
+      "name": "Хлорид натрия",
+      "name_en": "Sodium chloride",
+      "meltingPoint": 801,
+      "boilingPoint": 1413,
+      "color": "белый",
+      "molarMass": 58.44,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "CuSO4",
+      "name": "Сульфат меди(II) безводный",
+      "name_en": "Copper(II) sulfate anhydrous",
+      "meltingPoint": 200,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 159.6,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "CuSO4·5H2O",
+      "name": "Сульфат меди(II) пятиводный",
+      "name_en": "Copper(II) sulfate pentahydrate",
+      "meltingPoint": 110,
+      "boilingPoint": null,
+      "color": "синий",
+      "molarMass": 249.7,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "H2O",
+      "name": "Вода",
+      "name_en": "Water",
+      "meltingPoint": 0,
+      "boilingPoint": 100,
+      "color": "бесцветный",
+      "molarMass": 18.02,
+      "solubility": "растворитель"
+    },
+    {
+      "formula": "H2SO4",
+      "name": "Серная кислота",
+      "name_en": "Sulfuric acid",
+      "meltingPoint": 10.31,
+      "boilingPoint": 337,
+      "color": "бесцветный",
+      "molarMass": 98.08,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "HCl",
+      "name": "Хлороводородная кислота",
+      "name_en": "Hydrochloric acid",
+      "meltingPoint": -114.22,
+      "boilingPoint": -85.05,
+      "color": "бесцветный",
+      "molarMass": 36.46,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "NaOH",
+      "name": "Гидроксид натрия",
+      "name_en": "Sodium hydroxide",
+      "meltingPoint": 318,
+      "boilingPoint": 1388,
+      "color": "белый",
+      "molarMass": 40.0,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "KOH",
+      "name": "Гидроксид калия",
+      "name_en": "Potassium hydroxide",
+      "meltingPoint": 360,
+      "boilingPoint": 1327,
+      "color": "белый",
+      "molarMass": 56.1,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "Ca(OH)2",
+      "name": "Гидроксид кальция",
+      "name_en": "Calcium hydroxide",
+      "meltingPoint": 580,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 74.09,
+      "solubility": "малорастворим"
+    },
+    {
+      "formula": "CaCO3",
+      "name": "Карбонат кальция",
+      "name_en": "Calcium carbonate",
+      "meltingPoint": 825,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 100.09,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "Na2CO3",
+      "name": "Карбонат натрия",
+      "name_en": "Sodium carbonate",
+      "meltingPoint": 851,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 105.99,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "KCl",
+      "name": "Хлорид калия",
+      "name_en": "Potassium chloride",
+      "meltingPoint": 770,
+      "boilingPoint": 1420,
+      "color": "белый",
+      "molarMass": 74.55,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "AgNO3",
+      "name": "Нитрат серебра",
+      "name_en": "Silver nitrate",
+      "meltingPoint": 212,
+      "boilingPoint": 444,
+      "color": "белый",
+      "molarMass": 169.87,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "BaCl2",
+      "name": "Хлорид бария",
+      "name_en": "Barium chloride",
+      "meltingPoint": 962,
+      "boilingPoint": 1560,
+      "color": "белый",
+      "molarMass": 208.23,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "BaSO4",
+      "name": "Сульфат бария",
+      "name_en": "Barium sulfate",
+      "meltingPoint": 1580,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 233.39,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "Fe2O3",
+      "name": "Оксид железа(III)",
+      "name_en": "Iron(III) oxide",
+      "meltingPoint": 1565,
+      "boilingPoint": null,
+      "color": "красно-коричневый",
+      "molarMass": 159.69,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "FeO",
+      "name": "Оксид железа(II)",
+      "name_en": "Iron(II) oxide",
+      "meltingPoint": 1377,
+      "boilingPoint": null,
+      "color": "чёрный",
+      "molarMass": 71.85,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "Al2O3",
+      "name": "Оксид алюминия",
+      "name_en": "Aluminum oxide",
+      "meltingPoint": 2072,
+      "boilingPoint": 2977,
+      "color": "белый",
+      "molarMass": 101.96,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "MgO",
+      "name": "Оксид магния",
+      "name_en": "Magnesium oxide",
+      "meltingPoint": 2852,
+      "boilingPoint": 3600,
+      "color": "белый",
+      "molarMass": 40.3,
+      "solubility": "малорастворим"
+    },
+    {
+      "formula": "ZnO",
+      "name": "Оксид цинка",
+      "name_en": "Zinc oxide",
+      "meltingPoint": 1975,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 81.38,
+      "solubility": "нерастворим"
+    },
+    {
+      "formula": "ZnSO4",
+      "name": "Сульфат цинка",
+      "name_en": "Zinc sulfate",
+      "meltingPoint": 680,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 161.45,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "Pb(NO3)2",
+      "name": "Нитрат свинца(II)",
+      "name_en": "Lead(II) nitrate",
+      "meltingPoint": 470,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 331.2,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "FeCl3",
+      "name": "Хлорид железа(III)",
+      "name_en": "Iron(III) chloride",
+      "meltingPoint": 306,
+      "boilingPoint": 315,
+      "color": "коричнево-жёлтый",
+      "molarMass": 162.2,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "HNO3",
+      "name": "Азотная кислота",
+      "name_en": "Nitric acid",
+      "meltingPoint": -42,
+      "boilingPoint": 121,
+      "color": "бесцветный",
+      "molarMass": 63.01,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "NH3",
+      "name": "Аммиак",
+      "name_en": "Ammonia",
+      "meltingPoint": -77.73,
+      "boilingPoint": -33.35,
+      "color": "бесцветный",
+      "molarMass": 17.03,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "NH4Cl",
+      "name": "Хлорид аммония",
+      "name_en": "Ammonium chloride",
+      "meltingPoint": 338,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 53.49,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "K2SO4",
+      "name": "Сульфат калия",
+      "name_en": "Potassium sulfate",
+      "meltingPoint": 1069,
+      "boilingPoint": 1689,
+      "color": "белый",
+      "molarMass": 174.26,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "CuCl2",
+      "name": "Хлорид меди(II)",
+      "name_en": "Copper(II) chloride",
+      "meltingPoint": 498,
+      "boilingPoint": 993,
+      "color": "жёлто-коричневый",
+      "molarMass": 134.45,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "Na2SO4",
+      "name": "Сульфат натрия",
+      "name_en": "Sodium sulfate",
+      "meltingPoint": 884,
+      "boilingPoint": null,
+      "color": "белый",
+      "molarMass": 142.04,
+      "solubility": "растворим"
+    },
+    {
+      "formula": "KMnO4",
+      "name": "Перманганат калия",
+      "name_en": "Potassium permanganate",
+      "meltingPoint": 240,
+      "boilingPoint": null,
+      "color": "тёмно-фиолетовый",
+      "molarMass": 158.04,
+      "solubility": "растворим"
+    }
+  ],
+  "template_reports": [
+    "В данной лабораторной работе была проведена качественная реакция на ионы",
+    "Цель работы: определить состав вещества методом качественного анализа",
+    "Приборы и реактивы: пробирки, воронка, фильтровальная бумага",
+    "В ходе работы были проведены следующие реакции",
+    "Вывод: в ходе лабораторной работы было установлено",
+    "Ход работы: сначала приготовили раствор, затем добавили реактив",
+    "Результаты опыта показали, что реакция прошла с образованием осадка"
+  ]
+}
