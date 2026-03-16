@@ -5,7 +5,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const router: IRouter = Router();
-const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 20 * 1024 * 1024 } });
+const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 50 * 1024 * 1024 } });
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -47,10 +47,10 @@ router.post("/reports/check", upload.single("file"), async (req: Request, res: R
     return;
   }
 
-  const allowedExt = [".docx", ".pdf", ".txt"];
+  const allowedExt = [".docx", ".pdf", ".txt", ".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".tif", ".webp", ".gif"];
   const ext = path.extname(req.file.originalname).toLowerCase();
   if (!allowedExt.includes(ext)) {
-    res.status(400).json({ error: `Unsupported file format: ${ext}. Use .docx, .pdf, or .txt` });
+    res.status(400).json({ error: `Unsupported file format: ${ext}. Use .docx, .pdf, .txt, or an image file (.jpg, .png, .bmp, etc.)` });
     return;
   }
 

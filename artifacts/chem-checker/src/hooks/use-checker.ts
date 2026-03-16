@@ -2,7 +2,7 @@ import { useState, useCallback } from "react";
 import { useCheckReport, useCheckReportText } from "@workspace/api-client-react";
 import { useToast } from "@/hooks/use-toast";
 
-export type CheckerMode = "file" | "text";
+export type CheckerMode = "file" | "text" | "photo";
 
 export function useChecker() {
   const { toast } = useToast();
@@ -25,7 +25,7 @@ export function useChecker() {
   }, [checkReportMutation, checkTextMutation]);
 
   const handleSubmit = useCallback(async () => {
-    if (mode === "file") {
+    if (mode === "file" || mode === "photo") {
       if (!file) {
         toast({ title: "No file selected", description: "Please select a file to analyze.", variant: "destructive" });
         return;

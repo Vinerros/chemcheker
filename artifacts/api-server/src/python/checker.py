@@ -48,11 +48,149 @@ def extract_text_from_pdf(file_bytes):
         doc = fitz.open(stream=file_bytes, filetype="pdf")
         pages = []
         for page in doc:
-            pages.append(page.get_text())
+            text = page.get_text()
+            # If page has almost no text, try OCR on the rendered page image
+            if len(text.strip()) < 50:
+                pix = page.get_pixmap(dpi=200)
+                img_bytes = pix.tobytes("png")
+                ocr_text = extract_text_from_image(img_bytes, lang="rus+eng")
+                if ocr_text:
+                    text = ocr_text
+            pages.append(text)
         doc.close()
         return "\n".join(pages)
     except Exception as e:
         return f"[PDF parse error: {e}]"
+
+# IMAGE EXTENSIONS
+IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".tif", ".webp", ".gif"}
+
+def preprocess_image_for_ocr(img_array):
+    """
+    Apply preprocessing to improve OCR accuracy, especially for handwritten text.
+    Steps: grayscale → denoise → adaptive threshold → deskew.
+    """
+    import cv2
+    import numpy as np
+
+    # Convert to grayscale
+    if len(img_array.shape) == 3:
+        gray = cv2.cvtColor(img_array, cv2.COLOR_BGR2GRAY)
+    else:
+        gray = img_array
+
+    # Upscale if image is small (helps OCR on low-res photos)
+    h, w = gray.shape
+    if max(h, w) < 1000:
+        scale = 1500 / max(h, w)
+        gray = cv2.resize(gray, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
+
+    # Denoise
+    gray = cv2.fastNlMeansDenoising(gray, h=10, templateWindowSize=7, searchWindowSize=21)
+
+    # Adaptive thresholding works well for uneven lighting in photos
+    thresh = cv2.adaptiveThreshold(
+        gray, 255,
+        cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
+        cv2.THRESH_BINARY,
+        31, 10
+    )
+
+    # Deskew: find angle and rotate
+    coords = np.column_stack(np.where(thresh < 128))  # dark pixels
+    if len(coords) > 100:
+        angle = cv2.minAreaRect(coords)[-1]
+        if angle < -45:
+            angle = -(90 + angle)
+        else:
+            angle = -angle
+        if abs(angle) < 15:  # only rotate if tilt is reasonable
+            center = (thresh.shape[1] // 2, thresh.shape[0] // 2)
+            M = cv2.getRotationMatrix2D(center, angle, 1.0)
+            thresh = cv2.warpAffine(thresh, M, (thresh.shape[1], thresh.shape[0]),
+                                    flags=cv2.INTER_CUBIC,
+                                    borderMode=cv2.BORDER_REPLICATE)
+
+    return thresh
+
+def extract_text_from_image(image_bytes, lang="rus+eng"):
+    """
+    Extract text from an image using Tesseract OCR.
+    Preprocesses the image for better handwriting recognition.
+    Returns the extracted text string.
+    """
+    try:
+        import pytesseract
+        import numpy as np
+        import cv2
+        from PIL import Image
+
+        # Decode image bytes
+        nparr = np.frombuffer(image_bytes, np.uint8)
+        img = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
+
+        if img is None:
+            # Try via PIL if cv2 fails (e.g. webp, gif)
+            pil_img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
+            img = np.array(pil_img)
+            img = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
+
+        # Preprocess for better OCR
+        processed = preprocess_image_for_ocr(img)
+
+        # Tesseract config: PSM 3 = fully automatic page segmentation
+        # PSM 6 works better for single uniform block of text (like handwriting)
+        custom_config = r'--oem 3 --psm 3'
+
+        # Run OCR on preprocessed image
+        pil_processed = Image.fromarray(processed)
+        text = pytesseract.image_to_string(pil_processed, lang=lang, config=custom_config)
+
+        # Also try with original grayscale if preprocessed result is poor
+        if len(text.strip()) < 20:
+            gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+            pil_gray = Image.fromarray(gray)
+            text2 = pytesseract.image_to_string(pil_gray, lang=lang, config=custom_config)
+            if len(text2.strip()) > len(text.strip()):
+                text = text2
+
+        return clean_ocr_text(text.strip())
+
+    except Exception as e:
+        return f"[OCR error: {e}]"
+
+def clean_ocr_text(text):
+    """
+    Clean common Tesseract OCR errors in Russian/chemistry text.
+    Fixes Cyrillic/Latin confusion in chemical formulas.
+    """
+    if not text:
+        return text
+
+    # Common substitutions in mixed Russian+Latin OCR
+    # Chemical formula repair: Cyrillic letters misread in formulas
+    # Pattern: fix obvious formula-context mistakes
+    replacements = [
+        # Cyrillic С (looks like C) in what appears to be formulas
+        # We do this context-aware: only fix in obvious formula runs
+        (r'AgNQ(\d)', r'AgNO\1'),     # AgNQ3 → AgNO3
+        (r'N[aA]C[lL1]', 'NaCl'),      # NaCL, NacL → NaCl
+        (r'CuS[O0]4', 'CuSO4'),        # CuS04 → CuSO4
+        (r'H2S[O0]4', 'H2SO4'),        # H2S04 → H2SO4
+        (r'Na[O0]H', 'NaOH'),          # Na0H → NaOH
+        (r'([A-Za-z])([О0])([A-Za-z\d])', r'\g<1>O\3'),  # Cyrillic О in formulas
+        # Fix arrows
+        (r'->', '→'),
+        (r'—>', '→'),
+    ]
+
+    for pattern, replacement in replacements:
+        text = re.sub(pattern, replacement, text)
+
+    # Remove spurious isolated characters that Tesseract hallucinates (e.g. single 'x', 'X')
+    text = re.sub(r'(?<!\S)X(?!\S)', '', text)
+
+    return text
 
 def parse_document(file_bytes, filename):
     """Parse a document and return its text content."""
@@ -61,6 +199,8 @@ def parse_document(file_bytes, filename):
         return extract_text_from_docx(file_bytes)
     elif ext == ".pdf":
         return extract_text_from_pdf(file_bytes)
+    elif ext in IMAGE_EXTENSIONS:
+        return extract_text_from_image(file_bytes)
     else:
         try:
             return file_bytes.decode("utf-8", errors="replace")
