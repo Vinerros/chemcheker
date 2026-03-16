@@ -65,59 +65,27 @@ def extract_text_from_pdf(file_bytes):
 # IMAGE EXTENSIONS
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tiff", ".tif", ".webp", ".gif"}
 
-def preprocess_image_for_ocr(img_array):
-    """
-    Apply preprocessing to improve OCR accuracy, especially for handwritten text.
-    Steps: grayscale → denoise → adaptive threshold → deskew.
-    """
+TARGET_OCR_LONG_SIDE = 1800  # px — good balance of accuracy vs speed
+
+def _resize_for_ocr(gray_arr):
+    """Resize so the longest side is TARGET_OCR_LONG_SIDE px (upscale small, downsample large)."""
     import cv2
-    import numpy as np
+    h, w = gray_arr.shape
+    long = max(h, w)
+    if long == TARGET_OCR_LONG_SIDE:
+        return gray_arr
+    scale = TARGET_OCR_LONG_SIDE / long
+    interp = cv2.INTER_CUBIC if scale > 1 else cv2.INTER_AREA
+    return cv2.resize(gray_arr, None, fx=scale, fy=scale, interpolation=interp)
 
-    # Convert to grayscale
-    if len(img_array.shape) == 3:
-        gray = cv2.cvtColor(img_array, cv2.COLOR_BGR2GRAY)
-    else:
-        gray = img_array
-
-    # Upscale if image is small (helps OCR on low-res photos)
-    h, w = gray.shape
-    if max(h, w) < 1000:
-        scale = 1500 / max(h, w)
-        gray = cv2.resize(gray, None, fx=scale, fy=scale, interpolation=cv2.INTER_CUBIC)
-
-    # Denoise
-    gray = cv2.fastNlMeansDenoising(gray, h=10, templateWindowSize=7, searchWindowSize=21)
-
-    # Adaptive thresholding works well for uneven lighting in photos
-    thresh = cv2.adaptiveThreshold(
-        gray, 255,
-        cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
-        cv2.THRESH_BINARY,
-        31, 10
-    )
-
-    # Deskew: find angle and rotate
-    coords = np.column_stack(np.where(thresh < 128))  # dark pixels
-    if len(coords) > 100:
-        angle = cv2.minAreaRect(coords)[-1]
-        if angle < -45:
-            angle = -(90 + angle)
-        else:
-            angle = -angle
-        if abs(angle) < 15:  # only rotate if tilt is reasonable
-            center = (thresh.shape[1] // 2, thresh.shape[0] // 2)
-            M = cv2.getRotationMatrix2D(center, angle, 1.0)
-            thresh = cv2.warpAffine(thresh, M, (thresh.shape[1], thresh.shape[0]),
-                                    flags=cv2.INTER_CUBIC,
-                                    borderMode=cv2.BORDER_REPLICATE)
-
-    return thresh
+def _ocr_score(text):
+    """Count meaningful non-space characters — used to rank OCR results."""
+    return len(text.replace("\n", "").replace(" ", ""))
 
 def extract_text_from_image(image_bytes, lang="rus+eng"):
     """
-    Extract text from an image using Tesseract OCR.
-    Preprocesses the image for better handwriting recognition.
-    Returns the extracted text string.
+    Extract text using Tesseract OCR with 3 lightweight preprocessing variants.
+    Picks the variant that yields the most characters. Fast enough for web use.
     """
     try:
         import pytesseract
@@ -125,36 +93,73 @@ def extract_text_from_image(image_bytes, lang="rus+eng"):
         import cv2
         from PIL import Image
 
-        # Decode image bytes
+        # ── Decode ─────────────────────────────────────────────────────────
         nparr = np.frombuffer(image_bytes, np.uint8)
         img = cv2.imdecode(nparr, cv2.IMREAD_COLOR)
-
         if img is None:
-            # Try via PIL if cv2 fails (e.g. webp, gif)
             pil_img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
             img = np.array(pil_img)
             img = cv2.cvtColor(img, cv2.COLOR_RGB2BGR)
 
-        # Preprocess for better OCR
-        processed = preprocess_image_for_ocr(img)
+        # ── Prepare grayscale base ──────────────────────────────────────────
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) if len(img.shape) == 3 else img.copy()
+        gray = _resize_for_ocr(gray)
 
-        # Tesseract config: PSM 3 = fully automatic page segmentation
-        # PSM 6 works better for single uniform block of text (like handwriting)
-        custom_config = r'--oem 3 --psm 3'
+        # ── Build 3 variants ───────────────────────────────────────────────
+        variants = []
 
-        # Run OCR on preprocessed image
-        pil_processed = Image.fromarray(processed)
-        text = pytesseract.image_to_string(pil_processed, lang=lang, config=custom_config)
+        # V1: plain grayscale — works well for most printed text & good photos
+        variants.append(Image.fromarray(gray))
 
-        # Also try with original grayscale if preprocessed result is poor
-        if len(text.strip()) < 20:
-            gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
-            pil_gray = Image.fromarray(gray)
-            text2 = pytesseract.image_to_string(pil_gray, lang=lang, config=custom_config)
-            if len(text2.strip()) > len(text.strip()):
-                text = text2
+        # V2: CLAHE — fixes uneven phone-photo lighting
+        try:
+            clahe = cv2.createCLAHE(clipLimit=2.5, tileGridSize=(8, 8))
+            variants.append(Image.fromarray(clahe.apply(gray)))
+        except Exception:
+            pass
 
-        return clean_ocr_text(text.strip())
+        # V3: adaptive threshold — best for handwriting on white paper
+        try:
+            blurred = cv2.GaussianBlur(gray, (3, 3), 0)
+            thresh = cv2.adaptiveThreshold(
+                blurred, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C,
+                cv2.THRESH_BINARY, 51, 15
+            )
+            variants.append(Image.fromarray(thresh))
+        except Exception:
+            pass
+
+        # ── Run OCR: oem 1 (LSTM, fast) + PSM 3 (auto) on each variant ────
+        # oem 1 = LSTM only: ~2x faster than oem 3, generally better for
+        # mixed Cyrillic/Latin chemistry text.
+        cfg = "--oem 1 --psm 3"
+        best_text = ""
+        best_score = -1
+
+        for v in variants:
+            try:
+                t = pytesseract.image_to_string(v, lang=lang, config=cfg).strip()
+                sc = _ocr_score(t)
+                if sc > best_score:
+                    best_score = sc
+                    best_text = t
+            except Exception:
+                continue
+
+        # ── Fallback: PSM 6 (uniform block) if result is still poor ────────
+        if best_score < 60:
+            cfg6 = "--oem 1 --psm 6"
+            for v in variants[:2]:  # only top 2 to keep it fast
+                try:
+                    t = pytesseract.image_to_string(v, lang=lang, config=cfg6).strip()
+                    sc = _ocr_score(t)
+                    if sc > best_score:
+                        best_score = sc
+                        best_text = t
+                except Exception:
+                    continue
+
+        return clean_ocr_text(best_text)
 
     except Exception as e:
         return f"[OCR error: {e}]"
@@ -869,7 +874,7 @@ if __name__ == "__main__":
         text = input_data.get("text", "")
         filename = input_data.get("filename", "report.txt")
 
-    if text.startswith("[") and "parse error" in text:
+    if text.startswith("[") and ("parse error" in text or "OCR error" in text):
         result = {
             "filename": filename,
             "extractedData": {"substances": [], "equations": [], "calculations": [], "text": ""},

@@ -11,6 +11,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const CHECKER_SCRIPT = path.resolve(__dirname, "../python/checker.py");
 
+const CHECKER_TIMEOUT_MS = 120_000; // 2 minutes — OCR multi-strategy can take time
+
 function runChecker(input: object): Promise<object> {
   return new Promise((resolve, reject) => {
     const proc = spawn("python3", [CHECKER_SCRIPT], {
@@ -19,13 +21,25 @@ function runChecker(input: object): Promise<object> {
 
     let stdout = "";
     let stderr = "";
+    let settled = false;
+
+    const timer = setTimeout(() => {
+      if (!settled) {
+        settled = true;
+        proc.kill("SIGKILL");
+        reject(new Error("Checker timed out after 120 s"));
+      }
+    }, CHECKER_TIMEOUT_MS);
 
     proc.stdout.on("data", (d: Buffer) => { stdout += d.toString(); });
     proc.stderr.on("data", (d: Buffer) => { stderr += d.toString(); });
 
     proc.on("close", (code) => {
+      clearTimeout(timer);
+      if (settled) return;
+      settled = true;
       if (code !== 0) {
-        reject(new Error(`Python checker exited with code ${code}: ${stderr}`));
+        reject(new Error(`Python checker exited with code ${code}: ${stderr.slice(0, 500)}`));
         return;
       }
       try {
@@ -35,7 +49,11 @@ function runChecker(input: object): Promise<object> {
       }
     });
 
-    proc.on("error", (err) => reject(err));
+    proc.on("error", (err) => {
+      clearTimeout(timer);
+      if (!settled) { settled = true; reject(err); }
+    });
+
     proc.stdin.write(JSON.stringify(input));
     proc.stdin.end();
   });

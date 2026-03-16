@@ -3,7 +3,7 @@ import { type ReportCheckResult } from "@workspace/api-client-react";
 import { motion } from "framer-motion";
 import { 
   CheckCircle2, AlertTriangle, XCircle, FileText, 
-  Download, ArrowLeft, Beaker, Calculator, Quote
+  Download, ArrowLeft, Beaker, Calculator, Quote, ScanText
 } from "lucide-react";
 import { IssueCard } from "./IssueCard";
 import { cn } from "@/lib/utils";
@@ -208,6 +208,25 @@ export function ResultsDashboard({ result, onReset }: ResultsDashboardProps) {
                   <p className="text-muted-foreground text-sm italic">No calculations detected.</p>
                 )}
               </div>
+
+              {/* Raw OCR / Extracted Text */}
+              {result.extractedData.text && result.extractedData.text.trim().length > 0 && (
+                <div>
+                  <h3 className="text-lg font-display font-semibold mb-4 flex items-center gap-2">
+                    <ScanText className="w-5 h-5 text-violet-600" />
+                    <span>Извлечённый текст</span>
+                    <span className="text-xs font-normal text-muted-foreground ml-1">(OCR)</span>
+                  </h3>
+                  <div className="relative rounded-xl border border-violet-200 bg-violet-50/50 overflow-hidden">
+                    <div className="absolute top-2 right-2 text-[10px] font-mono text-violet-400 bg-white/80 border border-violet-200 rounded px-2 py-0.5">
+                      {result.extractedData.text.trim().length} chars
+                    </div>
+                    <pre className="p-4 text-sm font-mono text-foreground/80 whitespace-pre-wrap break-words max-h-64 overflow-y-auto">
+                      {result.extractedData.text.trim()}
+                    </pre>
+                  </div>
+                </div>
+              )}
             </div>
           )}
 
