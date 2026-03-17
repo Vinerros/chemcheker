@@ -21,16 +21,54 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(SCRIPT_DIR, "reference_db.json"), "r", encoding="utf-8") as f:
     REF_DB = json.load(f)
 
+def _normalise_substance(item):
+    """
+    Normalise a substance dict so downstream code always sees the same field names,
+    regardless of which DB schema version was loaded.
+
+    Handles two schemas:
+      v1 (30-substance): name, name_en, color (str), solubility (str),
+                         meltingPoint, boilingPoint, molarMass
+      v2 (104-substance): name_ru, aliases (list), color (list), solubility (list),
+                          category, state, hazard, notes  — no physical constants
+    """
+    out = dict(item)   # shallow copy – do not mutate original
+
+    # Canonical name: prefer explicit 'name', fall back to 'name_ru'
+    if "name" not in out:
+        out["name"] = out.get("name_ru", "")
+    if "name_en" not in out:
+        out["name_en"] = ""
+
+    # color: normalise list → comma-joined string
+    color = out.get("color")
+    if isinstance(color, list):
+        out["color"] = ", ".join(color)
+
+    # solubility: normalise list → first entry (most informative)
+    sol = out.get("solubility")
+    if isinstance(sol, list):
+        out["solubility"] = sol[0] if sol else ""
+
+    # Physical constants – may be absent in v2 schema; checker handles None
+    for field in ("meltingPoint", "boilingPoint", "molarMass"):
+        out.setdefault(field, None)
+
+    return out
+
+
 def get_substances_index():
     """
     Build a three-way lookup index from the reference DB.
     Returns:
-      raw             – list of all substance dicts
-      by_formula      – exact formula → substance  (e.g. "NaCl")
-      by_alias        – lowercase alias/name → substance  (aliases + formula + names)
+      raw             – list of normalised substance dicts
+      by_formula      – exact formula → normalised substance
+      by_alias        – lowercase alias/name → normalised substance
       ocr_aliases_global – OCR garble → correct string (applied during text cleanup)
     """
-    substances = REF_DB["substances"]
+    raw_substances = REF_DB["substances"]
+    substances = [_normalise_substance(s) for s in raw_substances]
+
     by_formula = {}
     by_alias = {}
 
@@ -41,12 +79,12 @@ def get_substances_index():
         # formula itself (case-insensitive)
         by_alias[formula.lower()] = item
 
-        # explicit aliases list
+        # explicit aliases list (present in both schemas)
         for alias in item.get("aliases", []):
             by_alias[alias.strip().lower()] = item
 
         # Russian and English names
-        for key in ("name", "name_en"):
+        for key in ("name", "name_ru", "name_en"):
             val = item.get(key, "")
             if val:
                 by_alias[val.strip().lower()] = item

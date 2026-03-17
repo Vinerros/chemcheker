@@ -1,425 +1,6 @@
 {
-  "substances": [
-    {
-      "formula": "NaCl",
-      "name": "Хлорид натрия",
-      "name_en": "Sodium chloride",
-      "meltingPoint": 801,
-      "boilingPoint": 1413,
-      "color": "белый",
-      "molarMass": 58.44,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид натрия", "sodium chloride", "поваренная соль", "table salt",
-        "nacl", "МаС!", "МасL", "NaCL", "Nacl", "наcl"
-      ]
-    },
-    {
-      "formula": "CuSO4",
-      "name": "Сульфат меди(II) безводный",
-      "name_en": "Copper(II) sulfate anhydrous",
-      "meltingPoint": 200,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 159.6,
-      "solubility": "растворим",
-      "aliases": [
-        "сульфат меди", "copper sulfate", "copper(ii) sulfate",
-        "cuso4", "CuS04", "CuSО4", "СuSO4"
-      ]
-    },
-    {
-      "formula": "CuSO4·5H2O",
-      "name": "Сульфат меди(II) пятиводный",
-      "name_en": "Copper(II) sulfate pentahydrate",
-      "meltingPoint": 110,
-      "boilingPoint": null,
-      "color": "синий",
-      "molarMass": 249.7,
-      "solubility": "растворим",
-      "aliases": [
-        "медный купорос", "blue vitriol", "купорос",
-        "cuso4·5h2o", "CuS04·5H2O"
-      ]
-    },
-    {
-      "formula": "H2O",
-      "name": "Вода",
-      "name_en": "Water",
-      "meltingPoint": 0,
-      "boilingPoint": 100,
-      "color": "бесцветный",
-      "molarMass": 18.02,
-      "solubility": "растворитель",
-      "aliases": [
-        "вода", "water", "h2o", "Н2О", "H20", "н2о"
-      ]
-    },
-    {
-      "formula": "H2SO4",
-      "name": "Серная кислота",
-      "name_en": "Sulfuric acid",
-      "meltingPoint": 10.31,
-      "boilingPoint": 337,
-      "color": "бесцветный",
-      "molarMass": 98.08,
-      "solubility": "растворим",
-      "aliases": [
-        "серная кислота", "sulfuric acid", "h2so4",
-        "Н2SO4", "H2S04", "Н2SО4", "H2S О4"
-      ]
-    },
-    {
-      "formula": "HCl",
-      "name": "Хлороводородная кислота",
-      "name_en": "Hydrochloric acid",
-      "meltingPoint": -114.22,
-      "boilingPoint": -85.05,
-      "color": "бесцветный",
-      "molarMass": 36.46,
-      "solubility": "растворим",
-      "aliases": [
-        "хлороводородная кислота", "соляная кислота", "hydrochloric acid",
-        "hcl", "HC!", "НС!", "НCl", "HС!"
-      ]
-    },
-    {
-      "formula": "NaOH",
-      "name": "Гидроксид натрия",
-      "name_en": "Sodium hydroxide",
-      "meltingPoint": 318,
-      "boilingPoint": 1388,
-      "color": "белый",
-      "molarMass": 40.0,
-      "solubility": "растворим",
-      "aliases": [
-        "гидроксид натрия", "sodium hydroxide", "щёлочь", "едкий натр",
-        "naoh", "NaОН", "Na0H", "NаОН", "NаOH"
-      ]
-    },
-    {
-      "formula": "KOH",
-      "name": "Гидроксид калия",
-      "name_en": "Potassium hydroxide",
-      "meltingPoint": 360,
-      "boilingPoint": 1327,
-      "color": "белый",
-      "molarMass": 56.1,
-      "solubility": "растворим",
-      "aliases": [
-        "гидроксид калия", "potassium hydroxide", "едкое кали",
-        "koh", "КОН", "KОН", "К0Н"
-      ]
-    },
-    {
-      "formula": "Ca(OH)2",
-      "name": "Гидроксид кальция",
-      "name_en": "Calcium hydroxide",
-      "meltingPoint": 580,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 74.09,
-      "solubility": "малорастворим",
-      "aliases": [
-        "гидроксид кальция", "calcium hydroxide", "гашёная известь", "slaked lime",
-        "ca(oh)2", "Са(ОН)2", "Ca(ОН)2", "Ca(0H)2", "Са(OH)2"
-      ]
-    },
-    {
-      "formula": "CaCO3",
-      "name": "Карбонат кальция",
-      "name_en": "Calcium carbonate",
-      "meltingPoint": 825,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 100.09,
-      "solubility": "нерастворим",
-      "aliases": [
-        "карбонат кальция", "calcium carbonate", "мел", "известняк", "chalk", "limestone",
-        "caco3", "СаСО3", "CaСО3", "СaCO3"
-      ]
-    },
-    {
-      "formula": "Na2CO3",
-      "name": "Карбонат натрия",
-      "name_en": "Sodium carbonate",
-      "meltingPoint": 851,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 105.99,
-      "solubility": "растворим",
-      "aliases": [
-        "карбонат натрия", "sodium carbonate", "сода", "кальцинированная сода", "washing soda",
-        "na2co3", "Nа2СО3", "Na2СО3", "Nа2CO3"
-      ]
-    },
-    {
-      "formula": "KCl",
-      "name": "Хлорид калия",
-      "name_en": "Potassium chloride",
-      "meltingPoint": 770,
-      "boilingPoint": 1420,
-      "color": "белый",
-      "molarMass": 74.55,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид калия", "potassium chloride",
-        "kcl", "КСl", "KC!", "КCl", "KСl"
-      ]
-    },
-    {
-      "formula": "AgNO3",
-      "name": "Нитрат серебра",
-      "name_en": "Silver nitrate",
-      "meltingPoint": 212,
-      "boilingPoint": 444,
-      "color": "белый",
-      "molarMass": 169.87,
-      "solubility": "растворим",
-      "aliases": [
-        "нитрат серебра", "silver nitrate", "ляпис",
-        "agno3", "АдМОЗ", "AgN03", "Ад№О3", "AgNO8", "AgNQG", "АgNО3"
-      ]
-    },
-    {
-      "formula": "BaCl2",
-      "name": "Хлорид бария",
-      "name_en": "Barium chloride",
-      "meltingPoint": 962,
-      "boilingPoint": 1560,
-      "color": "белый",
-      "molarMass": 208.23,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид бария", "barium chloride",
-        "bacl2", "ВаСl2", "BaC!2", "ВаCl2", "BaСl2"
-      ]
-    },
-    {
-      "formula": "BaSO4",
-      "name": "Сульфат бария",
-      "name_en": "Barium sulfate",
-      "meltingPoint": 1580,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 233.39,
-      "solubility": "нерастворим",
-      "aliases": [
-        "сульфат бария", "barium sulfate", "баритовая взвесь", "barytes",
-        "baso4", "ВаSО4", "BaS04", "ВaSO4"
-      ]
-    },
-    {
-      "formula": "Fe2O3",
-      "name": "Оксид железа(III)",
-      "name_en": "Iron(III) oxide",
-      "meltingPoint": 1565,
-      "boilingPoint": null,
-      "color": "красно-коричневый",
-      "molarMass": 159.69,
-      "solubility": "нерастворим",
-      "aliases": [
-        "оксид железа(iii)", "iron(iii) oxide", "ржавчина", "rust", "гематит", "hematite",
-        "fe2o3", "Fе2О3", "Fe2О3", "FE2O3", "Ре2О3"
-      ]
-    },
-    {
-      "formula": "FeO",
-      "name": "Оксид железа(II)",
-      "name_en": "Iron(II) oxide",
-      "meltingPoint": 1377,
-      "boilingPoint": null,
-      "color": "чёрный",
-      "molarMass": 71.85,
-      "solubility": "нерастворим",
-      "aliases": [
-        "оксид железа(ii)", "iron(ii) oxide",
-        "feo", "FeО", "FеO"
-      ]
-    },
-    {
-      "formula": "Al2O3",
-      "name": "Оксид алюминия",
-      "name_en": "Aluminum oxide",
-      "meltingPoint": 2072,
-      "boilingPoint": 2977,
-      "color": "белый",
-      "molarMass": 101.96,
-      "solubility": "нерастворим",
-      "aliases": [
-        "оксид алюминия", "aluminum oxide", "alumina", "корунд", "corundum",
-        "al2o3", "Аl2О3", "Al2О3", "АL2O3"
-      ]
-    },
-    {
-      "formula": "MgO",
-      "name": "Оксид магния",
-      "name_en": "Magnesium oxide",
-      "meltingPoint": 2852,
-      "boilingPoint": 3600,
-      "color": "белый",
-      "molarMass": 40.3,
-      "solubility": "малорастворим",
-      "aliases": [
-        "оксид магния", "magnesium oxide", "magnesia", "периклаз",
-        "mgo", "МgО", "MgО", "МgO"
-      ]
-    },
-    {
-      "formula": "ZnO",
-      "name": "Оксид цинка",
-      "name_en": "Zinc oxide",
-      "meltingPoint": 1975,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 81.38,
-      "solubility": "нерастворим",
-      "aliases": [
-        "оксид цинка", "zinc oxide", "цинковые белила", "zinc white",
-        "zno", "ZnО", "ZnO"
-      ]
-    },
-    {
-      "formula": "ZnSO4",
-      "name": "Сульфат цинка",
-      "name_en": "Zinc sulfate",
-      "meltingPoint": 680,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 161.45,
-      "solubility": "растворим",
-      "aliases": [
-        "сульфат цинка", "zinc sulfate", "white vitriol",
-        "znso4", "ZnS04", "ZnSО4"
-      ]
-    },
-    {
-      "formula": "Pb(NO3)2",
-      "name": "Нитрат свинца(II)",
-      "name_en": "Lead(II) nitrate",
-      "meltingPoint": 470,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 331.2,
-      "solubility": "растворим",
-      "aliases": [
-        "нитрат свинца", "lead nitrate", "lead(ii) nitrate",
-        "pb(no3)2", "Рb(NO3)2", "Pb(NO3)2", "Рb(NО3)2"
-      ]
-    },
-    {
-      "formula": "FeCl3",
-      "name": "Хлорид железа(III)",
-      "name_en": "Iron(III) chloride",
-      "meltingPoint": 306,
-      "boilingPoint": 315,
-      "color": "коричнево-жёлтый",
-      "molarMass": 162.2,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид железа(iii)", "iron(iii) chloride", "ferric chloride",
-        "fecl3", "FeC!3", "FеCl3", "FeCl8", "Fecl3"
-      ]
-    },
-    {
-      "formula": "HNO3",
-      "name": "Азотная кислота",
-      "name_en": "Nitric acid",
-      "meltingPoint": -42,
-      "boilingPoint": 121,
-      "color": "бесцветный",
-      "molarMass": 63.01,
-      "solubility": "растворим",
-      "aliases": [
-        "азотная кислота", "nitric acid",
-        "hno3", "HNО3", "HN03", "НNО3", "НNO3"
-      ]
-    },
-    {
-      "formula": "NH3",
-      "name": "Аммиак",
-      "name_en": "Ammonia",
-      "meltingPoint": -77.73,
-      "boilingPoint": -33.35,
-      "color": "бесцветный",
-      "molarMass": 17.03,
-      "solubility": "растворим",
-      "aliases": [
-        "аммиак", "ammonia",
-        "nh3", "NН3", "NH8"
-      ]
-    },
-    {
-      "formula": "NH4Cl",
-      "name": "Хлорид аммония",
-      "name_en": "Ammonium chloride",
-      "meltingPoint": 338,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 53.49,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид аммония", "ammonium chloride", "нашатырь", "sal ammoniac",
-        "nh4cl", "NH4C!", "NН4Cl", "NH4Сl"
-      ]
-    },
-    {
-      "formula": "K2SO4",
-      "name": "Сульфат калия",
-      "name_en": "Potassium sulfate",
-      "meltingPoint": 1069,
-      "boilingPoint": 1689,
-      "color": "белый",
-      "molarMass": 174.26,
-      "solubility": "растворим",
-      "aliases": [
-        "сульфат калия", "potassium sulfate",
-        "k2so4", "К2SO4", "K2S04", "К2SО4", "K2SО4"
-      ]
-    },
-    {
-      "formula": "CuCl2",
-      "name": "Хлорид меди(II)",
-      "name_en": "Copper(II) chloride",
-      "meltingPoint": 498,
-      "boilingPoint": 993,
-      "color": "жёлто-коричневый",
-      "molarMass": 134.45,
-      "solubility": "растворим",
-      "aliases": [
-        "хлорид меди", "copper(ii) chloride", "cupric chloride",
-        "cucl2", "CuC!2", "CuCl", "СuCl2", "CuСl2"
-      ]
-    },
-    {
-      "formula": "Na2SO4",
-      "name": "Сульфат натрия",
-      "name_en": "Sodium sulfate",
-      "meltingPoint": 884,
-      "boilingPoint": null,
-      "color": "белый",
-      "molarMass": 142.04,
-      "solubility": "растворим",
-      "aliases": [
-        "сульфат натрия", "sodium sulfate", "глауберова соль", "glauber's salt",
-        "na2so4", "Nа2SО4", "Na2SО4", "Nа2SO4", "Na2S04"
-      ]
-    },
-    {
-      "formula": "KMnO4",
-      "name": "Перманганат калия",
-      "name_en": "Potassium permanganate",
-      "meltingPoint": 240,
-      "boilingPoint": null,
-      "color": "тёмно-фиолетовый",
-      "molarMass": 158.04,
-      "solubility": "растворим",
-      "aliases": [
-        "перманганат калия", "potassium permanganate", "марганцовка",
-        "kmno4", "КМnО4", "KMn04", "КMnO4", "KМnО4", "KMnO"
-      ]
-    }
-  ],
+  "version": 1,
+  "description": "Стартовая база веществ для сервиса проверки отчетов по аналитической химии.",
   "ocr_aliases_global": {
     "МаС!": "NaCl",
     "МасL": "NaCl",
@@ -482,8 +63,1944 @@
     "NH4C!": "NH4Cl",
     "NН4Cl": "NH4Cl",
     "ZnS04": "ZnSO4",
-    "ZnSО4": "ZnSO4"
+    "ZnSО4": "ZnSO4",
+    "PBI2": "PbI2",
+    "Pbl2": "PbI2",
+    "K3 [Fe(CN)6]": "K3[Fe(CN)6]",
+    "K4 [Fe(CN)6]": "K4[Fe(CN)6]",
+    "CrCl3 6H2O": "CrCl3·6H2O",
+    "Pb(NO3) 2": "Pb(NO3)2"
   },
+  "substances": [
+    {
+      "id": "water",
+      "formula": "H2O",
+      "name_ru": "Вода",
+      "aliases": [
+        "вода"
+      ],
+      "category": "oxide",
+      "state": "liquid",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "—"
+      ],
+      "hazard": "низкая",
+      "notes": "Растворитель."
+    },
+    {
+      "id": "oxygen",
+      "formula": "O2",
+      "name_ru": "Кислород",
+      "aliases": [
+        "кислород"
+      ],
+      "category": "simple",
+      "state": "gas",
+      "color": [
+        "бесцветный"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Газ."
+    },
+    {
+      "id": "sulfur",
+      "formula": "S",
+      "name_ru": "Сера",
+      "aliases": [
+        "сера"
+      ],
+      "category": "simple",
+      "state": "solid",
+      "color": [
+        "жёлтая"
+      ],
+      "solubility": [
+        "нерастворима в воде"
+      ],
+      "hazard": "горючее вещество",
+      "notes": "При нагревании плавится, темнеет, становится вязкой."
+    },
+    {
+      "id": "glucose",
+      "formula": "C6H12O6",
+      "name_ru": "Глюкоза",
+      "aliases": [
+        "глюкоза"
+      ],
+      "category": "organic",
+      "state": "solid",
+      "color": [
+        "белая"
+      ],
+      "solubility": [
+        "хорошо растворима в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Восстановитель."
+    },
+    {
+      "id": "hydrochloric_acid",
+      "formula": "HCl",
+      "name_ru": "Соляная кислота",
+      "aliases": [
+        "хлороводородная кислота"
+      ],
+      "category": "acid",
+      "state": "aqueous",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Сильная кислота."
+    },
+    {
+      "id": "sulfuric_acid",
+      "formula": "H2SO4",
+      "name_ru": "Серная кислота",
+      "aliases": [
+        "серная кислота"
+      ],
+      "category": "acid",
+      "state": "liquid",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Концентрированная кислота опасна."
+    },
+    {
+      "id": "acetic_acid",
+      "formula": "CH3COOH",
+      "name_ru": "Уксусная кислота",
+      "aliases": [
+        "этановая кислота",
+        "уксусная кислота"
+      ],
+      "category": "acid",
+      "state": "liquid",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Слабая кислота."
+    },
+    {
+      "id": "phosphoric_acid",
+      "formula": "H3PO4",
+      "name_ru": "Ортофосфорная кислота",
+      "aliases": [
+        "фосфорная кислота"
+      ],
+      "category": "acid",
+      "state": "aqueous",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Средней силы кислота."
+    },
+    {
+      "id": "hydrogen_peroxide",
+      "formula": "H2O2",
+      "name_ru": "Перекись водорода",
+      "aliases": [
+        "пероксид водорода",
+        "перекись"
+      ],
+      "category": "peroxide",
+      "state": "liquid",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "окислитель",
+      "notes": "Нестойкое вещество."
+    },
+    {
+      "id": "sodium_hydroxide",
+      "formula": "NaOH",
+      "name_ru": "Гидроксид натрия",
+      "aliases": [
+        "едкий натр",
+        "натр едкий"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "очень хорошо растворим в воде"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Сильное основание."
+    },
+    {
+      "id": "potassium_hydroxide",
+      "formula": "KOH",
+      "name_ru": "Гидроксид калия",
+      "aliases": [
+        "едкое кали"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "очень хорошо растворим в воде"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Сильное основание."
+    },
+    {
+      "id": "potassium_chloride",
+      "formula": "KCl",
+      "name_ru": "Хлорид калия",
+      "aliases": [
+        "калий хлорид"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Типичная растворимая соль."
+    },
+    {
+      "id": "sodium_chloride",
+      "formula": "NaCl",
+      "name_ru": "Хлорид натрия",
+      "aliases": [
+        "поваренная соль"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Растворимая соль."
+    },
+    {
+      "id": "ammonium_chloride",
+      "formula": "NH4Cl",
+      "name_ru": "Хлорид аммония",
+      "aliases": [
+        "нашатырь"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Соль аммония."
+    },
+    {
+      "id": "potassium_nitrate",
+      "formula": "KNO3",
+      "name_ru": "Нитрат калия",
+      "aliases": [
+        "калийная селитра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Окислитель."
+    },
+    {
+      "id": "sodium_nitrate",
+      "formula": "NaNO3",
+      "name_ru": "Нитрат натрия",
+      "aliases": [
+        "чилийская селитра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Окислитель."
+    },
+    {
+      "id": "silver_nitrate",
+      "formula": "AgNO3",
+      "name_ru": "Нитрат серебра",
+      "aliases": [
+        "ляпис",
+        "нитрат серебра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "бесцветные кристаллы",
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "окислитель, токсично",
+      "notes": "Светочувствителен."
+    },
+    {
+      "id": "lead_nitrate",
+      "formula": "Pb(NO3)2",
+      "name_ru": "Нитрат свинца(II)",
+      "aliases": [
+        "нитрат свинца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Соль свинца."
+    },
+    {
+      "id": "cobalt_chloride",
+      "formula": "CoCl2",
+      "name_ru": "Хлорид кобальта(II)",
+      "aliases": [
+        "хлорид кобальта"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "розовый",
+        "синий"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Цвет зависит от гидратации."
+    },
+    {
+      "id": "iron2_chloride",
+      "formula": "FeCl2",
+      "name_ru": "Хлорид железа(II)",
+      "aliases": [
+        "хлорид железа 2",
+        "хлорид железа(ii)"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "бледно-зелёный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Восстановитель, легко окисляется."
+    },
+    {
+      "id": "iron3_chloride",
+      "formula": "FeCl3",
+      "name_ru": "Хлорид железа(III)",
+      "aliases": [
+        "хлорное железо",
+        "хлорид железа 3",
+        "хлорид железа(iii)"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "жёлто-бурый",
+        "тёмно-бурый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "коррозионная",
+      "notes": "Гигроскопичен."
+    },
+    {
+      "id": "manganese2_sulfate",
+      "formula": "MnSO4",
+      "name_ru": "Сульфат марганца(II)",
+      "aliases": [
+        "сульфат марганца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "бледно-розовый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Соль Mn(II)."
+    },
+    {
+      "id": "iron2_sulfate",
+      "formula": "FeSO4",
+      "name_ru": "Сульфат железа(II)",
+      "aliases": [
+        "железный купорос"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зеленоватый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Легко окисляется на воздухе."
+    },
+    {
+      "id": "zinc_sulfate",
+      "formula": "ZnSO4",
+      "name_ru": "Сульфат цинка",
+      "aliases": [
+        "сульфат цинка"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Растворимая соль."
+    },
+    {
+      "id": "nickel_sulfate",
+      "formula": "NiSO4",
+      "name_ru": "Сульфат никеля",
+      "aliases": [
+        "сульфат никеля"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зелёный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Соль никеля."
+    },
+    {
+      "id": "copper_sulfate",
+      "formula": "CuSO4",
+      "name_ru": "Сульфат меди(II)",
+      "aliases": [
+        "медный купорос",
+        "сульфат меди"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый",
+        "голубой"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Безводный белый, пентагидрат голубой."
+    },
+    {
+      "id": "barium_chloride",
+      "formula": "BaCl2",
+      "name_ru": "Хлорид бария",
+      "aliases": [
+        "хлорид бария"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Соль бария."
+    },
+    {
+      "id": "calcium_chloride",
+      "formula": "CaCl2",
+      "name_ru": "Хлорид кальция",
+      "aliases": [
+        "хлорид кальция"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "очень хорошо растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Гигроскопичен."
+    },
+    {
+      "id": "sodium_carbonate",
+      "formula": "Na2CO3",
+      "name_ru": "Карбонат натрия",
+      "aliases": [
+        "сода",
+        "кальцинированная сода"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "щелочное раздражающее",
+      "notes": "Щелочная соль."
+    },
+    {
+      "id": "potassium_thiocyanate",
+      "formula": "KSCN",
+      "name_ru": "Тиоцианат калия",
+      "aliases": [
+        "роданид калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Образует окрашенные комплексы."
+    },
+    {
+      "id": "potassium_iodide",
+      "formula": "KI",
+      "name_ru": "Иодид калия",
+      "aliases": [
+        "йодид калия",
+        "иодид калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "очень хорошо растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "На свету может желтеть."
+    },
+    {
+      "id": "lead2_iodide",
+      "formula": "PbI2",
+      "name_ru": "Иодид свинца(II)",
+      "aliases": [
+        "йодид свинца 2",
+        "иодид свинца 2",
+        "PBI2"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "ярко-жёлтый"
+      ],
+      "solubility": [
+        "малорастворим в холодной воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Золотистые кристаллы при охлаждении."
+    },
+    {
+      "id": "lead2_acetate",
+      "formula": "Pb(CH3COO)2",
+      "name_ru": "Ацетат свинца(II)",
+      "aliases": [
+        "свинцовый сахар",
+        "ацетат свинца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Соль свинца."
+    },
+    {
+      "id": "lead4_oxide",
+      "formula": "PbO2",
+      "name_ru": "Диоксид свинца",
+      "aliases": [
+        "оксид свинца(IV)",
+        "диоксид свинца"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "бурый",
+        "тёмно-коричневый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично, окислитель",
+      "notes": "Сильный окислитель."
+    },
+    {
+      "id": "lead2_sulfate",
+      "formula": "PbSO4",
+      "name_ru": "Сульфат свинца(II)",
+      "aliases": [
+        "сульфат свинца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "lead_chromate",
+      "formula": "PbCrO4",
+      "name_ru": "Хромат свинца(II)",
+      "aliases": [
+        "крон жёлтый",
+        "хромат свинца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Ярко-жёлтый осадок."
+    },
+    {
+      "id": "silver_chromate",
+      "formula": "Ag2CrO4",
+      "name_ru": "Хромат серебра",
+      "aliases": [
+        "хромат серебра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "красно-бурый",
+        "бурый"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "chromium3_chloride_hexahydrate",
+      "formula": "CrCl3·6H2O",
+      "name_ru": "Хлорид хрома(III) гексагидрат",
+      "aliases": [
+        "CrCl3*6H2O",
+        "хлорид хрома(III) 6-водный"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зелёный",
+        "фиолетовый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Цвет зависит от формы гидрата."
+    },
+    {
+      "id": "chromium3_phosphate",
+      "formula": "CrPO4",
+      "name_ru": "Фосфат хрома(III)",
+      "aliases": [
+        "фосфат хрома"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зелёный",
+        "сине-зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "chromium3_hydroxide",
+      "formula": "Cr(OH)3",
+      "name_ru": "Гидроксид хрома(III)",
+      "aliases": [
+        "гидроксид хрома"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "зелёный",
+        "серо-зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Амфотерный гидроксид."
+    },
+    {
+      "id": "potassium_phosphate",
+      "formula": "K3PO4",
+      "name_ru": "Фосфат калия",
+      "aliases": [
+        "ортофосфат калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "хорошо растворим в воде"
+      ],
+      "hazard": "щелочное раздражающее",
+      "notes": "Растворимая соль."
+    },
+    {
+      "id": "potassium_dichromate",
+      "formula": "K2Cr2O7",
+      "name_ru": "Дихромат калия",
+      "aliases": [
+        "бихромат калия",
+        "дихромат калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "оранжевый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично, окислитель",
+      "notes": "Cr(VI), опасен."
+    },
+    {
+      "id": "sodium_chromate",
+      "formula": "Na2CrO4",
+      "name_ru": "Хромат натрия",
+      "aliases": [
+        "хромат натрия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Cr(VI), опасен."
+    },
+    {
+      "id": "potassium_permanganate",
+      "formula": "KMnO4",
+      "name_ru": "Перманганат калия",
+      "aliases": [
+        "марганцовка",
+        "перманганат калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "тёмно-фиолетовый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Сильный окислитель."
+    },
+    {
+      "id": "sodium_manganate",
+      "formula": "Na2MnO4",
+      "name_ru": "Манганат натрия",
+      "aliases": [
+        "манганат натрия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зелёный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Соль Mn(VI)."
+    },
+    {
+      "id": "potassium_manganate",
+      "formula": "K2MnO4",
+      "name_ru": "Манганат калия",
+      "aliases": [
+        "манганат калия"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "зелёный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "окислитель",
+      "notes": "Соль Mn(VI)."
+    },
+    {
+      "id": "manganese_dioxide",
+      "formula": "MnO2",
+      "name_ru": "Диоксид марганца",
+      "aliases": [
+        "оксид марганца(IV)",
+        "диоксид марганца"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "чёрный",
+        "тёмно-бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Тёмный осадок."
+    },
+    {
+      "id": "manganese3_phosphate",
+      "formula": "Mn3(PO4)2",
+      "name_ru": "Фосфат марганца(II)",
+      "aliases": [
+        "фосфат марганца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "розоватый",
+        "светлый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "barium_dichromate",
+      "formula": "BaCr2O7",
+      "name_ru": "Дихромат бария",
+      "aliases": [
+        "бихромат бария",
+        "дихромат бария"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "оранжевый"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Оранжевый осадок."
+    },
+    {
+      "id": "ammonium_oxalate",
+      "formula": "(NH4)2C2O4",
+      "name_ru": "Оксалат аммония",
+      "aliases": [
+        "щавелевокислый аммоний",
+        "оксалат аммония"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадитель для Ca2+ и Ba2+."
+    },
+    {
+      "id": "barium_oxalate",
+      "formula": "BaC2O4",
+      "name_ru": "Оксалат бария",
+      "aliases": [
+        "оксалат бария"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "calcium_oxalate",
+      "formula": "CaC2O4",
+      "name_ru": "Оксалат кальция",
+      "aliases": [
+        "оксалат кальция"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "sodium_cobaltinitrite",
+      "formula": "Na3[Co(NO2)6]",
+      "name_ru": "Натрий гексанитритокобальтат(III)",
+      "aliases": [
+        "натрий-кобальтинитрит",
+        "натрий гексанитритокобальтат"
+      ],
+      "category": "complex",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Реактив на K+."
+    },
+    {
+      "id": "potassium_sodium_cobaltinitrite",
+      "formula": "KNa2[Co(NO2)6]",
+      "name_ru": "Калий-динатрий гексанитритокобальтат(III)",
+      "aliases": [
+        "калий-натрий кобальтинитрит"
+      ],
+      "category": "complex",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Жёлтый осадок на K+."
+    },
+    {
+      "id": "potassium_tetraiodomercurate",
+      "formula": "K2[HgI4]",
+      "name_ru": "Тетраиодомеркурат(II) калия",
+      "aliases": [
+        "реактив Несслера, соль",
+        "тетрайодомеркурат калия"
+      ],
+      "category": "complex",
+      "state": "aqueous",
+      "color": [
+        "жёлтая",
+        "оранжевая"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "очень токсично",
+      "notes": "Ртутный комплекс."
+    },
+    {
+      "id": "ammonium_iron2_sulfate",
+      "formula": "(NH4)2Fe(SO4)2",
+      "name_ru": "Соль Мора",
+      "aliases": [
+        "морова соль",
+        "соль мора"
+      ],
+      "category": "double_salt",
+      "state": "solid",
+      "color": [
+        "светло-зелёный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Устойчивая соль Fe(II)."
+    },
+    {
+      "id": "potassium_ferricyanide",
+      "formula": "K3[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат(III) калия",
+      "aliases": [
+        "красная кровяная соль",
+        "феррицианид калия"
+      ],
+      "category": "complex",
+      "state": "solid",
+      "color": [
+        "красный",
+        "оранжево-красный"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "вредно при нагревании с кислотами",
+      "notes": "Комплексная соль."
+    },
+    {
+      "id": "potassium_ferrocyanide",
+      "formula": "K4[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат(II) калия",
+      "aliases": [
+        "жёлтая кровяная соль",
+        "ферроцианид калия"
+      ],
+      "category": "complex",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "вредно при нагревании с кислотами",
+      "notes": "Комплексная соль."
+    },
+    {
+      "id": "potassium_iron3_ferrocyanide",
+      "formula": "KFe[Fe(CN)6]",
+      "name_ru": "Калий-железо(III) гексацианоферрат(II)",
+      "aliases": [
+        "берлинская лазурь (учебная запись)"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "тёмно-синий"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Тёмно-синий осадок."
+    },
+    {
+      "id": "potassium2_iron2_ferricyanide",
+      "formula": "K2Fe[Fe(CN)6]",
+      "name_ru": "Калий-железо(II) гексацианоферрат(III)",
+      "aliases": [
+        "турнбулева синь (учебная запись)"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "тёмно-синий"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Тёмно-синий осадок."
+    },
+    {
+      "id": "iron3_ferrocyanide",
+      "formula": "Fe4[Fe(CN)6]3",
+      "name_ru": "Гексацианоферрат железа(III)",
+      "aliases": [
+        "берлинская лазурь"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "синий"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Синий осадок."
+    },
+    {
+      "id": "iron2_ferricyanide",
+      "formula": "Fe3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат железа(II)",
+      "aliases": [
+        "турнбулева синь"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "синий"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Синий осадок."
+    },
+    {
+      "id": "manganese2_ferrocyanide",
+      "formula": "Mn2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат марганца(II)",
+      "aliases": [
+        "ферроцианид марганца(II)"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "бледно-жёлтый",
+        "лимонный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "manganese3_ferricyanide",
+      "formula": "Mn3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат марганца(III)",
+      "aliases": [
+        "феррицианид марганца"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "бурый",
+        "зелёно-бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "cobalt2_ferrocyanide",
+      "formula": "Co2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат кобальта(II)",
+      "aliases": [
+        "ферроцианид кобальта"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "оливковый",
+        "зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "cobalt3_ferricyanide",
+      "formula": "Co3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат кобальта(III)",
+      "aliases": [
+        "феррицианид кобальта"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "тёмно-жёлтый",
+        "бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "zinc_ferrocyanide",
+      "formula": "Zn2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат цинка",
+      "aliases": [
+        "ферроцианид цинка"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "белый",
+        "бледно-зеленоватый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "nickel_ferrocyanide",
+      "formula": "Ni2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат никеля(II)",
+      "aliases": [
+        "ферроцианид никеля"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "nickel3_ferricyanide",
+      "formula": "Ni3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат никеля(III)",
+      "aliases": [
+        "феррицианид никеля"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "бурый",
+        "коричневый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "copper2_ferrocyanide",
+      "formula": "Cu2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат меди(II)",
+      "aliases": [
+        "ферроцианид меди"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "коричнево-красный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "copper3_ferricyanide",
+      "formula": "Cu3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат меди(III)",
+      "aliases": [
+        "феррицианид меди"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "красно-бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "silver3_ferricyanide",
+      "formula": "Ag3[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат серебра(III)",
+      "aliases": [
+        "феррицианид серебра"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "оранжевый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "silver4_ferrocyanide",
+      "formula": "Ag4[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат серебра(II)",
+      "aliases": [
+        "ферроцианид серебра"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "зеленоватый",
+        "светло-зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "lead2_ferrocyanide",
+      "formula": "Pb2[Fe(CN)6]",
+      "name_ru": "Гексацианоферрат свинца(II)",
+      "aliases": [
+        "ферроцианид свинца"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "lead3_ferricyanide",
+      "formula": "Pb3[Fe(CN)6]2",
+      "name_ru": "Гексацианоферрат свинца(III)",
+      "aliases": [
+        "феррицианид свинца"
+      ],
+      "category": "complex_precipitate",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "copper2_thiocyanate",
+      "formula": "Cu(SCN)2",
+      "name_ru": "Тиоцианат меди(II)",
+      "aliases": [
+        "роданид меди(II)"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый",
+        "бело-зелёный"
+      ],
+      "solubility": [
+        "малорастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "iron3_acetate",
+      "formula": "(CH3COO)3Fe",
+      "name_ru": "Ацетат железа(III)",
+      "aliases": [
+        "ацетат железа(III)"
+      ],
+      "category": "salt",
+      "state": "aqueous",
+      "color": [
+        "бурый",
+        "красно-бурый"
+      ],
+      "solubility": [
+        "растворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Раствор."
+    },
+    {
+      "id": "cobalt_carbonate",
+      "formula": "CoCO3",
+      "name_ru": "Карбонат кобальта(II)",
+      "aliases": [
+        "карбонат кобальта"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "розовый",
+        "красноватый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "lead_sulfide",
+      "formula": "PbS",
+      "name_ru": "Сульфид свинца(II)",
+      "aliases": [
+        "сульфид свинца"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "чёрный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Чёрный осадок."
+    },
+    {
+      "id": "silver_chloride",
+      "formula": "AgCl",
+      "name_ru": "Хлорид серебра",
+      "aliases": [
+        "хлорид серебра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Светочувствителен."
+    },
+    {
+      "id": "silver_bromide",
+      "formula": "AgBr",
+      "name_ru": "Бромид серебра",
+      "aliases": [
+        "бромид серебра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "кремовый",
+        "светло-жёлтый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Светочувствителен."
+    },
+    {
+      "id": "silver_iodide",
+      "formula": "AgI",
+      "name_ru": "Иодид серебра",
+      "aliases": [
+        "йодид серебра",
+        "иодид серебра"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "жёлтый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "barium_sulfate",
+      "formula": "BaSO4",
+      "name_ru": "Сульфат бария",
+      "aliases": [
+        "сульфат бария"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Белый осадок."
+    },
+    {
+      "id": "calcium_carbonate",
+      "formula": "CaCO3",
+      "name_ru": "Карбонат кальция",
+      "aliases": [
+        "мел",
+        "карбонат кальция"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Осадок."
+    },
+    {
+      "id": "barium_carbonate",
+      "formula": "BaCO3",
+      "name_ru": "Карбонат бария",
+      "aliases": [
+        "карбонат бария"
+      ],
+      "category": "salt",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "copper_hydroxide",
+      "formula": "Cu(OH)2",
+      "name_ru": "Гидроксид меди(II)",
+      "aliases": [
+        "гидроксид меди"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "голубой"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "iron2_hydroxide",
+      "formula": "Fe(OH)2",
+      "name_ru": "Гидроксид железа(II)",
+      "aliases": [
+        "гидроксид железа(ii)"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "зеленовато-белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "На воздухе буреет."
+    },
+    {
+      "id": "iron3_hydroxide",
+      "formula": "Fe(OH)3",
+      "name_ru": "Гидроксид железа(III)",
+      "aliases": [
+        "гидроксид железа(iii)"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Осадок."
+    },
+    {
+      "id": "aluminum_hydroxide",
+      "formula": "Al(OH)3",
+      "name_ru": "Гидроксид алюминия",
+      "aliases": [
+        "гидроксид алюминия"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Амфотерный гидроксид."
+    },
+    {
+      "id": "zinc_hydroxide",
+      "formula": "Zn(OH)2",
+      "name_ru": "Гидроксид цинка",
+      "aliases": [
+        "гидроксид цинка"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Амфотерный гидроксид."
+    },
+    {
+      "id": "nickel_hydroxide",
+      "formula": "Ni(OH)2",
+      "name_ru": "Гидроксид никеля(II)",
+      "aliases": [
+        "гидроксид никеля"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "зелёный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "cobalt_hydroxide",
+      "formula": "Co(OH)2",
+      "name_ru": "Гидроксид кобальта(II)",
+      "aliases": [
+        "гидроксид кобальта"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "синий",
+        "розовый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "manganese_hydroxide",
+      "formula": "Mn(OH)2",
+      "name_ru": "Гидроксид марганца(II)",
+      "aliases": [
+        "гидроксид марганца"
+      ],
+      "category": "base",
+      "state": "solid",
+      "color": [
+        "белый",
+        "розоватый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "На воздухе темнеет."
+    },
+    {
+      "id": "copper2_oxide",
+      "formula": "CuO",
+      "name_ru": "Оксид меди(II)",
+      "aliases": [
+        "оксид меди 2"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "чёрный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Основный оксид."
+    },
+    {
+      "id": "copper1_oxide",
+      "formula": "Cu2O",
+      "name_ru": "Оксид меди(I)",
+      "aliases": [
+        "оксид меди 1"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "красный",
+        "кирпично-красный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    },
+    {
+      "id": "iron2_oxide",
+      "formula": "FeO",
+      "name_ru": "Оксид железа(II)",
+      "aliases": [
+        "оксид железа 2"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "чёрный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Основный оксид."
+    },
+    {
+      "id": "iron3_oxide",
+      "formula": "Fe2O3",
+      "name_ru": "Оксид железа(III)",
+      "aliases": [
+        "оксид железа 3"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "красно-бурый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Оксид железа."
+    },
+    {
+      "id": "zinc_oxide",
+      "formula": "ZnO",
+      "name_ru": "Оксид цинка",
+      "aliases": [
+        "оксид цинка"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Амфотерный оксид."
+    },
+    {
+      "id": "aluminum_oxide",
+      "formula": "Al2O3",
+      "name_ru": "Оксид алюминия",
+      "aliases": [
+        "глинозём"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "белый"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Амфотерный оксид."
+    },
+    {
+      "id": "carbon_dioxide",
+      "formula": "CO2",
+      "name_ru": "Диоксид углерода",
+      "aliases": [
+        "углекислый газ"
+      ],
+      "category": "oxide",
+      "state": "gas",
+      "color": [
+        "бесцветный"
+      ],
+      "solubility": [
+        "растворяется в воде"
+      ],
+      "hazard": "низкая",
+      "notes": "Газ."
+    },
+    {
+      "id": "sulfur_dioxide",
+      "formula": "SO2",
+      "name_ru": "Диоксид серы",
+      "aliases": [
+        "сернистый газ"
+      ],
+      "category": "oxide",
+      "state": "gas",
+      "color": [
+        "бесцветный"
+      ],
+      "solubility": [
+        "растворяется в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Газ с резким запахом."
+    },
+    {
+      "id": "ammonia",
+      "formula": "NH3",
+      "name_ru": "Аммиак",
+      "aliases": [
+        "аммиак"
+      ],
+      "category": "base",
+      "state": "gas",
+      "color": [
+        "бесцветный"
+      ],
+      "solubility": [
+        "очень хорошо растворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Газ."
+    },
+    {
+      "id": "ammonium_hydroxide",
+      "formula": "NH4OH",
+      "name_ru": "Гидроксид аммония",
+      "aliases": [
+        "аммиачная вода"
+      ],
+      "category": "base",
+      "state": "aqueous",
+      "color": [
+        "бесцветная"
+      ],
+      "solubility": [
+        "смешивается с водой"
+      ],
+      "hazard": "раздражающее",
+      "notes": "Раствор аммиака."
+    },
+    {
+      "id": "silver_oxide",
+      "formula": "Ag2O",
+      "name_ru": "Оксид серебра",
+      "aliases": [
+        "оксид серебра"
+      ],
+      "category": "oxide",
+      "state": "solid",
+      "color": [
+        "бурый",
+        "чёрный"
+      ],
+      "solubility": [
+        "нерастворим в воде"
+      ],
+      "hazard": "токсично",
+      "notes": "Осадок."
+    }
+  ],
   "template_reports": [
     "В данной лабораторной работе была проведена качественная реакция на ионы",
     "Цель работы: определить состав вещества методом качественного анализа",
