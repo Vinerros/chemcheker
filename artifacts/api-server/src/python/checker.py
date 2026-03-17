@@ -480,90 +480,249 @@ def check_reference_data(text, extracted):
 
     return issues
 
-# ── equation balancer ─────────────────────────────────────────────────────────
+# ── equation parsing & balancing ──────────────────────────────────────────────
 
-def parse_formula(formula_str):
-    """Parse a chemical formula into element counts."""
-    element_pattern = re.compile(r'([A-Z][a-z]?)(\d*)')
-    counts = Counter()
-    for elem, num in element_pattern.findall(formula_str):
-        counts[elem] += int(num) if num else 1
+# State-notation suffixes Tesseract / students write after formulas
+_STATE_NOTATIONS = ['(s)', '(g)', '(l)', '(aq)', '(т)', '(г)', '(ж)', '(р)']
+
+
+def normalize_equation_text(eq: str) -> str:
+    """
+    Normalise a raw equation string before any parsing.
+
+    Operations (in order):
+    1. Arrows  : ->, =>, —>, ⟶  →  →
+    2. State notations: (s), (g), (l), (aq), (т), (г), (ж), (р)  removed
+    3. Precipitate / gas markers: ↓ ↑  removed
+    4. Complex bracket spacing: K3 [Fe(CN)6]  →  K3[Fe(CN)6]
+    5. Hydrate spacing: CrCl3 6H2O  →  CrCl3·6H2O  (also handles CrCl3·6H2O already)
+    6. Collapse multiple spaces
+    """
+    # 1. Arrow normalisation
+    eq = re.sub(r'(?:=>|—>|⟶|->)', '→', eq)
+    # 2. State notations
+    for note in _STATE_NOTATIONS:
+        eq = eq.replace(note, '')
+    # 3. Precipitate / gas markers
+    eq = re.sub(r'[↓↑]', '', eq)
+    # 4. Space between formula-char and opening square bracket
+    #    e.g. "K3 [Fe" → "K3[Fe",  "Fe(CN)6] + K3 [Fe" keeps working
+    eq = re.sub(r'([A-Za-z0-9)\]])\s+\[', r'\1[', eq)
+    # 5. Hydrate: "CrCl3 6H2O" → "CrCl3·6H2O"
+    #    Matches: letter/digit/bracket, whitespace, optional digit(s), H2O
+    eq = re.sub(r'([A-Za-z0-9)\]])\s+(\d*H2O\b)', r'\1·\2', eq)
+    # Also accept already-correct "CrCl3·6H2O" — leave alone
+    # 6. Collapse runs of spaces
+    eq = re.sub(r'  +', ' ', eq).strip()
+    return eq
+
+
+def parse_term(term: str) -> dict:
+    """
+    Split a single term (possibly with leading coefficient) into
+    {'coeff': int, 'formula': str}.
+
+    Examples:
+      '2FeCl3'        → coeff=2, formula='FeCl3'
+      '2 FeCl3'       → coeff=2, formula='FeCl3'
+      'K4[Fe(CN)6]'   → coeff=1, formula='K4[Fe(CN)6]'
+      '3KSCN'         → coeff=3, formula='KSCN'
+    """
+    term = term.strip()
+    m = re.match(r'^(\d+)\s*([A-Z\[].*)$', term)
+    if m:
+        return {'coeff': int(m.group(1)), 'formula': m.group(2).strip()}
+    # No numeric prefix — coefficient is implicitly 1
+    m = re.match(r'^([A-Z\[].*)$', term)
+    if m:
+        return {'coeff': 1, 'formula': m.group(1).strip()}
+    return {'coeff': 1, 'formula': term}
+
+
+def split_equation(eq: str):
+    """
+    Normalise *eq* and split it into left/right term lists.
+
+    Returns a dict  {'left': [...], 'right': [...]}  where each element is the
+    result of parse_term(), or None if the equation has no recognisable arrow.
+    """
+    eq = normalize_equation_text(eq)
+    if '→' not in eq:
+        return None
+    left_str, right_str = eq.split('→', 1)
+    left_terms  = [parse_term(t) for t in left_str.split('+')  if t.strip()]
+    right_terms = [parse_term(t) for t in right_str.split('+') if t.strip()]
+    return {'left': left_terms, 'right': right_terms, 'normalised': eq}
+
+
+def count_atoms(formula: str) -> Counter:
+    """
+    Count atoms in a chemical formula.  Handles:
+      - Parentheses with multiplier:   Pb(NO3)2
+      - Square brackets with mult.:    K4[Fe(CN)6]
+      - Hydrates via middle dot (·):   CrCl3·6H2O
+      - Nested brackets:               Ca3(PO4)2, (NH4)2SO4
+
+    Returns a Counter {element_symbol: total_count}.
+    Uses a simple stack-based recursive descent; does NOT call eval().
+    """
+
+    def _parse(s: str, pos: int) -> tuple:
+        """
+        Parse from position *pos* until a closing bracket or end of string.
+        Returns (Counter, new_pos).
+        """
+        counts: Counter = Counter()
+        n = len(s)
+        while pos < n:
+            c = s[pos]
+
+            # Opening bracket – recurse
+            if c in '([':
+                child, pos = _parse(s, pos + 1)
+                # Read multiplier after the closing bracket
+                j = pos
+                while j < n and s[j].isdigit():
+                    j += 1
+                mult = int(s[pos:j]) if j > pos else 1
+                pos = j
+                for elem, cnt in child.items():
+                    counts[elem] += cnt * mult
+
+            # Closing bracket – return to parent
+            elif c in ')]':
+                return counts, pos + 1
+
+            # Uppercase letter → start of element symbol
+            elif c.isupper():
+                j = pos + 1
+                while j < n and s[j].islower():
+                    j += 1
+                elem = s[pos:j]
+                pos = j
+                # Subscript digits
+                k = pos
+                while k < n and s[k].isdigit():
+                    k += 1
+                subscript = int(s[pos:k]) if k > pos else 1
+                pos = k
+                counts[elem] += subscript
+
+            else:
+                pos += 1   # skip unexpected character
+
+        return counts, pos
+
+    # Handle hydrates: split on · and accumulate each fragment
+    if '·' in formula:
+        result: Counter = Counter()
+        for fragment in formula.split('·'):
+            fragment = fragment.strip()
+            # fragment may be "6H2O" – the leading digit belongs to the whole fragment
+            m = re.match(r'^(\d+)([A-Z].*)$', fragment)
+            if m:
+                mult = int(m.group(1))
+                sub, _ = _parse(m.group(2), 0)
+                for elem, cnt in sub.items():
+                    result[elem] += cnt * mult
+            else:
+                sub, _ = _parse(fragment, 0)
+                result.update(sub)
+        return result
+
+    counts, _ = _parse(formula, 0)
     return counts
 
-def parse_equation_side(side_str):
-    """Parse one side of a chemical equation into list of (coefficient, formula) tuples."""
-    side_str = side_str.strip()
-    term_pattern = re.compile(r'(\d*)\s*([A-Z][A-Za-z0-9()·]+)')
-    terms = []
-    for coeff_str, formula in term_pattern.findall(side_str):
-        coeff = int(coeff_str) if coeff_str else 1
-        terms.append((coeff, formula))
-    return terms
 
-def count_atoms(side_terms):
-    """Count total atoms on one side of an equation."""
-    total = Counter()
-    for coeff, formula in side_terms:
-        parsed = parse_formula(formula)
-        for elem, count in parsed.items():
-            total[elem] += coeff * count
-    return total
+def validate_equation(eq: str) -> dict:
+    """
+    Full pipeline: normalise → split → count atoms → compare.
 
-def check_equation_balance(equation_str):
-    """Check if a chemical equation is balanced. Returns (is_balanced, detail)."""
-    # Normalize arrow
-    for arrow in ['→', '->', '⟶', '=']:
-        if arrow in equation_str:
-            parts = equation_str.split(arrow, 1)
-            break
-    else:
-        return None, "Стрелка реакции не найдена"
+    Returns a dict:
+      status  : 'ok' | 'error_balancing' | 'unparsed'
+      balanced: True | False | None
+      detail  : human-readable Russian explanation
+      left_atoms / right_atoms : dicts (present when status != 'unparsed')
+      unbalanced_elements : list of strings (present when status == 'error_balancing')
+      normalised : normalised equation string
+    """
+    split = split_equation(eq)
+    if split is None:
+        return {
+            'status': 'unparsed',
+            'balanced': None,
+            'detail': 'Стрелка реакции не найдена',
+            'normalised': eq,
+        }
 
-    if len(parts) != 2:
-        return None, "Невалидное уравнение"
-
-    left_str, right_str = parts
-    # Remove state notations (s), (g), (l), (aq), ↓, ↑
-    for notation in ['(s)', '(g)', '(l)', '(aq)', '↓', '↑', '(т)', '(г)', '(ж)', '(р)']:
-        left_str = left_str.replace(notation, '')
-        right_str = right_str.replace(notation, '')
-
-    # Split by +
-    left_terms_strs = [t.strip() for t in left_str.split('+') if t.strip()]
-    right_terms_strs = [t.strip() for t in right_str.split('+') if t.strip()]
-
-    left_terms = []
-    for t in left_terms_strs:
-        parsed = parse_equation_side(t)
-        left_terms.extend(parsed)
-
-    right_terms = []
-    for t in right_terms_strs:
-        parsed = parse_equation_side(t)
-        right_terms.extend(parsed)
+    left_terms  = split['left']
+    right_terms = split['right']
 
     if not left_terms or not right_terms:
-        return None, "Не удалось распознать формулы в уравнении"
+        return {
+            'status': 'unparsed',
+            'balanced': None,
+            'detail': 'Не удалось разобрать вещества в уравнении',
+            'normalised': split['normalised'],
+        }
 
-    left_atoms = count_atoms(left_terms)
-    right_atoms = count_atoms(right_terms)
+    # Accumulate atom counts for each side
+    try:
+        left_atoms: Counter = Counter()
+        for term in left_terms:
+            atoms = count_atoms(term['formula'])
+            if not atoms:
+                raise ValueError(f"Пустой счёт атомов для '{term['formula']}'")
+            for elem, cnt in atoms.items():
+                left_atoms[elem] += term['coeff'] * cnt
 
-    # Compare
-    all_elements = set(left_atoms.keys()) | set(right_atoms.keys())
+        right_atoms: Counter = Counter()
+        for term in right_terms:
+            atoms = count_atoms(term['formula'])
+            if not atoms:
+                raise ValueError(f"Пустой счёт атомов для '{term['formula']}'")
+            for elem, cnt in atoms.items():
+                right_atoms[elem] += term['coeff'] * cnt
+    except Exception as exc:
+        return {
+            'status': 'unparsed',
+            'balanced': None,
+            'detail': f'Ошибка разбора формулы: {exc}',
+            'normalised': split['normalised'],
+        }
+
+    all_elements = sorted(set(left_atoms) | set(right_atoms))
     unbalanced = []
-    for elem in sorted(all_elements):
+    for elem in all_elements:
         l = left_atoms.get(elem, 0)
         r = right_atoms.get(elem, 0)
         if l != r:
-            unbalanced.append(f"{elem}: {l} (лев.) ≠ {r} (прав.)")
+            unbalanced.append(f'{elem}: {l}←→{r}')
 
     if unbalanced:
-        return False, "Дисбаланс атомов: " + "; ".join(unbalanced)
-    else:
-        return True, "Уравнение сбалансировано"
+        return {
+            'status': 'error_balancing',
+            'balanced': False,
+            'detail': 'Дисбаланс: ' + ', '.join(unbalanced),
+            'left_atoms': dict(left_atoms),
+            'right_atoms': dict(right_atoms),
+            'unbalanced_elements': unbalanced,
+            'normalised': split['normalised'],
+        }
+
+    return {
+        'status': 'ok',
+        'balanced': True,
+        'detail': 'Уравнение сбалансировано',
+        'left_atoms': dict(left_atoms),
+        'right_atoms': dict(right_atoms),
+        'unbalanced_elements': [],
+        'normalised': split['normalised'],
+    }
+
 
 def check_equations(extracted):
-    """Check all found equations."""
+    """Check all found equations using validate_equation()."""
     issues = []
     equations = extracted.get("equations", [])
 
@@ -579,22 +738,25 @@ def check_equations(extracted):
         return issues
 
     for eq in equations:
-        is_balanced, detail = check_equation_balance(eq)
-        short_eq = eq[:80] + "..." if len(eq) > 80 else eq
-        if is_balanced is None:
+        result = validate_equation(eq)
+        short_eq = result['normalised']
+        if len(short_eq) > 80:
+            short_eq = short_eq[:77] + '...'
+
+        if result['status'] == 'unparsed':
             issues.append({
                 "severity": "warning",
                 "category": "equation",
-                "message": f"Не удалось проверить уравнение",
-                "detail": f"{detail}: {short_eq}",
+                "message": "Не удалось проверить уравнение",
+                "detail": f"{result['detail']}: {short_eq}",
                 "found": short_eq,
                 "expected": None
             })
-        elif is_balanced:
+        elif result['status'] == 'ok':
             issues.append({
                 "severity": "ok",
                 "category": "equation",
-                "message": f"Уравнение сбалансировано",
+                "message": "Уравнение сбалансировано",
                 "detail": short_eq,
                 "found": short_eq,
                 "expected": None
@@ -603,13 +765,14 @@ def check_equations(extracted):
             issues.append({
                 "severity": "error",
                 "category": "equation",
-                "message": f"Уравнение не сбалансировано",
-                "detail": detail,
+                "message": "Уравнение не сбалансировано",
+                "detail": result['detail'],
                 "found": short_eq,
                 "expected": "Сбалансированное уравнение"
             })
 
     return issues
+
 
 # ── calculation checker ───────────────────────────────────────────────────────
 
