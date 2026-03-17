@@ -8,7 +8,11 @@
       "boilingPoint": 1413,
       "color": "белый",
       "molarMass": 58.44,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид натрия", "sodium chloride", "поваренная соль", "table salt",
+        "nacl", "МаС!", "МасL", "NaCL", "Nacl", "наcl"
+      ]
     },
     {
       "formula": "CuSO4",
@@ -18,7 +22,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 159.6,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "сульфат меди", "copper sulfate", "copper(ii) sulfate",
+        "cuso4", "CuS04", "CuSО4", "СuSO4"
+      ]
     },
     {
       "formula": "CuSO4·5H2O",
@@ -28,7 +36,11 @@
       "boilingPoint": null,
       "color": "синий",
       "molarMass": 249.7,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "медный купорос", "blue vitriol", "купорос",
+        "cuso4·5h2o", "CuS04·5H2O"
+      ]
     },
     {
       "formula": "H2O",
@@ -38,7 +50,10 @@
       "boilingPoint": 100,
       "color": "бесцветный",
       "molarMass": 18.02,
-      "solubility": "растворитель"
+      "solubility": "растворитель",
+      "aliases": [
+        "вода", "water", "h2o", "Н2О", "H20", "н2о"
+      ]
     },
     {
       "formula": "H2SO4",
@@ -48,7 +63,11 @@
       "boilingPoint": 337,
       "color": "бесцветный",
       "molarMass": 98.08,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "серная кислота", "sulfuric acid", "h2so4",
+        "Н2SO4", "H2S04", "Н2SО4", "H2S О4"
+      ]
     },
     {
       "formula": "HCl",
@@ -58,7 +77,11 @@
       "boilingPoint": -85.05,
       "color": "бесцветный",
       "molarMass": 36.46,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлороводородная кислота", "соляная кислота", "hydrochloric acid",
+        "hcl", "HC!", "НС!", "НCl", "HС!"
+      ]
     },
     {
       "formula": "NaOH",
@@ -68,7 +91,11 @@
       "boilingPoint": 1388,
       "color": "белый",
       "molarMass": 40.0,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "гидроксид натрия", "sodium hydroxide", "щёлочь", "едкий натр",
+        "naoh", "NaОН", "Na0H", "NаОН", "NаOH"
+      ]
     },
     {
       "formula": "KOH",
@@ -78,7 +105,11 @@
       "boilingPoint": 1327,
       "color": "белый",
       "molarMass": 56.1,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "гидроксид калия", "potassium hydroxide", "едкое кали",
+        "koh", "КОН", "KОН", "К0Н"
+      ]
     },
     {
       "formula": "Ca(OH)2",
@@ -88,7 +119,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 74.09,
-      "solubility": "малорастворим"
+      "solubility": "малорастворим",
+      "aliases": [
+        "гидроксид кальция", "calcium hydroxide", "гашёная известь", "slaked lime",
+        "ca(oh)2", "Са(ОН)2", "Ca(ОН)2", "Ca(0H)2", "Са(OH)2"
+      ]
     },
     {
       "formula": "CaCO3",
@@ -98,7 +133,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 100.09,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "карбонат кальция", "calcium carbonate", "мел", "известняк", "chalk", "limestone",
+        "caco3", "СаСО3", "CaСО3", "СaCO3"
+      ]
     },
     {
       "formula": "Na2CO3",
@@ -108,7 +147,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 105.99,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "карбонат натрия", "sodium carbonate", "сода", "кальцинированная сода", "washing soda",
+        "na2co3", "Nа2СО3", "Na2СО3", "Nа2CO3"
+      ]
     },
     {
       "formula": "KCl",
@@ -118,7 +161,11 @@
       "boilingPoint": 1420,
       "color": "белый",
       "molarMass": 74.55,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид калия", "potassium chloride",
+        "kcl", "КСl", "KC!", "КCl", "KСl"
+      ]
     },
     {
       "formula": "AgNO3",
@@ -128,7 +175,11 @@
       "boilingPoint": 444,
       "color": "белый",
       "molarMass": 169.87,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "нитрат серебра", "silver nitrate", "ляпис",
+        "agno3", "АдМОЗ", "AgN03", "Ад№О3", "AgNO8", "AgNQG", "АgNО3"
+      ]
     },
     {
       "formula": "BaCl2",
@@ -138,7 +189,11 @@
       "boilingPoint": 1560,
       "color": "белый",
       "molarMass": 208.23,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид бария", "barium chloride",
+        "bacl2", "ВаСl2", "BaC!2", "ВаCl2", "BaСl2"
+      ]
     },
     {
       "formula": "BaSO4",
@@ -148,7 +203,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 233.39,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "сульфат бария", "barium sulfate", "баритовая взвесь", "barytes",
+        "baso4", "ВаSО4", "BaS04", "ВaSO4"
+      ]
     },
     {
       "formula": "Fe2O3",
@@ -158,7 +217,11 @@
       "boilingPoint": null,
       "color": "красно-коричневый",
       "molarMass": 159.69,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "оксид железа(iii)", "iron(iii) oxide", "ржавчина", "rust", "гематит", "hematite",
+        "fe2o3", "Fе2О3", "Fe2О3", "FE2O3", "Ре2О3"
+      ]
     },
     {
       "formula": "FeO",
@@ -168,7 +231,11 @@
       "boilingPoint": null,
       "color": "чёрный",
       "molarMass": 71.85,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "оксид железа(ii)", "iron(ii) oxide",
+        "feo", "FeО", "FеO"
+      ]
     },
     {
       "formula": "Al2O3",
@@ -178,7 +245,11 @@
       "boilingPoint": 2977,
       "color": "белый",
       "molarMass": 101.96,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "оксид алюминия", "aluminum oxide", "alumina", "корунд", "corundum",
+        "al2o3", "Аl2О3", "Al2О3", "АL2O3"
+      ]
     },
     {
       "formula": "MgO",
@@ -188,7 +259,11 @@
       "boilingPoint": 3600,
       "color": "белый",
       "molarMass": 40.3,
-      "solubility": "малорастворим"
+      "solubility": "малорастворим",
+      "aliases": [
+        "оксид магния", "magnesium oxide", "magnesia", "периклаз",
+        "mgo", "МgО", "MgО", "МgO"
+      ]
     },
     {
       "formula": "ZnO",
@@ -198,7 +273,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 81.38,
-      "solubility": "нерастворим"
+      "solubility": "нерастворим",
+      "aliases": [
+        "оксид цинка", "zinc oxide", "цинковые белила", "zinc white",
+        "zno", "ZnО", "ZnO"
+      ]
     },
     {
       "formula": "ZnSO4",
@@ -208,7 +287,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 161.45,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "сульфат цинка", "zinc sulfate", "white vitriol",
+        "znso4", "ZnS04", "ZnSО4"
+      ]
     },
     {
       "formula": "Pb(NO3)2",
@@ -218,7 +301,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 331.2,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "нитрат свинца", "lead nitrate", "lead(ii) nitrate",
+        "pb(no3)2", "Рb(NO3)2", "Pb(NO3)2", "Рb(NО3)2"
+      ]
     },
     {
       "formula": "FeCl3",
@@ -228,7 +315,11 @@
       "boilingPoint": 315,
       "color": "коричнево-жёлтый",
       "molarMass": 162.2,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид железа(iii)", "iron(iii) chloride", "ferric chloride",
+        "fecl3", "FeC!3", "FеCl3", "FeCl8", "Fecl3"
+      ]
     },
     {
       "formula": "HNO3",
@@ -238,7 +329,11 @@
       "boilingPoint": 121,
       "color": "бесцветный",
       "molarMass": 63.01,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "азотная кислота", "nitric acid",
+        "hno3", "HNО3", "HN03", "НNО3", "НNO3"
+      ]
     },
     {
       "formula": "NH3",
@@ -248,7 +343,11 @@
       "boilingPoint": -33.35,
       "color": "бесцветный",
       "molarMass": 17.03,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "аммиак", "ammonia",
+        "nh3", "NН3", "NH8"
+      ]
     },
     {
       "formula": "NH4Cl",
@@ -258,7 +357,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 53.49,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид аммония", "ammonium chloride", "нашатырь", "sal ammoniac",
+        "nh4cl", "NH4C!", "NН4Cl", "NH4Сl"
+      ]
     },
     {
       "formula": "K2SO4",
@@ -268,7 +371,11 @@
       "boilingPoint": 1689,
       "color": "белый",
       "molarMass": 174.26,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "сульфат калия", "potassium sulfate",
+        "k2so4", "К2SO4", "K2S04", "К2SО4", "K2SО4"
+      ]
     },
     {
       "formula": "CuCl2",
@@ -278,7 +385,11 @@
       "boilingPoint": 993,
       "color": "жёлто-коричневый",
       "molarMass": 134.45,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "хлорид меди", "copper(ii) chloride", "cupric chloride",
+        "cucl2", "CuC!2", "CuCl", "СuCl2", "CuСl2"
+      ]
     },
     {
       "formula": "Na2SO4",
@@ -288,7 +399,11 @@
       "boilingPoint": null,
       "color": "белый",
       "molarMass": 142.04,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "сульфат натрия", "sodium sulfate", "глауберова соль", "glauber's salt",
+        "na2so4", "Nа2SО4", "Na2SО4", "Nа2SO4", "Na2S04"
+      ]
     },
     {
       "formula": "KMnO4",
@@ -298,9 +413,77 @@
       "boilingPoint": null,
       "color": "тёмно-фиолетовый",
       "molarMass": 158.04,
-      "solubility": "растворим"
+      "solubility": "растворим",
+      "aliases": [
+        "перманганат калия", "potassium permanganate", "марганцовка",
+        "kmno4", "КМnО4", "KMn04", "КMnO4", "KМnО4", "KMnO"
+      ]
     }
   ],
+  "ocr_aliases_global": {
+    "МаС!": "NaCl",
+    "МасL": "NaCl",
+    "NaCL": "NaCl",
+    "МаСl": "NaCl",
+    "АдМОЗ": "AgNO3",
+    "AgN03": "AgNO3",
+    "AgNO8": "AgNO3",
+    "AgNQG": "AgNO3",
+    "Ад№О3": "AgNO3",
+    "АgNО3": "AgNO3",
+    "H20": "H2O",
+    "Н2О": "H2O",
+    "Н2O": "H2O",
+    "H2S04": "H2SO4",
+    "Н2SO4": "H2SO4",
+    "Н2SО4": "H2SO4",
+    "HC!": "HCl",
+    "НС!": "HCl",
+    "НCl": "HCl",
+    "NaОН": "NaOH",
+    "Na0H": "NaOH",
+    "NаОН": "NaOH",
+    "NаOH": "NaOH",
+    "КОН": "KOH",
+    "KОН": "KOH",
+    "К0Н": "KOH",
+    "Са(ОН)2": "Ca(OH)2",
+    "Ca(ОН)2": "Ca(OH)2",
+    "Ca(0H)2": "Ca(OH)2",
+    "Са(OH)2": "Ca(OH)2",
+    "СаСО3": "CaCO3",
+    "CaСО3": "CaCO3",
+    "Nа2СО3": "Na2CO3",
+    "Na2СО3": "Na2CO3",
+    "Nа2CO3": "Na2CO3",
+    "К2SO4": "K2SO4",
+    "K2S04": "K2SO4",
+    "К2SО4": "K2SO4",
+    "CuS04": "CuSO4",
+    "CuSО4": "CuSO4",
+    "Ре2О3": "Fe2O3",
+    "Fe2О3": "Fe2O3",
+    "FеCl3": "FeCl3",
+    "FeC!3": "FeCl3",
+    "HNО3": "HNO3",
+    "HN03": "HNO3",
+    "НNО3": "HNO3",
+    "KMn04": "KMnO4",
+    "КМnО4": "KMnO4",
+    "KМnО4": "KMnO4",
+    "Nа2SО4": "Na2SO4",
+    "Na2SО4": "Na2SO4",
+    "Na2S04": "Na2SO4",
+    "Ваcl2": "BaCl2",
+    "ВаСl2": "BaCl2",
+    "BaC!2": "BaCl2",
+    "ВаSО4": "BaSO4",
+    "BaS04": "BaSO4",
+    "NH4C!": "NH4Cl",
+    "NН4Cl": "NH4Cl",
+    "ZnS04": "ZnSO4",
+    "ZnSО4": "ZnSO4"
+  },
   "template_reports": [
     "В данной лабораторной работе была проведена качественная реакция на ионы",
     "Цель работы: определить состав вещества методом качественного анализа",

@@ -21,11 +21,47 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(SCRIPT_DIR, "reference_db.json"), "r", encoding="utf-8") as f:
     REF_DB = json.load(f)
 
-SUBSTANCES_BY_FORMULA = {s["formula"]: s for s in REF_DB["substances"]}
-SUBSTANCES_BY_NAME = {}
-for s in REF_DB["substances"]:
-    SUBSTANCES_BY_NAME[s["name"].lower()] = s
-    SUBSTANCES_BY_NAME[s.get("name_en", "").lower()] = s
+def get_substances_index():
+    """
+    Build a three-way lookup index from the reference DB.
+    Returns:
+      raw             – list of all substance dicts
+      by_formula      – exact formula → substance  (e.g. "NaCl")
+      by_alias        – lowercase alias/name → substance  (aliases + formula + names)
+      ocr_aliases_global – OCR garble → correct string (applied during text cleanup)
+    """
+    substances = REF_DB["substances"]
+    by_formula = {}
+    by_alias = {}
+
+    for item in substances:
+        formula = item["formula"].strip()
+        by_formula[formula] = item
+
+        # formula itself (case-insensitive)
+        by_alias[formula.lower()] = item
+
+        # explicit aliases list
+        for alias in item.get("aliases", []):
+            by_alias[alias.strip().lower()] = item
+
+        # Russian and English names
+        for key in ("name", "name_en"):
+            val = item.get(key, "")
+            if val:
+                by_alias[val.strip().lower()] = item
+
+    return {
+        "raw": substances,
+        "by_formula": by_formula,
+        "by_alias": by_alias,
+        "ocr_aliases_global": REF_DB.get("ocr_aliases_global", {}),
+    }
+
+_IDX = get_substances_index()
+SUBSTANCES_BY_FORMULA = _IDX["by_formula"]
+SUBSTANCES_BY_ALIAS   = _IDX["by_alias"]
+OCR_ALIASES_GLOBAL    = _IDX["ocr_aliases_global"]
 
 TEMPLATE_REPORTS = REF_DB.get("template_reports", [])
 
@@ -167,33 +203,33 @@ def extract_text_from_image(image_bytes, lang="rus+eng"):
 def clean_ocr_text(text):
     """
     Clean common Tesseract OCR errors in Russian/chemistry text.
-    Fixes Cyrillic/Latin confusion in chemical formulas.
+    Pass 1: apply exact string substitutions from OCR_ALIASES_GLOBAL (database-driven).
+    Pass 2: apply structural regex fixes for Cyrillic/Latin confusion.
     """
     if not text:
         return text
 
-    # Common substitutions in mixed Russian+Latin OCR
-    # Chemical formula repair: Cyrillic letters misread in formulas
-    # Pattern: fix obvious formula-context mistakes
-    replacements = [
-        # Cyrillic С (looks like C) in what appears to be formulas
-        # We do this context-aware: only fix in obvious formula runs
-        (r'AgNQ(\d)', r'AgNO\1'),     # AgNQ3 → AgNO3
-        (r'N[aA]C[lL1]', 'NaCl'),      # NaCL, NacL → NaCl
-        (r'CuS[O0]4', 'CuSO4'),        # CuS04 → CuSO4
-        (r'H2S[O0]4', 'H2SO4'),        # H2S04 → H2SO4
-        (r'Na[O0]H', 'NaOH'),          # Na0H → NaOH
-        (r'([A-Za-z])([О0])([A-Za-z\d])', r'\g<1>O\3'),  # Cyrillic О in formulas
-        # Fix arrows
-        (r'->', '→'),
-        (r'—>', '→'),
-    ]
+    # Pass 1 – database-driven exact replacements (longest match first to avoid collisions)
+    for garble, correct in sorted(OCR_ALIASES_GLOBAL.items(), key=lambda x: -len(x[0])):
+        if garble in text:
+            text = text.replace(garble, correct)
 
-    for pattern, replacement in replacements:
+    # Pass 2 – regex structural fixes
+    regex_fixes = [
+        (r'AgNQ(\d)', r'AgNO\1'),                            # AgNQ3 → AgNO3
+        (r'\bN[aA]C[lL1]\b', 'NaCl'),                       # NaCL, NacL → NaCl
+        (r'\bCuS[O0]4\b', 'CuSO4'),                         # CuS04 → CuSO4
+        (r'\bH2S[O0]4\b', 'H2SO4'),                         # H2S04 → H2SO4
+        (r'\bNa[O0]H\b', 'NaOH'),                           # Na0H → NaOH
+        (r'([A-Za-z])([О])([A-Za-z\d])', r'\g<1>O\3'),      # Cyrillic О between Latin chars
+        (r'(?<![<\-])(?<!\-)->', '→'),                      # -> → →
+        (r'—>', '→'),                                        # —> → →
+    ]
+    for pattern, replacement in regex_fixes:
         text = re.sub(pattern, replacement, text)
 
-    # Remove spurious isolated characters that Tesseract hallucinates (e.g. single 'x', 'X')
-    text = re.sub(r'(?<!\S)X(?!\S)', '', text)
+    # Remove spurious isolated single uppercase letters Tesseract hallucinates
+    text = re.sub(r'(?<!\S)[X](?!\S)', '', text)
 
     return text
 
@@ -254,27 +290,35 @@ def extract_data(text):
     equations = []
     calculations = []
 
-    # Extract substance mentions with properties
+    # Collect melting points and colors from the full text (reused below per substance)
+    mp_matches_text  = MELTING_POINT_PATTERN.findall(text)
+    color_matches_text = COLOR_PATTERN.findall(text)
+
+    seen_formulas = set()
     substance_blocks = []
+
+    def _add_substance(data):
+        formula = data["formula"]
+        if formula in seen_formulas:
+            return
+        seen_formulas.add(formula)
+        block = {"name": data["name"], "formula": formula, "properties": {}}
+        if mp_matches_text:
+            block["properties"]["температура плавления"] = mp_matches_text[0].replace(",", ".")
+        if color_matches_text:
+            block["properties"]["цвет"] = color_matches_text[0].strip()
+        substance_blocks.append(block)
+
+    # Pass 1: exact formula match in text (case-sensitive – formulas are case-sensitive)
     for formula, data in SUBSTANCES_BY_FORMULA.items():
         if formula in text:
-            block = {"name": data["name"], "formula": formula, "properties": {}}
-            # Look for nearby melting point
-            mp_matches = MELTING_POINT_PATTERN.findall(text)
-            for mp in mp_matches:
-                block["properties"]["температура плавления"] = mp.replace(",", ".")
-            # Look for nearby color
-            color_matches = COLOR_PATTERN.findall(text)
-            for color in color_matches:
-                block["properties"]["цвет"] = color.strip()
-            substance_blocks.append(block)
+            _add_substance(data)
 
-    # Also look by name
-    for name, data in SUBSTANCES_BY_NAME.items():
-        if name and name.lower() in text.lower():
-            existing = any(s["formula"] == data["formula"] for s in substance_blocks)
-            if not existing:
-                substance_blocks.append({"name": data["name"], "formula": data["formula"], "properties": {}})
+    # Pass 2: alias / name match (case-insensitive) – catches Russian names, OCR garbles, etc.
+    text_lower = text.lower()
+    for alias, data in SUBSTANCES_BY_ALIAS.items():
+        if alias and alias in text_lower:
+            _add_substance(data)
 
     substances = substance_blocks[:20]  # cap to 20
 
