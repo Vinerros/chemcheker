@@ -1,0 +1,282 @@
+{
+  "version": "1.0",
+  "description": "Типовые реакции аналитической химии для предметной проверки уравнений",
+  "reactions": [
+
+    {
+      "id": "lead_iodide_precipitation",
+      "reactants_required": ["Pb(NO3)2", "KI"],
+      "products_expected": ["PbI2", "KNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["жёлтый осадок", "золотисто-жёлтый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение иодида свинца",
+      "balanced_example": "Pb(NO3)2 + 2KI → PbI2↓ + 2KNO3"
+    },
+
+    {
+      "id": "silver_chloride_from_nacl",
+      "reactants_required": ["AgNO3", "NaCl"],
+      "products_expected": ["AgCl", "NaNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый творожистый осадок", "белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение хлорида серебра (NaCl)",
+      "balanced_example": "AgNO3 + NaCl → AgCl↓ + NaNO3"
+    },
+
+    {
+      "id": "silver_chloride_from_kcl",
+      "reactants_required": ["AgNO3", "KCl"],
+      "products_expected": ["AgCl", "KNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый творожистый осадок", "белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение хлорида серебра (KCl)",
+      "balanced_example": "AgNO3 + KCl → AgCl↓ + KNO3"
+    },
+
+    {
+      "id": "silver_chloride_from_hcl",
+      "reactants_required": ["AgNO3", "HCl"],
+      "products_expected": ["AgCl", "HNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый творожистый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение хлорида серебра (HCl)",
+      "balanced_example": "AgNO3 + HCl → AgCl↓ + HNO3"
+    },
+
+    {
+      "id": "silver_chromate_precipitation",
+      "reactants_required": ["AgNO3", "K2Cr2O7"],
+      "products_expected": ["Ag2Cr2O7", "KNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["красно-коричневый осадок", "тёмно-красный осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение бихромата серебра",
+      "balanced_example": "2AgNO3 + K2Cr2O7 → Ag2Cr2O7↓ + 2KNO3"
+    },
+
+    {
+      "id": "iron3_thiocyanate_qualitative",
+      "reactants_required": ["FeCl3", "KSCN"],
+      "products_expected": ["Fe(SCN)3", "KCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["кроваво-красное окрашивание", "красный цвет"],
+      "reaction_type": "qualitative",
+      "name_ru": "Качественная реакция на Fe³⁺ с роданидом калия",
+      "balanced_example": "FeCl3 + 3KSCN → Fe(SCN)3 + 3KCl"
+    },
+
+    {
+      "id": "barium_oxalate_precipitation",
+      "reactants_required": ["BaCl2", "(NH4)2C2O4"],
+      "products_expected": ["BaC2O4", "NH4Cl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый осадок", "кристаллический осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение оксалата бария",
+      "balanced_example": "BaCl2 + (NH4)2C2O4 → BaC2O4↓ + 2NH4Cl"
+    },
+
+    {
+      "id": "calcium_oxalate_precipitation",
+      "reactants_required": ["CaCl2", "(NH4)2C2O4"],
+      "products_expected": ["CaC2O4", "NH4Cl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый мелкокристаллический осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение оксалата кальция",
+      "balanced_example": "CaCl2 + (NH4)2C2O4 → CaC2O4↓ + 2NH4Cl"
+    },
+
+    {
+      "id": "chromium_phosphate_precipitation",
+      "reactants_required": ["CrCl3", "K3PO4"],
+      "products_expected": ["CrPO4", "KCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["зелёный осадок", "фиолетовый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение фосфата хрома(III)",
+      "balanced_example": "CrCl3 + K3PO4 → CrPO4↓ + 3KCl"
+    },
+
+    {
+      "id": "chromium_hydroxide_precipitation",
+      "reactants_required": ["CrCl3", "NaOH"],
+      "products_expected": ["Cr(OH)3", "NaCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["серо-зелёный осадок", "зелёный осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение гидроксида хрома(III)",
+      "balanced_example": "CrCl3 + 3NaOH → Cr(OH)3↓ + 3NaCl"
+    },
+
+    {
+      "id": "manganese_phosphate_precipitation",
+      "reactants_required": ["MnSO4", "K3PO4"],
+      "products_expected": ["Mn3(PO4)2", "K2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["розовато-белый осадок", "розовый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение фосфата марганца(II)",
+      "balanced_example": "3MnSO4 + 2K3PO4 → Mn3(PO4)2↓ + 3K2SO4"
+    },
+
+    {
+      "id": "turnbulls_blue_feso4_k3fecn6",
+      "reactants_required": ["FeSO4", "K3[Fe(CN)6]"],
+      "products_expected": ["Fe3[Fe(CN)6]2", "K2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["синий осадок", "тёмно-синий осадок", "турнбулева синь"],
+      "reaction_type": "qualitative",
+      "name_ru": "Качественная реакция на Fe²⁺: турнбулева синь",
+      "balanced_example": "3FeSO4 + 2K3[Fe(CN)6] → Fe3[Fe(CN)6]2↓ + 3K2SO4"
+    },
+
+    {
+      "id": "prussian_blue_fecl3_k4fecn6",
+      "reactants_required": ["FeCl3", "K4[Fe(CN)6]"],
+      "products_expected": ["Fe4[Fe(CN)6]3", "KCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["берлинская лазурь", "синий осадок", "тёмно-синий"],
+      "reaction_type": "qualitative",
+      "name_ru": "Качественная реакция на Fe³⁺: берлинская лазурь",
+      "balanced_example": "4FeCl3 + 3K4[Fe(CN)6] → Fe4[Fe(CN)6]3↓ + 12KCl"
+    },
+
+    {
+      "id": "zinc_ferrocyanide_precipitation",
+      "reactants_required": ["ZnSO4", "K4[Fe(CN)6]"],
+      "products_expected": ["Zn2[Fe(CN)6]", "K2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение ферроцианида цинка",
+      "balanced_example": "2ZnSO4 + K4[Fe(CN)6] → Zn2[Fe(CN)6]↓ + 2K2SO4"
+    },
+
+    {
+      "id": "copper_ferrocyanide_precipitation",
+      "reactants_required": ["CuSO4", "K4[Fe(CN)6]"],
+      "products_expected": ["Cu2[Fe(CN)6]", "K2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["красно-коричневый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение ферроцианида меди(II)",
+      "balanced_example": "2CuSO4 + K4[Fe(CN)6] → Cu2[Fe(CN)6]↓ + 2K2SO4"
+    },
+
+    {
+      "id": "nickel_ferrocyanide_precipitation",
+      "reactants_required": ["NiSO4", "K4[Fe(CN)6]"],
+      "products_expected": ["Ni2[Fe(CN)6]", "K2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["зеленовато-белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение ферроцианида никеля(II)",
+      "balanced_example": "2NiSO4 + K4[Fe(CN)6] → Ni2[Fe(CN)6]↓ + 2K2SO4"
+    },
+
+    {
+      "id": "cobalt_ferrocyanide_precipitation",
+      "reactants_required": ["CoCl2", "K4[Fe(CN)6]"],
+      "products_expected": ["Co2[Fe(CN)6]", "KCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["голубовато-зелёный осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение ферроцианида кобальта(II)",
+      "balanced_example": "2CoCl2 + K4[Fe(CN)6] → Co2[Fe(CN)6]↓ + 4KCl"
+    },
+
+    {
+      "id": "calcium_carbonate_precipitation",
+      "reactants_required": ["Na2CO3", "CaCl2"],
+      "products_expected": ["CaCO3", "NaCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение карбоната кальция",
+      "balanced_example": "Na2CO3 + CaCl2 → CaCO3↓ + 2NaCl"
+    },
+
+    {
+      "id": "barium_sulfate_precipitation_h2so4",
+      "reactants_required": ["BaCl2", "H2SO4"],
+      "products_expected": ["BaSO4", "HCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый мелкокристаллический осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение сульфата бария (качественная на SO₄²⁻)",
+      "balanced_example": "BaCl2 + H2SO4 → BaSO4↓ + 2HCl"
+    },
+
+    {
+      "id": "iron2_hydroxide_precipitation",
+      "reactants_required": ["FeSO4", "NaOH"],
+      "products_expected": ["Fe(OH)2", "Na2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["зелёный осадок", "белый осадок буреющий на воздухе"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение гидроксида железа(II)",
+      "balanced_example": "FeSO4 + 2NaOH → Fe(OH)2↓ + Na2SO4"
+    },
+
+    {
+      "id": "iron3_hydroxide_precipitation",
+      "reactants_required": ["FeCl3", "NaOH"],
+      "products_expected": ["Fe(OH)3", "NaCl"],
+      "allowed_products_optional": [],
+      "observation_hints": ["красно-коричневый осадок", "бурый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение гидроксида железа(III)",
+      "balanced_example": "FeCl3 + 3NaOH → Fe(OH)3↓ + 3NaCl"
+    },
+
+    {
+      "id": "copper_hydroxide_precipitation",
+      "reactants_required": ["CuSO4", "NaOH"],
+      "products_expected": ["Cu(OH)2", "Na2SO4"],
+      "allowed_products_optional": [],
+      "observation_hints": ["голубой осадок", "синий осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение гидроксида меди(II)",
+      "balanced_example": "CuSO4 + 2NaOH → Cu(OH)2↓ + Na2SO4"
+    },
+
+    {
+      "id": "lead_sulfate_precipitation",
+      "reactants_required": ["Pb(NO3)2", "Na2SO4"],
+      "products_expected": ["PbSO4", "NaNO3"],
+      "allowed_products_optional": [],
+      "observation_hints": ["белый осадок"],
+      "reaction_type": "precipitation",
+      "name_ru": "Осаждение сульфата свинца",
+      "balanced_example": "Pb(NO3)2 + Na2SO4 → PbSO4↓ + 2NaNO3"
+    },
+
+    {
+      "id": "neutralization_hcl_naoh",
+      "reactants_required": ["HCl", "NaOH"],
+      "products_expected": ["NaCl", "H2O"],
+      "allowed_products_optional": [],
+      "observation_hints": ["нейтрализация", "pH = 7"],
+      "reaction_type": "neutralization",
+      "name_ru": "Нейтрализация HCl щёлочью NaOH",
+      "balanced_example": "HCl + NaOH → NaCl + H2O"
+    },
+
+    {
+      "id": "neutralization_h2so4_naoh",
+      "reactants_required": ["H2SO4", "NaOH"],
+      "products_expected": ["Na2SO4", "H2O"],
+      "allowed_products_optional": [],
+      "observation_hints": ["нейтрализация"],
+      "reaction_type": "neutralization",
+      "name_ru": "Нейтрализация H2SO4 щёлочью NaOH",
+      "balanced_example": "H2SO4 + 2NaOH → Na2SO4 + 2H2O"
+    }
+
+  ]
+}
