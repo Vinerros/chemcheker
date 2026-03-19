@@ -7,9 +7,9 @@ export default function Reference() {
   const { data: substances, isLoading, error } = useGetReferenceSubstances();
   const [search, setSearch] = useState("");
 
-  const filtered = substances?.filter(sub => 
-    sub.name.toLowerCase().includes(search.toLowerCase()) || 
-    sub.formula.toLowerCase().includes(search.toLowerCase())
+  const filtered = substances?.filter(sub =>
+    (sub.name ?? "").toLowerCase().includes(search.toLowerCase()) ||
+    (sub.formula ?? "").toLowerCase().includes(search.toLowerCase())
   ) || [];
 
   return (
