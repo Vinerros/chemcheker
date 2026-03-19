@@ -732,25 +732,24 @@ def validate_equation(eq: str) -> dict:
       observation_hints, products_match,
       missing_products, extra_products
     """
-    split = split_equation(eq)
-    if split is None:
+    def _unparsed(reason: str, norm: str) -> dict:
         return {
             'status': 'unparsed',
-            'balanced': None,
-            'detail': 'Стрелка реакции не найдена',
-            'normalised': eq,
+            'message': 'Не удалось разобрать уравнение',
+            'details': {'reason': reason},
+            'normalised': norm,
         }
+
+    split = split_equation(eq)
+    if split is None:
+        return _unparsed('Стрелка реакции не найдена (используйте → или ->)', eq)
 
     left_terms  = split['left']
     right_terms = split['right']
+    norm        = split['normalised']
 
     if not left_terms or not right_terms:
-        return {
-            'status': 'unparsed',
-            'balanced': None,
-            'detail': 'Не удалось разобрать вещества в уравнении',
-            'normalised': split['normalised'],
-        }
+        return _unparsed('Не удалось разобрать вещества в уравнении', norm)
 
     # Accumulate atom counts for each side
     try:
@@ -770,76 +769,210 @@ def validate_equation(eq: str) -> dict:
             for elem, cnt in atoms.items():
                 right_atoms[elem] += term['coeff'] * cnt
     except Exception as exc:
-        return {
-            'status': 'unparsed',
-            'balanced': None,
-            'detail': f'Ошибка разбора формулы: {exc}',
-            'normalised': split['normalised'],
-        }
+        return _unparsed(f'Ошибка разбора формулы: {exc}', norm)
 
+    # Build diff dict for every mismatched element
     all_elements = sorted(set(left_atoms) | set(right_atoms))
-    unbalanced = []
+    diff = {}
     for elem in all_elements:
         l = left_atoms.get(elem, 0)
         r = right_atoms.get(elem, 0)
         if l != r:
-            unbalanced.append(f'{elem}: {l}←→{r}')
+            diff[elem] = {'left': l, 'right': r}
 
-    if unbalanced:
+    if diff:
+        # Compact human-readable summary: "I: 2←→0, S: 0←→1"
+        diff_str = ', '.join(f"{e}: {v['left']}←→{v['right']}" for e, v in diff.items())
         return {
             'status': 'error_balancing',
-            'balanced': False,
-            'detail': 'Дисбаланс: ' + ', '.join(unbalanced),
-            'left_atoms': dict(left_atoms),
-            'right_atoms': dict(right_atoms),
-            'unbalanced_elements': unbalanced,
-            'normalised': split['normalised'],
+            'message': 'Уравнение не сбалансировано',
+            'details': {
+                'diff': diff,
+                'diff_summary': diff_str,
+                'left_atoms':  dict(left_atoms),
+                'right_atoms': dict(right_atoms),
+            },
+            'normalised': norm,
         }
 
-    # ── atoms are balanced: now check against reaction templates ─────────────
-    base = {
-        'balanced': True,
-        'left_atoms': dict(left_atoms),
-        'right_atoms': dict(right_atoms),
-        'unbalanced_elements': [],
-        'normalised': split['normalised'],
-    }
-
+    # ── atoms balanced → template matching ───────────────────────────────────
     tmatch = match_reaction_template(split)
 
     if tmatch is None:
-        # No template found for these reactants — equation is fine but unknown
-        return {**base,
-                'status': 'ok_unknown_template',
-                'detail': 'Уравнение сбалансировано; шаблон для данных реагентов не найден'}
+        return {
+            'status': 'ok_unknown_template',
+            'message': 'Уравнение сбалансировано, но шаблон реакции не найден в базе',
+            'details': {
+                'left_atoms':  dict(left_atoms),
+                'right_atoms': dict(right_atoms),
+            },
+            'normalised': norm,
+        }
 
     tmpl = tmatch['template']
-    tmpl_fields = {
+    common_tmpl = {
         'template_id':       tmpl.get('id'),
         'template_name_ru':  tmpl.get('name_ru', ''),
         'reaction_type':     tmpl.get('reaction_type', ''),
         'observation_hints': tmpl.get('observation_hints', []),
         'balanced_example':  tmpl.get('balanced_example', ''),
-        'products_match':    tmatch['products_match'],
-        'missing_products':  tmatch['missing_products'],
-        'extra_products':    tmatch['extra_products'],
     }
 
     if tmatch['products_match']:
-        detail = f"Уравнение сбалансировано и соответствует шаблону «{tmpl.get('name_ru', tmpl['id'])}»"
-        return {**base, **tmpl_fields, 'status': 'ok', 'detail': detail}
+        return {
+            'status': 'ok',
+            'message': f"Уравнение сбалансировано и соответствует шаблону «{tmpl.get('name_ru', tmpl['id'])}»",
+            'details': {
+                **common_tmpl,
+                'left_atoms':  dict(left_atoms),
+                'right_atoms': dict(right_atoms),
+            },
+            'normalised': norm,
+        }
     else:
-        missing_str = ', '.join(tmatch['missing_products'])
-        extra_str   = ', '.join(tmatch['extra_products'])
+        return {
+            'status': 'error_template',
+            'message': 'Реакция уравнена, но не соответствует ожидаемому шаблону',
+            'details': {
+                **common_tmpl,
+                'missing_products':    tmatch['missing_products'],
+                'unexpected_products': tmatch['extra_products'],
+                'left_atoms':          dict(left_atoms),
+                'right_atoms':         dict(right_atoms),
+            },
+            'normalised': norm,
+        }
+
+
+def _equation_issue(result: dict) -> dict:
+    """
+    Convert a validate_equation() result into a check-issue dict
+    with rich human-readable text for the front-end.
+
+    Returned dict always contains:
+      severity   : 'ok' | 'warning' | 'error'
+      category   : 'equation'
+      message    : short heading (Russian)
+      detail     : multi-sentence explanation (Russian)
+      found      : normalised equation string (truncated)
+      expected   : corrective hint or None
+      eq_status  : the raw validate_equation status string
+      eq_details : the raw details dict from validate_equation
+    """
+    status   = result['status']
+    norm     = result.get('normalised', '')
+    details  = result.get('details', {})
+    short_eq = norm if len(norm) <= 80 else norm[:77] + '...'
+
+    # ── unparsed ──────────────────────────────────────────────────────────────
+    if status == 'unparsed':
+        reason = details.get('reason', '')
+        return {
+            'severity': 'warning',
+            'category': 'equation',
+            'message':  'Не удалось проверить уравнение',
+            'detail':   (f'Уравнение «{short_eq}» не удалось разобрать. '
+                         f'Причина: {reason}. '
+                         f'Убедитесь, что стрелка записана как → или ->, '
+                         f'а формулы содержат только латинские буквы.'),
+            'found':      short_eq,
+            'expected':   None,
+            'eq_status':  status,
+            'eq_details': details,
+        }
+
+    # ── error_balancing ───────────────────────────────────────────────────────
+    if status == 'error_balancing':
+        diff     = details.get('diff', {})
+        diff_str = details.get('diff_summary', '')
+        # Build a verbose per-element explanation
+        lines = []
+        for elem, counts in diff.items():
+            l, r = counts['left'], counts['right']
+            if l > r:
+                lines.append(f'{elem}: слева {l}, справа {r} (лишний элемент слева)')
+            else:
+                lines.append(f'{elem}: слева {l}, справа {r} (не хватает слева)')
+        verbose = '; '.join(lines) if lines else diff_str
+        return {
+            'severity': 'error',
+            'category': 'equation',
+            'message':  'Уравнение не сбалансировано',
+            'detail':   (f'В уравнении «{short_eq}» количество атомов '
+                         f'слева и справа не совпадает. {verbose}. '
+                         f'Расставьте коэффициенты так, чтобы число атомов '
+                         f'каждого элемента совпадало на обеих сторонах.'),
+            'found':      short_eq,
+            'expected':   'Сбалансированное уравнение (равное число атомов с обеих сторон)',
+            'eq_status':  status,
+            'eq_details': details,
+        }
+
+    # ── error_template ────────────────────────────────────────────────────────
+    if status == 'error_template':
+        tmpl_name  = details.get('template_name_ru', details.get('template_id', ''))
+        missing    = details.get('missing_products', [])
+        unexpected = details.get('unexpected_products', [])
+        example    = details.get('balanced_example', '')
+        hints      = details.get('observation_hints', [])
+
         parts = []
-        if missing_str:
-            parts.append(f"ожидались продукты: {missing_str}")
-        if extra_str:
-            parts.append(f"лишние продукты: {extra_str}")
-        detail = (f"Атомы сбалансированы, но продукты не соответствуют шаблону "
-                  f"«{tmpl.get('name_ru', tmpl['id'])}»: " + '; '.join(parts))
-        return {**base, **tmpl_fields, 'status': 'error_template', 'detail': detail,
-                'balanced': True}
+        if missing:
+            parts.append(f'отсутствуют ожидаемые продукты: {", ".join(missing)}')
+        if unexpected:
+            parts.append(f'присутствуют неожиданные вещества: {", ".join(unexpected)}')
+        exp_text = example if example else (
+            'Продукты должны быть: ' + ', '.join(missing) if missing else '')
+
+        hint_str = f' Наблюдаемые признаки правильной реакции: {", ".join(hints)}.' if hints else ''
+
+        return {
+            'severity':  'error',
+            'category':  'equation',
+            'message':   f'Неверные продукты реакции — {tmpl_name}',
+            'detail':    (f'Уравнение «{short_eq}» атомарно сбалансировано, '
+                          f'но продукты не соответствуют шаблону «{tmpl_name}»: '
+                          f'{"; ".join(parts)}.{hint_str}'),
+            'found':      short_eq,
+            'expected':   exp_text,
+            'eq_status':  status,
+            'eq_details': details,
+        }
+
+    # ── ok ────────────────────────────────────────────────────────────────────
+    if status == 'ok':
+        tmpl_name = details.get('template_name_ru', '')
+        rtype     = details.get('reaction_type', '')
+        hints     = details.get('observation_hints', [])
+        hint_str  = f' Визуальный признак: {", ".join(hints)}.' if hints else ''
+        rtype_ru  = {'precipitation': 'осаждение', 'qualitative': 'качественная реакция',
+                     'neutralization': 'нейтрализация'}.get(rtype, rtype)
+        type_str  = f' Тип реакции: {rtype_ru}.' if rtype_ru else ''
+        return {
+            'severity':  'ok',
+            'category':  'equation',
+            'message':   f'Уравнение верно — {tmpl_name}',
+            'detail':    (f'Уравнение «{short_eq}» сбалансировано '
+                          f'и соответствует шаблону «{tmpl_name}».{type_str}{hint_str}'),
+            'found':      short_eq,
+            'expected':   None,
+            'eq_status':  status,
+            'eq_details': details,
+        }
+
+    # ── ok_unknown_template ───────────────────────────────────────────────────
+    return {
+        'severity':  'ok',
+        'category':  'equation',
+        'message':   'Уравнение сбалансировано',
+        'detail':    (f'Уравнение «{short_eq}» сбалансировано, '
+                      f'но шаблон реакции для данного набора реагентов '
+                      f'не найден в базе. Предметная проверка продуктов не выполнена.'),
+        'found':      short_eq,
+        'expected':   None,
+        'eq_status':  status,
+        'eq_details': details,
+    }
 
 
 def check_equations(extracted):
@@ -851,79 +984,17 @@ def check_equations(extracted):
         issues.append({
             "severity": "warning",
             "category": "equation",
-            "message": "Химические уравнения в тексте не найдены",
-            "detail": "Проверьте формат уравнений: используйте '→' или '->' для стрелки",
-            "found": None,
-            "expected": None
+            "message":  "Химические уравнения в тексте не найдены",
+            "detail":   ("В тексте отчёта не обнаружено ни одного химического уравнения. "
+                         "Убедитесь, что уравнения реакций записаны в формате "
+                         "«левая часть → правая часть» (стрелка → или ->)."),
+            "found":    None,
+            "expected": None,
         })
         return issues
 
     for eq in equations:
-        result = validate_equation(eq)
-        short_eq = result['normalised']
-        if len(short_eq) > 80:
-            short_eq = short_eq[:77] + '...'
-
-        status = result['status']
-
-        if status == 'unparsed':
-            issues.append({
-                "severity": "warning",
-                "category": "equation",
-                "message": "Не удалось проверить уравнение",
-                "detail": f"{result['detail']}: {short_eq}",
-                "found": short_eq,
-                "expected": None,
-            })
-
-        elif status == 'error_balancing':
-            issues.append({
-                "severity": "error",
-                "category": "equation",
-                "message": "Уравнение не сбалансировано",
-                "detail": result['detail'],
-                "found": short_eq,
-                "expected": "Сбалансированное уравнение",
-            })
-
-        elif status == 'error_template':
-            hint = result.get('balanced_example', '')
-            exp_msg = hint if hint else "Продукты по шаблону: " + ', '.join(
-                result.get('missing_products', []))
-            issues.append({
-                "severity": "error",
-                "category": "equation",
-                "message": f"Неверные продукты реакции — {result.get('template_name_ru', '')}",
-                "detail": result['detail'],
-                "found": short_eq,
-                "expected": exp_msg,
-                "template_id": result.get('template_id'),
-                "observation_hints": result.get('observation_hints', []),
-            })
-
-        elif status == 'ok':
-            obs = result.get('observation_hints', [])
-            obs_str = f" Признаки: {', '.join(obs)}." if obs else ""
-            issues.append({
-                "severity": "ok",
-                "category": "equation",
-                "message": f"Уравнение верно — {result.get('template_name_ru', short_eq)}",
-                "detail": result['detail'] + obs_str,
-                "found": short_eq,
-                "expected": None,
-                "template_id": result.get('template_id'),
-                "observation_hints": obs,
-            })
-
-        else:  # ok_unknown_template
-            issues.append({
-                "severity": "ok",
-                "category": "equation",
-                "message": "Уравнение сбалансировано (шаблон не найден)",
-                "detail": short_eq,
-                "found": short_eq,
-                "expected": None,
-            })
+        issues.append(_equation_issue(validate_equation(eq)))
 
     return issues
 
