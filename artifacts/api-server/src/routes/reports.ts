@@ -2,14 +2,16 @@ import { Router, type IRouter, type Request, type Response } from "express";
 import { spawn } from "child_process";
 import multer from "multer";
 import path from "path";
-import { fileURLToPath } from "url";
 
 const router: IRouter = Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 50 * 1024 * 1024 } });
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const CHECKER_SCRIPT = path.resolve(__dirname, "../python/checker.py");
+// Resolved from workspace root (process.cwd()) so the path is correct
+// whether running via tsx in dev or from the bundled dist/index.cjs in production.
+const CHECKER_SCRIPT = path.resolve(
+  process.cwd(),
+  "artifacts/api-server/src/python/checker.py"
+);
 
 const CHECKER_TIMEOUT_MS = 120_000; // 2 minutes — OCR multi-strategy can take time
 
