@@ -15,37 +15,54 @@ function colorDisplay(sub: Substance): string {
   return sub.color;
 }
 
-function tempDisplay(sub: Substance): { label: string; value: string } | null {
+/**
+ * Returns both Tпл and Tразл values when available, as separate items.
+ * If only one exists, returns just that one.
+ */
+function tempRows(sub: Substance): { label: string; value: string }[] {
+  const rows: { label: string; value: string }[] = [];
   if (sub.meltingPointC != null)
-    return { label: "Tпл", value: `${sub.meltingPointC} °C` };
+    rows.push({ label: "Tпл", value: `${sub.meltingPointC} °C` });
   if (sub.decompositionTempC != null)
-    return { label: "Tразл", value: `${sub.decompositionTempC} °C` };
-  return null;
+    rows.push({ label: "Tразл", value: `${sub.decompositionTempC} °C` });
+  return rows;
 }
 
-function solubilityDisplay(sub: Substance): string {
-  if (sub.solubilityEffective && sub.solubilityEffective !== "—")
-    return sub.solubilityEffective;
-  if (sub.solubility && sub.solubility !== "—") return sub.solubility;
-  return "—";
+/**
+ * Best solubility text to display.
+ * Priority: solubilityEffective (numeric) → solubilityWater.qualitative → legacy solubility
+ */
+function solubilityDisplay(sub: Substance & { solubilityWater?: { qualitative?: string } }): {
+  text: string;
+  isNumeric: boolean;
+} {
+  if (sub.solubilityEffective && sub.solubilityEffective !== "—") {
+    // Check if it looks like a numeric measurement (contains "g/")
+    const isNumeric = sub.solubilityEffective.includes("g/") || sub.solubilityEffective.includes(" мл");
+    return { text: sub.solubilityEffective, isNumeric };
+  }
+  const qual = sub.solubilityWater?.qualitative;
+  if (qual && qual !== "—") return { text: qual, isNumeric: false };
+  if (sub.solubility && sub.solubility !== "—") return { text: sub.solubility as string, isNumeric: false };
+  return { text: "—", isNumeric: false };
 }
 
 const STABILITY_LABEL: Record<string, string> = {
-  stable:            "устойчив",
-  sensitive:         "чувствителен",
-  reactive:          "реагирует",
-  hygroscopic:       "гигроскопичен",
+  stable:             "устойчив",
+  sensitive:          "чувствителен",
+  reactive:           "реагирует",
+  hygroscopic:        "гигроскопичен",
   highly_hygroscopic: "сильно гигроскопичен",
-  unknown:           "—",
+  unknown:            "—",
 };
 
 const STABILITY_COLOR: Record<string, string> = {
-  stable:            "text-emerald-600",
-  sensitive:         "text-amber-600",
-  reactive:          "text-red-600",
-  hygroscopic:       "text-sky-600",
+  stable:             "text-emerald-600",
+  sensitive:          "text-amber-600",
+  reactive:           "text-red-600",
+  hygroscopic:        "text-sky-600",
   highly_hygroscopic: "text-sky-700",
-  unknown:           "text-muted-foreground",
+  unknown:            "text-muted-foreground",
 };
 
 function StabilityBadge({ value }: { value: string }) {
@@ -65,14 +82,26 @@ const SOLUB_CODE_LABEL: Record<string, string> = {
   insoluble:             "нерастворим",
 };
 
+/**
+ * Show stability grid only when there's something meaningful:
+ * at least one field is NOT "stable" and NOT "unknown".
+ */
+function hasNotableStability(st: Substance["stability"]): boolean {
+  if (!st) return false;
+  const notable = ["sensitive", "reactive", "hygroscopic", "highly_hygroscopic"];
+  return notable.includes(st.air) || notable.includes(st.light) || notable.includes(st.moisture);
+}
+
 // ── card ──────────────────────────────────────────────────────────────────────
 
-function SubstanceCard({ sub, index }: { sub: Substance; index: number }) {
-  const temp = tempDisplay(sub);
-  const sol  = solubilityDisplay(sub);
-  const st   = sub.stability;
+type SubstanceExt = Substance & { solubilityWater?: { qualitative?: string } };
 
-  const hasStability = st && (st.air !== "unknown" || st.light !== "unknown" || st.moisture !== "unknown");
+function SubstanceCard({ sub, index }: { sub: SubstanceExt; index: number }) {
+  const temps = tempRows(sub);
+  const { text: solText, isNumeric: solNumeric } = solubilityDisplay(sub);
+  const st = sub.stability;
+
+  const showStability = hasNotableStability(st);
   const footerNote = sub.colorNotes || st?.notes || null;
 
   return (
@@ -112,11 +141,17 @@ function SubstanceCard({ sub, index }: { sub: Substance; index: number }) {
           {colorDisplay(sub) || "—"}
         </Row>
 
-        {/* Temperature */}
-        {temp ? (
-          <Row icon={<ThermometerSun className="w-4 h-4 text-muted-foreground" />} label={temp.label}>
-            {temp.value}
-          </Row>
+        {/* Temperature(s) — show both Tпл and Tразл when present */}
+        {temps.length > 0 ? (
+          temps.map(t => (
+            <Row
+              key={t.label}
+              icon={<ThermometerSun className="w-4 h-4 text-muted-foreground" />}
+              label={t.label}
+            >
+              {t.value}
+            </Row>
+          ))
         ) : (
           <Row icon={<ThermometerSun className="w-4 h-4 text-muted-foreground" />} label="Tпл / Tразл">
             —
@@ -126,38 +161,27 @@ function SubstanceCard({ sub, index }: { sub: Substance; index: number }) {
         {/* Solubility */}
         <Row icon={<Droplets className="w-4 h-4 text-primary/70" />} label="Растворимость">
           <span>
-            {sol}
-            {sub.solubilityCode && sub.solubilityCode !== "unknown" && SOLUB_CODE_LABEL[sub.solubilityCode] && (
-              <span className="ml-1 text-xs text-muted-foreground">
+            {solText}
+            {/* Only append code badge when the effective text is a numeric measurement */}
+            {solNumeric && sub.solubilityCode && sub.solubilityCode !== "unknown" && SOLUB_CODE_LABEL[sub.solubilityCode] && (
+              <span className="ml-1.5 text-xs text-muted-foreground">
                 ({SOLUB_CODE_LABEL[sub.solubilityCode]})
               </span>
             )}
           </span>
         </Row>
 
-        {/* Stability */}
-        {hasStability && (
+        {/* Stability — only shown when at least one value is noteworthy */}
+        {showStability && st && (
           <div className="pt-2 border-t border-border/40">
             <div className="text-xs text-muted-foreground font-medium mb-1.5 flex items-center gap-1.5">
               <FlaskConical className="w-3.5 h-3.5" />
               Устойчивость
             </div>
             <div className="grid grid-cols-3 gap-1 text-xs">
-              <StabilityItem
-                icon={<Wind className="w-3 h-3" />}
-                label="воздух"
-                value={st!.air}
-              />
-              <StabilityItem
-                icon={<Sun className="w-3 h-3" />}
-                label="свет"
-                value={st!.light}
-              />
-              <StabilityItem
-                icon={<Waves className="w-3 h-3" />}
-                label="влага"
-                value={st!.moisture}
-              />
+              <StabilityItem icon={<Wind className="w-3 h-3" />}  label="воздух" value={st.air}      />
+              <StabilityItem icon={<Sun className="w-3 h-3" />}   label="свет"   value={st.light}    />
+              <StabilityItem icon={<Waves className="w-3 h-3" />} label="влага"  value={st.moisture} />
             </div>
           </div>
         )}
@@ -200,7 +224,7 @@ export default function Reference() {
   const { data: substances, isLoading, error } = useGetReferenceSubstances();
   const [search, setSearch] = useState("");
 
-  const filtered = substances?.filter(sub =>
+  const filtered = (substances as SubstanceExt[] | undefined)?.filter(sub =>
     (sub.name ?? "").toLowerCase().includes(search.toLowerCase()) ||
     (sub.formula ?? "").toLowerCase().includes(search.toLowerCase())
   ) ?? [];
