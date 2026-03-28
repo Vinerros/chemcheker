@@ -381,18 +381,18 @@
       "hazard": "коррозионная",
       "notes": "Сильное основание.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "reacts",
+        "light": "stable",
+        "moisture": "highly_hygroscopic",
+        "notes": "Активно поглощает CO₂ и влагу из воздуха; при растворении сильно выделяет тепло"
       },
-      "meltingPointC": null,
+      "meltingPointC": 318,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 111,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -413,18 +413,18 @@
       "hazard": "коррозионная",
       "notes": "Сильное основание.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "reacts",
+        "light": "stable",
+        "moisture": "highly_hygroscopic",
+        "notes": "Поглощает CO₂ и влагу из воздуха; при растворении сильно выделяет тепло"
       },
-      "meltingPointC": null,
+      "meltingPointC": 360,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 121,
         "units": "g/100 mL",
-        "temperatureC": 20,
-        "qualitative": ""
+        "temperatureC": 25,
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -607,18 +607,18 @@
       "hazard": "окислитель, токсично",
       "notes": "Светочувствителен.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "hygroscopic",
+        "notes": "Чернеет на прямом солнечном свету; гигроскопичен; оставляет тёмные пятна на коже"
       },
-      "meltingPointC": null,
-      "decompositionTempC": null,
+      "meltingPointC": 212,
+      "decompositionTempC": 440,
       "solubilityWater": {
-        "value": null,
+        "value": 222,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -639,18 +639,18 @@
       "hazard": "токсично",
       "notes": "Соль свинца.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "При нагревании разлагается с выделением NO₂ и PbO; не плавится — разлагается"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 470,
       "solubilityWater": {
-        "value": null,
+        "value": 56.5,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -672,18 +672,18 @@
       "hazard": "токсично",
       "notes": "Цвет зависит от гидратации.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Безводная форма синяя; CoCl₂·6H₂O розовая; гигроскопична; используется как индикатор влажности"
       },
-      "meltingPointC": null,
+      "meltingPointC": 735,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 52.9,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -740,18 +740,18 @@
       "hazard": "коррозионная",
       "notes": "Гигроскопичен.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Безводная форма гигроскопична; сильно гидролизуется в воде; раствор кислый, тёмно-коричневый"
       },
-      "meltingPointC": null,
+      "meltingPointC": 307,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 91.8,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -772,18 +772,18 @@
       "hazard": "раздражающее",
       "notes": "Соль Mn(II).",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Бесцветный (бледно-розовый); образует гидраты; устойчив в обычных условиях"
       },
-      "meltingPointC": null,
+      "meltingPointC": 710,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 62.9,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -804,18 +804,18 @@
       "hazard": "раздражающее",
       "notes": "Легко окисляется на воздухе.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "sensitive",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "На воздухе медленно окисляется: Fe²⁺ → Fe³⁺; обычно в форме FeSO₄·7H₂O (зеленоватые кристаллы)"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 480,
       "solubilityWater": {
-        "value": null,
+        "value": 26.3,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -836,18 +836,18 @@
       "hazard": "раздражающее",
       "notes": "Растворимая соль.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Белый (бесцветный); образует ZnSO₄·7H₂O (белый купорос)"
       },
-      "meltingPointC": null,
+      "meltingPointC": 680,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 54.4,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -868,18 +868,18 @@
       "hazard": "токсично",
       "notes": "Соль никеля.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Зелёный; образует NiSO₄·7H₂O (никелевый купорос); канцероген при вдыхании"
       },
-      "meltingPointC": null,
+      "meltingPointC": 848,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 28.5,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -902,18 +902,18 @@
       "hazard": "токсично",
       "notes": "Безводный белый, пентагидрат голубой.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Безводная форма белая, гигроскопична; CuSO₄·5H₂O (медный купорос) синий; обезвоживается при 150–250 °C, разлагается ~560 °C"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 560,
       "solubilityWater": {
-        "value": null,
+        "value": 20.7,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -934,18 +934,18 @@
       "hazard": "токсично",
       "notes": "Соль бария.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Ядовит; используется для осаждения сульфатов (BaSO₄↓ — белый нерастворимый осадок)"
       },
-      "meltingPointC": null,
+      "meltingPointC": 961,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 35.8,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -966,18 +966,18 @@
       "hazard": "раздражающее",
       "notes": "Гигроскопичен.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "highly_hygroscopic",
+        "notes": "Сильно гигроскопичен; безводная форма используется как осушитель; при растворении выделяет тепло"
       },
-      "meltingPointC": null,
+      "meltingPointC": 772,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 74.5,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -1031,18 +1031,18 @@
       "hazard": "токсично",
       "notes": "Образует окрашенные комплексы.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Гигроскопичен; с Fe³⁺ даёт кроваво-красное окрашивание [Fe(SCN)]²⁺"
       },
-      "meltingPointC": null,
+      "meltingPointC": 173,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 177,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -1064,18 +1064,18 @@
       "hazard": "раздражающее",
       "notes": "На свету может желтеть.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "slightly_sensitive",
+        "light": "sensitive",
+        "moisture": "hygroscopic",
+        "notes": "На воздухе и на свету медленно желтеет/буреет из-за выделения I₂"
       },
-      "meltingPointC": null,
+      "meltingPointC": 681,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 144,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим"
       }
     },
     {
@@ -1098,18 +1098,18 @@
       "hazard": "токсично",
       "notes": "Золотистые кристаллы при охлаждении.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Ярко-жёлтый; нерастворим в холодной воде, заметно растворим в горячей; фотопроводник"
       },
-      "meltingPointC": null,
+      "meltingPointC": 402,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 0.076,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "практически нерастворим"
       }
     },
     {
@@ -1230,18 +1230,18 @@
       "hazard": "токсично",
       "notes": "Ярко-жёлтый осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Ярко-жёлтый пигмент (кроновая жёлтая); нерастворим в воде"
       },
-      "meltingPointC": null,
+      "meltingPointC": 844,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -1263,18 +1263,18 @@
       "hazard": "токсично",
       "notes": "Осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "slightly_sensitive",
+        "moisture": "stable",
+        "notes": "Кирпично-красный осадок; индикатор в методе Мора; слегка чувствителен к свету"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 0.0022,
         "units": "g/100 mL",
-        "temperatureC": 20,
-        "qualitative": ""
+        "temperatureC": 25,
+        "qualitative": "практически нерастворим"
       }
     },
     {
@@ -1297,18 +1297,18 @@
       "hazard": "раздражающее",
       "notes": "Цвет зависит от формы гидрата.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Кристаллогидрат; при нагревании ступенчато теряет воду; безводная форма трудно растворима"
       },
-      "meltingPointC": null,
+      "meltingPointC": 83,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -1330,10 +1330,10 @@
       "hazard": "раздражающее",
       "notes": "Осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Тёмно-зелёный или синевато-зелёный осадок; нерастворим в воде"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -1341,7 +1341,7 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -1363,18 +1363,18 @@
       "hazard": "раздражающее",
       "notes": "Амфотерный гидроксид.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Амфотерный; серо-зелёный осадок; растворяется как в кислотах, так и в щелочах"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 400,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -1624,10 +1624,10 @@
       "hazard": "раздражающее",
       "notes": "Осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Розоватый или светло-коричневый; нерастворим в воде, растворим в разбавленных кислотах"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -1635,7 +1635,7 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -1690,18 +1690,18 @@
       "hazard": "раздражающее",
       "notes": "Осадитель для Ca2+ и Ba2+.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Ядовит; осаждает Ca²⁺ в виде CaC₂O₄↓; при нагревании разлагается"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 365,
       "solubilityWater": {
-        "value": null,
+        "value": 4.5,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "умеренно растворим"
       }
     },
     {
@@ -1722,10 +1722,10 @@
       "hazard": "токсично",
       "notes": "Белый осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Белый осадок; практически нерастворим в воде; разлагается при нагревании"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -1733,7 +1733,7 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "практически нерастворим"
       }
     },
     {
@@ -1754,18 +1754,18 @@
       "hazard": "раздражающее",
       "notes": "Белый осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Белый осадок; нерастворим в уксусной кислоте, растворим в HCl; составляет основу почечных камней"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 400,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -1920,18 +1920,18 @@
       "hazard": "вредно при нагревании с кислотами",
       "notes": "Комплексная соль.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Красная кровяная соль; разлагается на свету; с Fe²⁺ → турнбулева синь"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 300,
       "solubilityWater": {
-        "value": null,
+        "value": 46.0,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -1953,18 +1953,18 @@
       "hazard": "вредно при нагревании с кислотами",
       "notes": "Комплексная соль.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Жёлтая кровяная соль; на свету медленно разлагается; с Fe³⁺ → берлинская лазурь"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 400,
       "solubilityWater": {
-        "value": null,
+        "value": 28.2,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим"
       }
     },
     {
@@ -2049,10 +2049,10 @@
       "hazard": "низкая",
       "notes": "Синий осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Берлинская лазурь; ярко-синий нерастворимый пигмент; продукт реакции Fe³⁺ + [Fe(CN)₆]⁴⁻"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2060,7 +2060,7 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -2081,10 +2081,10 @@
       "hazard": "низкая",
       "notes": "Синий осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Турнбулева синь; по составу идентична берлинской лазури (Fe₄[Fe(CN)₆]₃); синий нерастворимый осадок; продукт реакции Fe²⁺ + [Fe(CN)₆]³⁻"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2092,7 +2092,7 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим"
       }
     },
     {
@@ -2667,18 +2667,18 @@
       "hazard": "токсично",
       "notes": "Светочувствителен.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Темнеет на свету вследствие фотовосстановления Ag⁺→Ag; основа фотоэмульсии"
       },
-      "meltingPointC": null,
+      "meltingPointC": 455,
       "decompositionTempC": null,
       "solubilityWater": {
-        "value": null,
+        "value": 0.00019,
         "units": "g/100 mL",
-        "temperatureC": 20,
-        "qualitative": ""
+        "temperatureC": 25,
+        "qualitative": "практически нерастворим"
       }
     },
     {
