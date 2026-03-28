@@ -54,6 +54,25 @@ def _normalise_substance(item):
     for field in ("meltingPoint", "boilingPoint", "molarMass"):
         out.setdefault(field, None)
 
+    # New extended fields – provide defaults so downstream code can rely on them
+    out.setdefault("meltingPointC", None)
+    out.setdefault("decompositionTempC", None)
+    out.setdefault("stability", {
+        "air": "unknown", "light": "unknown", "moisture": "unknown", "notes": ""
+    })
+    out.setdefault("solubilityWater", {
+        "value": None, "units": "g/100 mL", "temperatureC": 20, "qualitative": ""
+    })
+
+    # Effective solubility: prefer quantitative solubilityWater if populated
+    sw = out["solubilityWater"]
+    if sw.get("value") is not None:
+        out["solubility_effective"] = f'{sw["value"]} {sw["units"]} at {sw["temperatureC"]}°C'
+    elif sw.get("qualitative"):
+        out["solubility_effective"] = sw["qualitative"]
+    else:
+        out["solubility_effective"] = out.get("solubility") or ""
+
     return out
 
 

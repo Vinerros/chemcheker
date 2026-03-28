@@ -88,7 +88,21 @@
         "—"
       ],
       "hazard": "низкая",
-      "notes": "Растворитель."
+      "notes": "Растворитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "oxygen",
@@ -106,7 +120,21 @@
         "малорастворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Газ."
+      "notes": "Газ.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sulfur",
@@ -124,7 +152,21 @@
         "нерастворима в воде"
       ],
       "hazard": "горючее вещество",
-      "notes": "При нагревании плавится, темнеет, становится вязкой."
+      "notes": "При нагревании плавится, темнеет, становится вязкой.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "glucose",
@@ -142,7 +184,21 @@
         "хорошо растворима в воде"
       ],
       "hazard": "низкая",
-      "notes": "Восстановитель."
+      "notes": "Восстановитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "hydrochloric_acid",
@@ -160,7 +216,21 @@
         "смешивается с водой"
       ],
       "hazard": "коррозионная",
-      "notes": "Сильная кислота."
+      "notes": "Сильная кислота.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sulfuric_acid",
@@ -178,7 +248,21 @@
         "смешивается с водой"
       ],
       "hazard": "коррозионная",
-      "notes": "Концентрированная кислота опасна."
+      "notes": "Концентрированная кислота опасна.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "acetic_acid",
@@ -197,7 +281,21 @@
         "смешивается с водой"
       ],
       "hazard": "раздражающее",
-      "notes": "Слабая кислота."
+      "notes": "Слабая кислота.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "phosphoric_acid",
@@ -215,7 +313,21 @@
         "смешивается с водой"
       ],
       "hazard": "коррозионная",
-      "notes": "Средней силы кислота."
+      "notes": "Средней силы кислота.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "hydrogen_peroxide",
@@ -234,7 +346,21 @@
         "смешивается с водой"
       ],
       "hazard": "окислитель",
-      "notes": "Нестойкое вещество."
+      "notes": "Нестойкое вещество.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_hydroxide",
@@ -253,7 +379,21 @@
         "очень хорошо растворим в воде"
       ],
       "hazard": "коррозионная",
-      "notes": "Сильное основание."
+      "notes": "Сильное основание.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_hydroxide",
@@ -271,7 +411,21 @@
         "очень хорошо растворим в воде"
       ],
       "hazard": "коррозионная",
-      "notes": "Сильное основание."
+      "notes": "Сильное основание.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_chloride",
@@ -289,7 +443,21 @@
         "растворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Типичная растворимая соль."
+      "notes": "Типичная растворимая соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_chloride",
@@ -307,7 +475,21 @@
         "растворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Растворимая соль."
+      "notes": "Растворимая соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "ammonium_chloride",
@@ -325,7 +507,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Соль аммония."
+      "notes": "Соль аммония.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_nitrate",
@@ -343,7 +539,21 @@
         "растворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Окислитель."
+      "notes": "Окислитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_nitrate",
@@ -361,7 +571,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Окислитель."
+      "notes": "Окислитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_nitrate",
@@ -381,7 +605,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "окислитель, токсично",
-      "notes": "Светочувствителен."
+      "notes": "Светочувствителен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead_nitrate",
@@ -399,7 +637,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Соль свинца."
+      "notes": "Соль свинца.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "cobalt_chloride",
@@ -418,7 +670,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Цвет зависит от гидратации."
+      "notes": "Цвет зависит от гидратации.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron2_chloride",
@@ -437,7 +703,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Восстановитель, легко окисляется."
+      "notes": "Восстановитель, легко окисляется.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron3_chloride",
@@ -458,7 +738,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "коррозионная",
-      "notes": "Гигроскопичен."
+      "notes": "Гигроскопичен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese2_sulfate",
@@ -476,7 +770,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Соль Mn(II)."
+      "notes": "Соль Mn(II).",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron2_sulfate",
@@ -494,7 +802,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Легко окисляется на воздухе."
+      "notes": "Легко окисляется на воздухе.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "zinc_sulfate",
@@ -512,7 +834,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Растворимая соль."
+      "notes": "Растворимая соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "nickel_sulfate",
@@ -530,7 +866,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Соль никеля."
+      "notes": "Соль никеля.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper_sulfate",
@@ -550,7 +900,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Безводный белый, пентагидрат голубой."
+      "notes": "Безводный белый, пентагидрат голубой.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "barium_chloride",
@@ -568,7 +932,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Соль бария."
+      "notes": "Соль бария.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "calcium_chloride",
@@ -586,7 +964,21 @@
         "очень хорошо растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Гигроскопичен."
+      "notes": "Гигроскопичен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_carbonate",
@@ -605,7 +997,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "щелочное раздражающее",
-      "notes": "Щелочная соль."
+      "notes": "Щелочная соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_thiocyanate",
@@ -623,7 +1029,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Образует окрашенные комплексы."
+      "notes": "Образует окрашенные комплексы.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_iodide",
@@ -642,7 +1062,21 @@
         "очень хорошо растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "На свету может желтеть."
+      "notes": "На свету может желтеть.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead2_iodide",
@@ -662,7 +1096,21 @@
         "малорастворим в холодной воде"
       ],
       "hazard": "токсично",
-      "notes": "Золотистые кристаллы при охлаждении."
+      "notes": "Золотистые кристаллы при охлаждении.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead2_acetate",
@@ -681,7 +1129,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Соль свинца."
+      "notes": "Соль свинца.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead4_oxide",
@@ -701,7 +1163,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично, окислитель",
-      "notes": "Сильный окислитель."
+      "notes": "Сильный окислитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead2_sulfate",
@@ -719,7 +1195,21 @@
         "малорастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead_chromate",
@@ -738,7 +1228,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Ярко-жёлтый осадок."
+      "notes": "Ярко-жёлтый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_chromate",
@@ -757,7 +1261,21 @@
         "малорастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "chromium3_chloride_hexahydrate",
@@ -777,7 +1295,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Цвет зависит от формы гидрата."
+      "notes": "Цвет зависит от формы гидрата.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "chromium3_phosphate",
@@ -796,7 +1328,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "chromium3_hydroxide",
@@ -815,7 +1361,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Амфотерный гидроксид."
+      "notes": "Амфотерный гидроксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_phosphate",
@@ -833,7 +1393,21 @@
         "хорошо растворим в воде"
       ],
       "hazard": "щелочное раздражающее",
-      "notes": "Растворимая соль."
+      "notes": "Растворимая соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_dichromate",
@@ -852,7 +1426,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично, окислитель",
-      "notes": "Cr(VI), опасен."
+      "notes": "Cr(VI), опасен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_chromate",
@@ -870,7 +1458,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Cr(VI), опасен."
+      "notes": "Cr(VI), опасен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_permanganate",
@@ -889,7 +1491,21 @@
         "растворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Сильный окислитель."
+      "notes": "Сильный окислитель.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_manganate",
@@ -907,7 +1523,21 @@
         "растворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Соль Mn(VI)."
+      "notes": "Соль Mn(VI).",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_manganate",
@@ -925,7 +1555,21 @@
         "растворим в воде"
       ],
       "hazard": "окислитель",
-      "notes": "Соль Mn(VI)."
+      "notes": "Соль Mn(VI).",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese_dioxide",
@@ -945,7 +1589,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Тёмный осадок."
+      "notes": "Тёмный осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese3_phosphate",
@@ -964,7 +1622,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "barium_dichromate",
@@ -983,7 +1655,21 @@
         "малорастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Оранжевый осадок."
+      "notes": "Оранжевый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "ammonium_oxalate",
@@ -1002,7 +1688,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадитель для Ca2+ и Ba2+."
+      "notes": "Осадитель для Ca2+ и Ba2+.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "barium_oxalate",
@@ -1020,7 +1720,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "calcium_oxalate",
@@ -1038,7 +1752,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sodium_cobaltinitrite",
@@ -1057,7 +1785,21 @@
         "растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Реактив на K+."
+      "notes": "Реактив на K+.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_sodium_cobaltinitrite",
@@ -1075,7 +1817,21 @@
         "малорастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Жёлтый осадок на K+."
+      "notes": "Жёлтый осадок на K+.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_tetraiodomercurate",
@@ -1095,7 +1851,21 @@
         "растворим в воде"
       ],
       "hazard": "очень токсично",
-      "notes": "Ртутный комплекс."
+      "notes": "Ртутный комплекс.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "ammonium_iron2_sulfate",
@@ -1114,7 +1884,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Устойчивая соль Fe(II)."
+      "notes": "Устойчивая соль Fe(II).",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_ferricyanide",
@@ -1134,7 +1918,21 @@
         "растворим в воде"
       ],
       "hazard": "вредно при нагревании с кислотами",
-      "notes": "Комплексная соль."
+      "notes": "Комплексная соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_ferrocyanide",
@@ -1153,7 +1951,21 @@
         "растворим в воде"
       ],
       "hazard": "вредно при нагревании с кислотами",
-      "notes": "Комплексная соль."
+      "notes": "Комплексная соль.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium_iron3_ferrocyanide",
@@ -1171,7 +1983,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Тёмно-синий осадок."
+      "notes": "Тёмно-синий осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "potassium2_iron2_ferricyanide",
@@ -1189,7 +2015,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Тёмно-синий осадок."
+      "notes": "Тёмно-синий осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron3_ferrocyanide",
@@ -1207,7 +2047,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Синий осадок."
+      "notes": "Синий осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron2_ferricyanide",
@@ -1225,7 +2079,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Синий осадок."
+      "notes": "Синий осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese2_ferrocyanide",
@@ -1244,7 +2112,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese3_ferricyanide",
@@ -1263,7 +2145,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "cobalt2_ferrocyanide",
@@ -1282,7 +2178,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "cobalt3_ferricyanide",
@@ -1301,7 +2211,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "zinc_ferrocyanide",
@@ -1320,7 +2244,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "nickel_ferrocyanide",
@@ -1338,7 +2276,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "nickel3_ferricyanide",
@@ -1357,7 +2309,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper2_ferrocyanide",
@@ -1375,7 +2341,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper3_ferricyanide",
@@ -1393,7 +2373,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver3_ferricyanide",
@@ -1411,7 +2405,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver4_ferrocyanide",
@@ -1430,7 +2438,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead2_ferrocyanide",
@@ -1448,7 +2470,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead3_ferricyanide",
@@ -1466,7 +2502,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper2_thiocyanate",
@@ -1485,7 +2535,21 @@
         "малорастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron3_acetate",
@@ -1504,7 +2568,21 @@
         "растворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Раствор."
+      "notes": "Раствор.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "cobalt_carbonate",
@@ -1523,7 +2601,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "lead_sulfide",
@@ -1541,7 +2633,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Чёрный осадок."
+      "notes": "Чёрный осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_chloride",
@@ -1559,7 +2665,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Светочувствителен."
+      "notes": "Светочувствителен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_bromide",
@@ -1578,7 +2698,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Светочувствителен."
+      "notes": "Светочувствителен.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_iodide",
@@ -1597,7 +2731,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "barium_sulfate",
@@ -1615,7 +2763,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Белый осадок."
+      "notes": "Белый осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "calcium_carbonate",
@@ -1634,7 +2796,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "barium_carbonate",
@@ -1652,7 +2828,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper_hydroxide",
@@ -1670,7 +2860,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron2_hydroxide",
@@ -1688,7 +2892,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "На воздухе буреет."
+      "notes": "На воздухе буреет.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron3_hydroxide",
@@ -1706,7 +2924,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "aluminum_hydroxide",
@@ -1724,7 +2956,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Амфотерный гидроксид."
+      "notes": "Амфотерный гидроксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "zinc_hydroxide",
@@ -1742,7 +2988,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Амфотерный гидроксид."
+      "notes": "Амфотерный гидроксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "nickel_hydroxide",
@@ -1760,7 +3020,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "cobalt_hydroxide",
@@ -1779,7 +3053,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "manganese_hydroxide",
@@ -1798,7 +3086,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "На воздухе темнеет."
+      "notes": "На воздухе темнеет.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper2_oxide",
@@ -1816,7 +3118,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Основный оксид."
+      "notes": "Основный оксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "copper1_oxide",
@@ -1835,7 +3151,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron2_oxide",
@@ -1853,7 +3183,21 @@
         "нерастворим в воде"
       ],
       "hazard": "раздражающее",
-      "notes": "Основный оксид."
+      "notes": "Основный оксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "iron3_oxide",
@@ -1871,7 +3215,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Оксид железа."
+      "notes": "Оксид железа.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "zinc_oxide",
@@ -1889,7 +3247,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Амфотерный оксид."
+      "notes": "Амфотерный оксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "aluminum_oxide",
@@ -1907,7 +3279,21 @@
         "нерастворим в воде"
       ],
       "hazard": "низкая",
-      "notes": "Амфотерный оксид."
+      "notes": "Амфотерный оксид.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "carbon_dioxide",
@@ -1925,7 +3311,21 @@
         "растворяется в воде"
       ],
       "hazard": "низкая",
-      "notes": "Газ."
+      "notes": "Газ.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "sulfur_dioxide",
@@ -1943,7 +3343,21 @@
         "растворяется в воде"
       ],
       "hazard": "токсично",
-      "notes": "Газ с резким запахом."
+      "notes": "Газ с резким запахом.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "ammonia",
@@ -1961,7 +3375,21 @@
         "очень хорошо растворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Газ."
+      "notes": "Газ.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "ammonium_hydroxide",
@@ -1979,7 +3407,21 @@
         "смешивается с водой"
       ],
       "hazard": "раздражающее",
-      "notes": "Раствор аммиака."
+      "notes": "Раствор аммиака.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     },
     {
       "id": "silver_oxide",
@@ -1998,7 +3440,21 @@
         "нерастворим в воде"
       ],
       "hazard": "токсично",
-      "notes": "Осадок."
+      "notes": "Осадок.",
+      "stability": {
+        "air": "unknown",
+        "light": "unknown",
+        "moisture": "unknown",
+        "notes": ""
+      },
+      "meltingPointC": null,
+      "decompositionTempC": null,
+      "solubilityWater": {
+        "value": null,
+        "units": "g/100 mL",
+        "temperatureC": 20,
+        "qualitative": ""
+      }
     }
   ],
   "template_reports": [

@@ -1,17 +1,31 @@
 import { Router, type IRouter, type Request, type Response } from "express";
 import { spawn } from "child_process";
+import { existsSync } from "fs";
 import multer from "multer";
 import path from "path";
 
 const router: IRouter = Router();
 const upload = multer({ storage: multer.memoryStorage(), limits: { fileSize: 50 * 1024 * 1024 } });
 
-// Resolved from workspace root (process.cwd()) so the path is correct
-// whether running via tsx in dev or from the bundled dist/index.cjs in production.
-const CHECKER_SCRIPT = path.resolve(
-  process.cwd(),
-  "artifacts/api-server/src/python/checker.py"
-);
+/**
+ * Locate the python directory at startup.
+ * In dev, pnpm sets CWD to the package root (artifacts/api-server/),
+ * so the python dir is directly at src/python.
+ * In production the server runs from the workspace root, so it is at
+ * artifacts/api-server/src/python.
+ */
+function findPythonDir(): string {
+  const candidates = [
+    path.resolve(process.cwd(), "src/python"),
+    path.resolve(process.cwd(), "artifacts/api-server/src/python"),
+  ];
+  for (const c of candidates) {
+    if (existsSync(c)) return c;
+  }
+  return candidates[0];
+}
+
+const CHECKER_SCRIPT = path.join(findPythonDir(), "checker.py");
 
 const CHECKER_TIMEOUT_MS = 120_000; // 2 minutes — OCR multi-strategy can take time
 
