@@ -104,7 +104,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 18.015
     },
     {
       "id": "oxygen",
@@ -138,7 +139,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 31.998
     },
     {
       "id": "sulfur",
@@ -172,7 +174,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 32.06
     },
     {
       "id": "glucose",
@@ -206,7 +209,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 180.156
     },
     {
       "id": "hydrochloric_acid",
@@ -240,7 +244,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 36.458
     },
     {
       "id": "sulfuric_acid",
@@ -274,7 +279,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 98.072
     },
     {
       "id": "acetic_acid",
@@ -309,7 +315,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 60.052
     },
     {
       "id": "phosphoric_acid",
@@ -343,7 +350,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 97.994
     },
     {
       "id": "hydrogen_peroxide",
@@ -378,7 +386,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 34.014
     },
     {
       "id": "sodium_hydroxide",
@@ -413,7 +422,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 39.997
     },
     {
       "id": "potassium_hydroxide",
@@ -447,7 +457,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 56.105
     },
     {
       "id": "potassium_chloride",
@@ -481,7 +492,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 74.548
     },
     {
       "id": "sodium_chloride",
@@ -515,7 +527,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 58.44
     },
     {
       "id": "ammonium_chloride",
@@ -549,7 +562,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 53.489
     },
     {
       "id": "potassium_nitrate",
@@ -583,7 +597,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 101.102
     },
     {
       "id": "sodium_nitrate",
@@ -617,7 +632,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 84.994
     },
     {
       "id": "silver_nitrate",
@@ -653,7 +669,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 169.872
     },
     {
       "id": "lead_nitrate",
@@ -687,7 +704,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 331.208
     },
     {
       "id": "cobalt_chloride",
@@ -722,7 +740,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": "Безводная форма (CoCl₂) синяя. Гексагидрат (CoCl₂·6H₂O) розовый; используется как индикатор влажности (розовый→синий при сушке)."
+      "colorNotes": "Безводная форма (CoCl₂) синяя. Гексагидрат (CoCl₂·6H₂O) розовый; используется как индикатор влажности (розовый→синий при сушке).",
+      "molarMass": 129.833
     },
     {
       "id": "iron2_chloride",
@@ -757,7 +776,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 126.745
     },
     {
       "id": "iron3_chloride",
@@ -794,7 +814,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 162.195
     },
     {
       "id": "manganese2_sulfate",
@@ -828,7 +849,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 150.994
     },
     {
       "id": "iron2_sulfate",
@@ -862,7 +884,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": "Кристаллогидрат FeSO₄·7H₂O зеленоватый. При окислении на воздухе (Fe²⁺→Fe³⁺) поверхность буреет."
+      "colorNotes": "Кристаллогидрат FeSO₄·7H₂O зеленоватый. При окислении на воздухе (Fe²⁺→Fe³⁺) поверхность буреет.",
+      "molarMass": 151.901
     },
     {
       "id": "zinc_sulfate",
@@ -896,7 +919,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 161.436
     },
     {
       "id": "nickel_sulfate",
@@ -930,7 +954,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 154.749
     },
     {
       "id": "copper_sulfate",
@@ -966,7 +991,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": "Безводная форма (CuSO₄) белая, гигроскопична. Пентагидрат (CuSO₄·5H₂O, медный купорос) ярко-синий."
+      "colorNotes": "Безводная форма (CuSO₄) белая, гигроскопична. Пентагидрат (CuSO₄·5H₂O, медный купорос) ярко-синий.",
+      "molarMass": 159.602
     },
     {
       "id": "barium_chloride",
@@ -1000,7 +1026,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 208.227
     },
     {
       "id": "calcium_chloride",
@@ -1034,7 +1061,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 110.978
     },
     {
       "id": "sodium_carbonate",
@@ -1069,7 +1097,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 105.988
     },
     {
       "id": "potassium_thiocyanate",
@@ -1103,7 +1132,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 97.176
     },
     {
       "id": "potassium_iodide",
@@ -1138,7 +1168,8 @@
         "qualitative": "очень хорошо растворим"
       },
       "solubilityCode": "very_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 166.002
     },
     {
       "id": "lead2_iodide",
@@ -1174,7 +1205,8 @@
         "qualitative": "практически нерастворим"
       },
       "solubilityCode": "practically_insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 461.008
     },
     {
       "id": "lead2_acetate",
@@ -1209,7 +1241,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 325.288
     },
     {
       "id": "lead4_oxide",
@@ -1245,7 +1278,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 239.198
     },
     {
       "id": "lead2_sulfate",
@@ -1279,7 +1313,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 303.256
     },
     {
       "id": "lead_chromate",
@@ -1314,7 +1349,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 323.192
     },
     {
       "id": "silver_chromate",
@@ -1349,7 +1385,8 @@
         "qualitative": "практически нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 331.728
     },
     {
       "id": "chromium3_chloride_hexahydrate",
@@ -1385,7 +1422,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": "Гексагидрат существует в зелёной и фиолетовой координационных формах; оба цвета допустимы."
+      "colorNotes": "Гексагидрат существует в зелёной и фиолетовой координационных формах; оба цвета допустимы.",
+      "molarMass": 266.436
     },
     {
       "id": "chromium3_phosphate",
@@ -1420,7 +1458,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 146.966
     },
     {
       "id": "chromium3_hydroxide",
@@ -1455,7 +1494,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 103.017
     },
     {
       "id": "potassium_phosphate",
@@ -1489,7 +1529,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 212.264
     },
     {
       "id": "potassium_dichromate",
@@ -1524,7 +1565,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 294.181
     },
     {
       "id": "sodium_chromate",
@@ -1558,7 +1600,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 161.972
     },
     {
       "id": "potassium_permanganate",
@@ -1593,7 +1636,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 158.032
     },
     {
       "id": "sodium_manganate",
@@ -1627,7 +1671,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 164.914
     },
     {
       "id": "potassium_manganate",
@@ -1661,7 +1706,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 197.13
     },
     {
       "id": "manganese_dioxide",
@@ -1697,7 +1743,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 86.936
     },
     {
       "id": "manganese3_phosphate",
@@ -1732,7 +1779,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 354.754
     },
     {
       "id": "barium_dichromate",
@@ -1767,7 +1815,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 353.312
     },
     {
       "id": "ammonium_oxalate",
@@ -1802,7 +1851,8 @@
         "qualitative": "умеренно растворим"
       },
       "solubilityCode": "moderately_soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 124.096
     },
     {
       "id": "barium_oxalate",
@@ -1836,7 +1886,8 @@
         "qualitative": "практически нерастворим"
       },
       "solubilityCode": "practically_insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 225.345
     },
     {
       "id": "calcium_oxalate",
@@ -1870,7 +1921,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 128.096
     },
     {
       "id": "sodium_cobaltinitrite",
@@ -1905,7 +1957,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 403.933
     },
     {
       "id": "potassium_sodium_cobaltinitrite",
@@ -1939,7 +1992,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 420.041
     },
     {
       "id": "potassium_tetraiodomercurate",
@@ -1975,7 +2029,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 786.404
     },
     {
       "id": "ammonium_iron2_sulfate",
@@ -2010,7 +2065,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 284.035
     },
     {
       "id": "potassium_ferricyanide",
@@ -2046,7 +2102,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 329.247
     },
     {
       "id": "potassium_ferrocyanide",
@@ -2081,7 +2138,8 @@
         "qualitative": "хорошо растворим"
       },
       "solubilityCode": "soluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 368.345
     },
     {
       "id": "potassium_iron3_ferrocyanide",
@@ -2115,7 +2173,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 306.896
     },
     {
       "id": "potassium2_iron2_ferricyanide",
@@ -2149,7 +2208,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 345.994
     },
     {
       "id": "iron3_ferrocyanide",
@@ -2183,7 +2243,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 859.239
     },
     {
       "id": "iron2_ferricyanide",
@@ -2217,7 +2278,8 @@
         "qualitative": "нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 591.441
     },
     {
       "id": "manganese2_ferrocyanide",
@@ -2252,7 +2314,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 321.829
     },
     {
       "id": "manganese3_ferricyanide",
@@ -2287,7 +2350,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 588.72
     },
     {
       "id": "cobalt2_ferrocyanide",
@@ -2322,7 +2386,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 329.819
     },
     {
       "id": "cobalt3_ferricyanide",
@@ -2357,7 +2422,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 600.705
     },
     {
       "id": "zinc_ferrocyanide",
@@ -2392,7 +2458,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 342.713
     },
     {
       "id": "nickel_ferrocyanide",
@@ -2426,7 +2493,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 329.339
     },
     {
       "id": "nickel3_ferricyanide",
@@ -2461,7 +2529,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 599.985
     },
     {
       "id": "copper2_ferrocyanide",
@@ -2495,7 +2564,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 339.045
     },
     {
       "id": "copper3_ferricyanide",
@@ -2529,7 +2599,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 614.544
     },
     {
       "id": "silver3_ferricyanide",
@@ -2563,7 +2634,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 535.557
     },
     {
       "id": "silver4_ferrocyanide",
@@ -2598,7 +2670,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 643.425
     },
     {
       "id": "lead2_ferrocyanide",
@@ -2632,7 +2705,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 626.353
     },
     {
       "id": "lead3_ferricyanide",
@@ -2666,7 +2740,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 1045.506
     },
     {
       "id": "copper2_thiocyanate",
@@ -2701,7 +2776,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 179.702
     },
     {
       "id": "iron3_acetate",
@@ -2736,7 +2812,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 232.977
     },
     {
       "id": "cobalt_carbonate",
@@ -2771,7 +2848,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 118.941
     },
     {
       "id": "lead_sulfide",
@@ -2805,7 +2883,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 239.26
     },
     {
       "id": "silver_chloride",
@@ -2839,7 +2918,8 @@
         "qualitative": "практически нерастворим"
       },
       "solubilityCode": "insoluble",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 143.318
     },
     {
       "id": "silver_bromide",
@@ -2874,7 +2954,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 187.772
     },
     {
       "id": "silver_iodide",
@@ -2909,7 +2990,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 234.772
     },
     {
       "id": "barium_sulfate",
@@ -2943,7 +3025,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 233.383
     },
     {
       "id": "calcium_carbonate",
@@ -2978,7 +3061,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 100.086
     },
     {
       "id": "barium_carbonate",
@@ -3012,7 +3096,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 197.335
     },
     {
       "id": "copper_hydroxide",
@@ -3046,7 +3131,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 97.56
     },
     {
       "id": "iron2_hydroxide",
@@ -3080,7 +3166,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 89.859
     },
     {
       "id": "iron3_hydroxide",
@@ -3114,7 +3201,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 106.866
     },
     {
       "id": "aluminum_hydroxide",
@@ -3148,7 +3236,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 78.003
     },
     {
       "id": "zinc_hydroxide",
@@ -3182,7 +3271,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 99.394
     },
     {
       "id": "nickel_hydroxide",
@@ -3216,7 +3306,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 92.707
     },
     {
       "id": "cobalt_hydroxide",
@@ -3251,7 +3342,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 92.947
     },
     {
       "id": "manganese_hydroxide",
@@ -3286,7 +3378,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 88.952
     },
     {
       "id": "copper2_oxide",
@@ -3320,7 +3413,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 79.545
     },
     {
       "id": "copper1_oxide",
@@ -3355,7 +3449,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 143.091
     },
     {
       "id": "iron2_oxide",
@@ -3389,7 +3484,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 71.844
     },
     {
       "id": "iron3_oxide",
@@ -3423,7 +3519,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 159.687
     },
     {
       "id": "zinc_oxide",
@@ -3457,7 +3554,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 81.379
     },
     {
       "id": "aluminum_oxide",
@@ -3491,7 +3589,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 101.961
     },
     {
       "id": "carbon_dioxide",
@@ -3525,7 +3624,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 44.009
     },
     {
       "id": "sulfur_dioxide",
@@ -3559,7 +3659,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 64.058
     },
     {
       "id": "ammonia",
@@ -3593,7 +3694,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 17.031
     },
     {
       "id": "ammonium_hydroxide",
@@ -3627,7 +3729,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 35.046
     },
     {
       "id": "silver_oxide",
@@ -3662,7 +3765,8 @@
         "qualitative": ""
       },
       "solubilityCode": "unknown",
-      "colorNotes": ""
+      "colorNotes": "",
+      "molarMass": 231.735
     }
   ],
   "template_reports": [
