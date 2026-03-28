@@ -51,6 +51,7 @@ export const CheckReportResponse = zod.object({
       category: zod
         .enum([
           "reference_data",
+          "observations",
           "equation",
           "calculation",
           "originality",
@@ -120,6 +121,7 @@ export const CheckReportTextResponse = zod.object({
       category: zod
         .enum([
           "reference_data",
+          "observations",
           "equation",
           "calculation",
           "originality",
@@ -162,14 +164,77 @@ export const GetReferenceSubstancesResponseItem = zod.object({
   meltingPoint: zod
     .number()
     .nullish()
-    .describe("Melting point in degrees Celsius"),
+    .describe("Legacy melting point field (°C); prefer meltingPointC"),
   boilingPoint: zod
     .number()
     .nullish()
     .describe("Boiling point in degrees Celsius"),
-  color: zod.string().describe("Appearance\/color of the substance"),
-  molarMass: zod.number().describe("Molar mass in g\/mol"),
-  solubility: zod.string().nullish().describe("Solubility in water"),
+  meltingPointC: zod
+    .number()
+    .nullish()
+    .describe("Melting point in degrees Celsius (new field)"),
+  decompositionTempC: zod
+    .number()
+    .nullish()
+    .describe(
+      "Decomposition temperature in degrees Celsius (for substances that decompose rather than melt)",
+    ),
+  color: zod
+    .string()
+    .describe("Appearance\/color of the substance (comma-joined if multiple)"),
+  colorNotes: zod
+    .string()
+    .optional()
+    .describe(
+      "Notes about form-dependent or context-dependent colour (e.g. anhydrous vs hydrate)",
+    ),
+  molarMass: zod.number().nullish().describe("Molar mass in g\/mol"),
+  solubility: zod
+    .string()
+    .nullish()
+    .describe("Legacy solubility field; prefer solubilityEffective"),
+  solubilityEffective: zod
+    .string()
+    .nullish()
+    .describe(
+      "Best available solubility description (quantitative preferred, then qualitative)",
+    ),
+  solubilityCode: zod
+    .string()
+    .optional()
+    .describe(
+      "Canonical solubility category — very_soluble | soluble | moderately_soluble | slightly_soluble | practically_insoluble | insoluble | unknown",
+    ),
+  stability: zod
+    .object({
+      air: zod
+        .string()
+        .describe("Air stability — stable | sensitive | reactive | unknown"),
+      light: zod
+        .string()
+        .describe("Light stability — stable | sensitive | unknown"),
+      moisture: zod
+        .string()
+        .describe(
+          "Moisture sensitivity — stable | hygroscopic | highly_hygroscopic | reactive | unknown",
+        ),
+      notes: zod.string().describe("Free-text stability notes"),
+    })
+    .optional(),
+  solubilityWater: zod
+    .object({
+      value: zod.number().nullish().describe("Numerical solubility value"),
+      units: zod
+        .string()
+        .describe("Units for the solubility value (e.g. g\/100 mL)"),
+      temperatureC: zod
+        .number()
+        .describe("Temperature in °C at which solubility was measured"),
+      qualitative: zod
+        .string()
+        .describe("Qualitative description (e.g. хорошо растворим)"),
+    })
+    .optional(),
 });
 export const GetReferenceSubstancesResponse = zod.array(
   GetReferenceSubstancesResponseItem,

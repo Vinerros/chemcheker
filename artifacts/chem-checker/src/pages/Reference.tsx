@@ -1,7 +1,200 @@
 import { useState } from "react";
 import { useGetReferenceSubstances } from "@workspace/api-client-react";
-import { Search, Database, AlertCircle, Droplets, ThermometerSun, Weight } from "lucide-react";
+import type { Substance } from "@workspace/api-client-react";
+import {
+  Search, Database, AlertCircle, Droplets,
+  ThermometerSun, Weight, Wind, Sun, Waves,
+  Palette, FlaskConical,
+} from "lucide-react";
 import { motion } from "framer-motion";
+
+// ── helpers ───────────────────────────────────────────────────────────────────
+
+function colorDisplay(sub: Substance): string {
+  if (!sub.color) return "—";
+  return sub.color;
+}
+
+function tempDisplay(sub: Substance): { label: string; value: string } | null {
+  if (sub.meltingPointC != null)
+    return { label: "Tпл", value: `${sub.meltingPointC} °C` };
+  if (sub.decompositionTempC != null)
+    return { label: "Tразл", value: `${sub.decompositionTempC} °C` };
+  return null;
+}
+
+function solubilityDisplay(sub: Substance): string {
+  if (sub.solubilityEffective && sub.solubilityEffective !== "—")
+    return sub.solubilityEffective;
+  if (sub.solubility && sub.solubility !== "—") return sub.solubility;
+  return "—";
+}
+
+const STABILITY_LABEL: Record<string, string> = {
+  stable:            "устойчив",
+  sensitive:         "чувствителен",
+  reactive:          "реагирует",
+  hygroscopic:       "гигроскопичен",
+  highly_hygroscopic: "сильно гигроскопичен",
+  unknown:           "—",
+};
+
+const STABILITY_COLOR: Record<string, string> = {
+  stable:            "text-emerald-600",
+  sensitive:         "text-amber-600",
+  reactive:          "text-red-600",
+  hygroscopic:       "text-sky-600",
+  highly_hygroscopic: "text-sky-700",
+  unknown:           "text-muted-foreground",
+};
+
+function StabilityBadge({ value }: { value: string }) {
+  return (
+    <span className={`${STABILITY_COLOR[value] ?? "text-muted-foreground"} font-medium`}>
+      {STABILITY_LABEL[value] ?? value}
+    </span>
+  );
+}
+
+const SOLUB_CODE_LABEL: Record<string, string> = {
+  very_soluble:          "очень хорошо растворим",
+  soluble:               "хорошо растворим",
+  moderately_soluble:    "умеренно растворим",
+  slightly_soluble:      "малорастворим",
+  practically_insoluble: "практически нерастворим",
+  insoluble:             "нерастворим",
+};
+
+// ── card ──────────────────────────────────────────────────────────────────────
+
+function SubstanceCard({ sub, index }: { sub: Substance; index: number }) {
+  const temp = tempDisplay(sub);
+  const sol  = solubilityDisplay(sub);
+  const st   = sub.stability;
+
+  const hasStability = st && (st.air !== "unknown" || st.light !== "unknown" || st.moisture !== "unknown");
+  const footerNote = sub.colorNotes || st?.notes || null;
+
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ delay: index * 0.04 }}
+      className="bg-card rounded-2xl border border-border/60 p-6 shadow-lg shadow-black/5 hover:shadow-xl hover:border-primary/30 transition-all group relative overflow-hidden flex flex-col"
+    >
+      {/* Watermark */}
+      <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity select-none">
+        <span className="font-display font-bold text-6xl text-primary">
+          {sub.formula.replace(/[^A-Za-z]/g, "")[0]}
+        </span>
+      </div>
+
+      {/* Header */}
+      <div className="flex justify-between items-start mb-4">
+        <div>
+          <h3 className="text-xl font-bold text-foreground leading-tight">{sub.name}</h3>
+          <code className="text-sm font-semibold text-primary px-2 py-1 bg-primary/10 rounded-md inline-block mt-2">
+            {sub.formula}
+          </code>
+        </div>
+      </div>
+
+      {/* Properties */}
+      <div className="space-y-2.5 mt-4 flex-1">
+
+        {/* Molar mass */}
+        <Row icon={<Weight className="w-4 h-4 text-muted-foreground" />} label="Молярная масса">
+          {sub.molarMass != null ? `${sub.molarMass} г/моль` : "—"}
+        </Row>
+
+        {/* Color */}
+        <Row icon={<Palette className="w-4 h-4 text-muted-foreground" />} label="Цвет">
+          {colorDisplay(sub) || "—"}
+        </Row>
+
+        {/* Temperature */}
+        {temp ? (
+          <Row icon={<ThermometerSun className="w-4 h-4 text-muted-foreground" />} label={temp.label}>
+            {temp.value}
+          </Row>
+        ) : (
+          <Row icon={<ThermometerSun className="w-4 h-4 text-muted-foreground" />} label="Tпл / Tразл">
+            —
+          </Row>
+        )}
+
+        {/* Solubility */}
+        <Row icon={<Droplets className="w-4 h-4 text-primary/70" />} label="Растворимость">
+          <span>
+            {sol}
+            {sub.solubilityCode && sub.solubilityCode !== "unknown" && SOLUB_CODE_LABEL[sub.solubilityCode] && (
+              <span className="ml-1 text-xs text-muted-foreground">
+                ({SOLUB_CODE_LABEL[sub.solubilityCode]})
+              </span>
+            )}
+          </span>
+        </Row>
+
+        {/* Stability */}
+        {hasStability && (
+          <div className="pt-2 border-t border-border/40">
+            <div className="text-xs text-muted-foreground font-medium mb-1.5 flex items-center gap-1.5">
+              <FlaskConical className="w-3.5 h-3.5" />
+              Устойчивость
+            </div>
+            <div className="grid grid-cols-3 gap-1 text-xs">
+              <StabilityItem
+                icon={<Wind className="w-3 h-3" />}
+                label="воздух"
+                value={st!.air}
+              />
+              <StabilityItem
+                icon={<Sun className="w-3 h-3" />}
+                label="свет"
+                value={st!.light}
+              />
+              <StabilityItem
+                icon={<Waves className="w-3 h-3" />}
+                label="влага"
+                value={st!.moisture}
+              />
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* Footer note */}
+      {footerNote && (
+        <p className="mt-4 pt-3 border-t border-border/40 text-xs text-muted-foreground leading-relaxed">
+          {footerNote}
+        </p>
+      )}
+    </motion.div>
+  );
+}
+
+function Row({
+  icon, label, children,
+}: { icon: React.ReactNode; label: string; children: React.ReactNode }) {
+  return (
+    <div className="flex items-start gap-2.5 text-sm">
+      <span className="shrink-0 mt-0.5">{icon}</span>
+      <span className="text-muted-foreground w-28 shrink-0">{label}</span>
+      <span className="font-medium text-foreground break-words">{children}</span>
+    </div>
+  );
+}
+
+function StabilityItem({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) {
+  return (
+    <div className="flex flex-col items-center gap-0.5 bg-muted/40 rounded-lg p-1.5">
+      <span className="text-muted-foreground flex items-center gap-0.5">{icon}<span>{label}</span></span>
+      <StabilityBadge value={value} />
+    </div>
+  );
+}
+
+// ── page ──────────────────────────────────────────────────────────────────────
 
 export default function Reference() {
   const { data: substances, isLoading, error } = useGetReferenceSubstances();
@@ -10,25 +203,27 @@ export default function Reference() {
   const filtered = substances?.filter(sub =>
     (sub.name ?? "").toLowerCase().includes(search.toLowerCase()) ||
     (sub.formula ?? "").toLowerCase().includes(search.toLowerCase())
-  ) || [];
+  ) ?? [];
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      {/* Page header */}
       <div className="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
           <h1 className="text-3xl font-display font-bold text-foreground flex items-center gap-3">
-            <Database className="w-8 h-8 text-primary" /> Reference Database
+            <Database className="w-8 h-8 text-primary" />
+            Справочная база данных
           </h1>
           <p className="text-muted-foreground mt-2 max-w-2xl">
-            This database is used to cross-reference properties found in uploaded lab reports. All values are standardized at standard temperature and pressure (STP).
+            Эталонные данные для проверки отчётов. 104 вещества с актуальными данными по устойчивости, растворимости и физическим свойствам.
           </p>
         </div>
 
         <div className="relative w-full md:w-96">
           <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground" />
-          <input 
-            type="text" 
-            placeholder="Search by name or formula..." 
+          <input
+            type="text"
+            placeholder="Поиск по названию или формуле..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             className="w-full pl-10 pr-4 py-3 bg-white border border-border rounded-xl focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all shadow-sm"
@@ -36,80 +231,36 @@ export default function Reference() {
         </div>
       </div>
 
+      {/* Count badge */}
+      {!isLoading && !error && (
+        <p className="text-sm text-muted-foreground mb-6">
+          Показано {filtered.length} из {substances?.length ?? 0} веществ
+        </p>
+      )}
+
       {isLoading ? (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {[1,2,3,4,5,6].map(i => (
-            <div key={i} className="bg-card border border-border/50 rounded-2xl h-48 animate-pulse" />
+            <div key={i} className="bg-card border border-border/50 rounded-2xl h-64 animate-pulse" />
           ))}
         </div>
       ) : error ? (
         <div className="bg-destructive/10 border border-destructive/20 text-destructive p-6 rounded-2xl flex items-start gap-4">
           <AlertCircle className="w-6 h-6 shrink-0" />
           <div>
-            <h3 className="font-semibold text-lg">Failed to load database</h3>
-            <p className="opacity-80">Could not connect to the reference API. Please try again later.</p>
+            <h3 className="font-semibold text-lg">Не удалось загрузить базу данных</h3>
+            <p className="opacity-80">Нет соединения с сервером. Попробуйте позже.</p>
           </div>
         </div>
       ) : (
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filtered.length === 0 ? (
             <div className="col-span-full py-12 text-center text-muted-foreground border-2 border-dashed border-border rounded-2xl">
-              No substances found matching "{search}"
+              Ничего не найдено для «{search}»
             </div>
           ) : (
             filtered.map((sub, i) => (
-              <motion.div 
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.05 }}
-                key={sub.formula} 
-                className="bg-card rounded-2xl border border-border/60 p-6 shadow-lg shadow-black/5 hover:shadow-xl hover:border-primary/30 transition-all group relative overflow-hidden"
-              >
-                <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
-                  <span className="font-display font-bold text-6xl text-primary">{sub.formula.replace(/[^A-Za-z]/g, '')[0]}</span>
-                </div>
-                
-                <div className="flex justify-between items-start mb-4">
-                  <div>
-                    <h3 className="text-xl font-bold text-foreground">{sub.name}</h3>
-                    <code className="text-sm font-semibold text-primary px-2 py-1 bg-primary/10 rounded-md inline-block mt-2">
-                      {sub.formula}
-                    </code>
-                  </div>
-                </div>
-
-                <div className="space-y-3 mt-6">
-                  <div className="flex items-center gap-3 text-sm">
-                    <Weight className="w-4 h-4 text-muted-foreground" />
-                    <span className="text-muted-foreground w-24">Molar Mass</span>
-                    <span className="font-medium text-foreground">{sub.molarMass} g/mol</span>
-                  </div>
-                  
-                  {sub.meltingPoint !== null && (
-                    <div className="flex items-center gap-3 text-sm">
-                      <ThermometerSun className="w-4 h-4 text-muted-foreground" />
-                      <span className="text-muted-foreground w-24">Melting Pt.</span>
-                      <span className="font-medium text-foreground">{sub.meltingPoint} °C</span>
-                    </div>
-                  )}
-                  
-                  {sub.boilingPoint !== null && (
-                    <div className="flex items-center gap-3 text-sm">
-                      <ThermometerSun className="w-4 h-4 text-destructive/70" />
-                      <span className="text-muted-foreground w-24">Boiling Pt.</span>
-                      <span className="font-medium text-foreground">{sub.boilingPoint} °C</span>
-                    </div>
-                  )}
-                  
-                  {sub.solubility && (
-                    <div className="flex items-start gap-3 text-sm">
-                      <Droplets className="w-4 h-4 text-primary/70 shrink-0 mt-0.5" />
-                      <span className="text-muted-foreground w-24 shrink-0">Solubility</span>
-                      <span className="font-medium text-foreground">{sub.solubility}</span>
-                    </div>
-                  )}
-                </div>
-              </motion.div>
+              <SubstanceCard key={sub.formula} sub={sub} index={i} />
             ))
           )}
         </div>

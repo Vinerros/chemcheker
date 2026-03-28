@@ -5,6 +5,8 @@
  * Analytical Chemistry Report Checker API
  * OpenAPI spec version: 0.1.0
  */
+import type { SubstanceSolubilityWater } from "./substanceSolubilityWater";
+import type { SubstanceStability } from "./substanceStability";
 
 export interface Substance {
   /** Chemical formula (e.g. NaCl) */
@@ -12,7 +14,7 @@ export interface Substance {
   /** Common name of the substance */
   name: string;
   /**
-   * Melting point in degrees Celsius
+   * Legacy melting point field (°C); prefer meltingPointC
    * @nullable
    */
   meltingPoint?: number | null;
@@ -21,13 +23,37 @@ export interface Substance {
    * @nullable
    */
   boilingPoint?: number | null;
-  /** Appearance/color of the substance */
-  color: string;
-  /** Molar mass in g/mol */
-  molarMass: number;
   /**
-   * Solubility in water
+   * Melting point in degrees Celsius (new field)
+   * @nullable
+   */
+  meltingPointC?: number | null;
+  /**
+   * Decomposition temperature in degrees Celsius (for substances that decompose rather than melt)
+   * @nullable
+   */
+  decompositionTempC?: number | null;
+  /** Appearance/color of the substance (comma-joined if multiple) */
+  color: string;
+  /** Notes about form-dependent or context-dependent colour (e.g. anhydrous vs hydrate) */
+  colorNotes?: string;
+  /**
+   * Molar mass in g/mol
+   * @nullable
+   */
+  molarMass?: number | null;
+  /**
+   * Legacy solubility field; prefer solubilityEffective
    * @nullable
    */
   solubility?: string | null;
+  /**
+   * Best available solubility description (quantitative preferred, then qualitative)
+   * @nullable
+   */
+  solubilityEffective?: string | null;
+  /** Canonical solubility category — very_soluble | soluble | moderately_soluble | slightly_soluble | practically_insoluble | insoluble | unknown */
+  solubilityCode?: string;
+  stability?: SubstanceStability;
+  solubilityWater?: SubstanceSolubilityWater;
 }

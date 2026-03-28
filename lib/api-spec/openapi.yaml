@@ -139,6 +139,47 @@ components:
       required:
         - text
 
+    SubstanceStability:
+      type: object
+      properties:
+        air:
+          type: string
+          description: Air stability — stable | sensitive | reactive | unknown
+        light:
+          type: string
+          description: Light stability — stable | sensitive | unknown
+        moisture:
+          type: string
+          description: Moisture sensitivity — stable | hygroscopic | highly_hygroscopic | reactive | unknown
+        notes:
+          type: string
+          description: Free-text stability notes
+      required:
+        - air
+        - light
+        - moisture
+        - notes
+
+    SubstanceSolubilityWater:
+      type: object
+      properties:
+        value:
+          type: ["number", "null"]
+          description: Numerical solubility value
+        units:
+          type: string
+          description: Units for the solubility value (e.g. g/100 mL)
+        temperatureC:
+          type: number
+          description: Temperature in °C at which solubility was measured
+        qualitative:
+          type: string
+          description: Qualitative description (e.g. хорошо растворим)
+      required:
+        - units
+        - temperatureC
+        - qualitative
+
     Substance:
       type: object
       properties:
@@ -150,24 +191,42 @@ components:
           description: Common name of the substance
         meltingPoint:
           type: ["number", "null"]
-          description: Melting point in degrees Celsius
+          description: Legacy melting point field (°C); prefer meltingPointC
         boilingPoint:
           type: ["number", "null"]
           description: Boiling point in degrees Celsius
+        meltingPointC:
+          type: ["number", "null"]
+          description: Melting point in degrees Celsius (new field)
+        decompositionTempC:
+          type: ["number", "null"]
+          description: Decomposition temperature in degrees Celsius (for substances that decompose rather than melt)
         color:
           type: string
-          description: Appearance/color of the substance
+          description: Appearance/color of the substance (comma-joined if multiple)
+        colorNotes:
+          type: string
+          description: Notes about form-dependent or context-dependent colour (e.g. anhydrous vs hydrate)
         molarMass:
-          type: number
+          type: ["number", "null"]
           description: Molar mass in g/mol
         solubility:
           type: ["string", "null"]
-          description: Solubility in water
+          description: Legacy solubility field; prefer solubilityEffective
+        solubilityEffective:
+          type: ["string", "null"]
+          description: Best available solubility description (quantitative preferred, then qualitative)
+        solubilityCode:
+          type: string
+          description: Canonical solubility category — very_soluble | soluble | moderately_soluble | slightly_soluble | practically_insoluble | insoluble | unknown
+        stability:
+          $ref: "#/components/schemas/SubstanceStability"
+        solubilityWater:
+          $ref: "#/components/schemas/SubstanceSolubilityWater"
       required:
         - formula
         - name
         - color
-        - molarMass
 
     CheckIssue:
       type: object
@@ -178,7 +237,7 @@ components:
           description: Severity level of the issue
         category:
           type: string
-          enum: [reference_data, equation, calculation, originality, parsing]
+          enum: [reference_data, observations, equation, calculation, originality, parsing]
           description: Category of the check
         message:
           type: string

@@ -21,3 +21,5 @@ export * from "./originalityResult";
 export * from "./reportCheckResult";
 export * from "./reportCheckResultSummary";
 export * from "./substance";
+export * from "./substanceSolubilityWater";
+export * from "./substanceStability";

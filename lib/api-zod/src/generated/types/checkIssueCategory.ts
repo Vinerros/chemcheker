@@ -14,6 +14,7 @@ export type CheckIssueCategory =
 
 export const CheckIssueCategory = {
   reference_data: "reference_data",
+  observations: "observations",
   equation: "equation",
   calculation: "calculation",
   originality: "originality",
