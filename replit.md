@@ -107,11 +107,21 @@ React + Vite web app for automated analytical chemistry lab report checking. Ser
 
 The report checking logic is implemented in Python (`artifacts/api-server/src/python/checker.py`):
 - **Parsing**: `python-docx` for DOCX, `PyMuPDF` for PDF, plain text fallback
-- **Reference DB**: `reference_db.json` with 30 substances (formulas, melting points, colors, molar masses)
-- **Reference check**: Compares extracted melting points/colors vs database values
-- **Equation check**: Parses and counts atoms on both sides of reaction arrows
+- **Reference DB**: `reference_db.json` — 104 substances (v2 schema); 30 key substances filled with stability, meltingPointC, decompositionTempC, solubilityWater, solubilityCode, colorNotes
+- **Reference check** (`check_reference_data`): Compares extracted melting points (meltingPointC primary) and colours vs DB; colour match uses list + Russian stem matching (5-char prefix); colorNotes shown as informational context for form-dependent substances (CuSO4, CoCl2, CrCl3·6H2O, FeSO4)
+- **Observations check** (`check_observations`): NEW — uses sentence-level windowing to check stability.air/light/moisture claims and solubilityCode conflicts against student text; covers hygroscopic/non-hygroscopic, stable/reactive on air, light-sensitivity, and insoluble/soluble contradictions
+- **Equation check**: Parses and counts atoms on both sides of reaction arrows; verbose Russian diffs via `_equation_issue()`
 - **Calculation check**: Verifies arithmetic in C=n/V style expressions using sympy
 - **Originality**: Cosine similarity vs template report fragments
+
+DB schema fields (per substance): `id`, `formula`, `name_ru`, `color` (list), `colorNotes`, `stability{air/light/moisture/notes}`, `meltingPointC`, `decompositionTempC`, `solubilityWater{value/units/temperatureC/qualitative}`, `solubilityCode`
+
+Stability canonical values:
+- `air`: `stable` | `sensitive` | `reactive`
+- `light`: `stable` | `sensitive`
+- `moisture`: `stable` | `hygroscopic` | `highly_hygroscopic` | `reactive`
+
+solubilityCode values: `very_soluble` | `soluble` | `moderately_soluble` | `slightly_soluble` | `practically_insoluble` | `insoluble` | `unknown`
 
 Node.js routes in `artifacts/api-server/src/routes/`:
 - `reports.ts`: POST `/api/reports/check` (file upload via multer), POST `/api/reports/check-text`

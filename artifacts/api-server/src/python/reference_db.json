@@ -102,7 +102,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "oxygen",
@@ -134,7 +136,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sulfur",
@@ -166,7 +170,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "glucose",
@@ -198,7 +204,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "hydrochloric_acid",
@@ -230,7 +238,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sulfuric_acid",
@@ -262,7 +272,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "acetic_acid",
@@ -295,7 +307,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "phosphoric_acid",
@@ -327,7 +341,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "hydrogen_peroxide",
@@ -360,7 +376,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sodium_hydroxide",
@@ -381,7 +399,7 @@
       "hazard": "коррозионная",
       "notes": "Сильное основание.",
       "stability": {
-        "air": "reacts",
+        "air": "reactive",
         "light": "stable",
         "moisture": "highly_hygroscopic",
         "notes": "Активно поглощает CO₂ и влагу из воздуха; при растворении сильно выделяет тепло"
@@ -393,7 +411,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_hydroxide",
@@ -413,7 +433,7 @@
       "hazard": "коррозионная",
       "notes": "Сильное основание.",
       "stability": {
-        "air": "reacts",
+        "air": "reactive",
         "light": "stable",
         "moisture": "highly_hygroscopic",
         "notes": "Поглощает CO₂ и влагу из воздуха; при растворении сильно выделяет тепло"
@@ -425,7 +445,9 @@
         "units": "g/100 mL",
         "temperatureC": 25,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_chloride",
@@ -457,7 +479,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sodium_chloride",
@@ -489,7 +513,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "ammonium_chloride",
@@ -521,7 +547,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_nitrate",
@@ -553,7 +581,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sodium_nitrate",
@@ -585,7 +615,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver_nitrate",
@@ -619,7 +651,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "lead_nitrate",
@@ -651,7 +685,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "cobalt_chloride",
@@ -684,7 +720,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": "Безводная форма (CoCl₂) синяя. Гексагидрат (CoCl₂·6H₂O) розовый; используется как индикатор влажности (розовый→синий при сушке)."
     },
     {
       "id": "iron2_chloride",
@@ -717,7 +755,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron3_chloride",
@@ -752,7 +792,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "manganese2_sulfate",
@@ -784,7 +826,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "iron2_sulfate",
@@ -816,7 +860,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": "Кристаллогидрат FeSO₄·7H₂O зеленоватый. При окислении на воздухе (Fe²⁺→Fe³⁺) поверхность буреет."
     },
     {
       "id": "zinc_sulfate",
@@ -848,7 +894,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "nickel_sulfate",
@@ -880,7 +928,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "copper_sulfate",
@@ -914,7 +964,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": "Безводная форма (CuSO₄) белая, гигроскопична. Пентагидрат (CuSO₄·5H₂O, медный купорос) ярко-синий."
     },
     {
       "id": "barium_chloride",
@@ -946,7 +998,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "calcium_chloride",
@@ -978,7 +1032,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "sodium_carbonate",
@@ -1011,7 +1067,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_thiocyanate",
@@ -1043,7 +1101,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_iodide",
@@ -1064,7 +1124,7 @@
       "hazard": "раздражающее",
       "notes": "На свету может желтеть.",
       "stability": {
-        "air": "slightly_sensitive",
+        "air": "sensitive",
         "light": "sensitive",
         "moisture": "hygroscopic",
         "notes": "На воздухе и на свету медленно желтеет/буреет из-за выделения I₂"
@@ -1076,7 +1136,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "очень хорошо растворим"
-      }
+      },
+      "solubilityCode": "very_soluble",
+      "colorNotes": ""
     },
     {
       "id": "lead2_iodide",
@@ -1110,7 +1172,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "практически нерастворим"
-      }
+      },
+      "solubilityCode": "practically_insoluble",
+      "colorNotes": ""
     },
     {
       "id": "lead2_acetate",
@@ -1143,7 +1207,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead4_oxide",
@@ -1177,7 +1243,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead2_sulfate",
@@ -1209,7 +1277,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead_chromate",
@@ -1242,7 +1312,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "silver_chromate",
@@ -1264,7 +1336,7 @@
       "notes": "Осадок.",
       "stability": {
         "air": "stable",
-        "light": "slightly_sensitive",
+        "light": "sensitive",
         "moisture": "stable",
         "notes": "Кирпично-красный осадок; индикатор в методе Мора; слегка чувствителен к свету"
       },
@@ -1275,7 +1347,9 @@
         "units": "g/100 mL",
         "temperatureC": 25,
         "qualitative": "практически нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "chromium3_chloride_hexahydrate",
@@ -1309,7 +1383,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": "Гексагидрат существует в зелёной и фиолетовой координационных формах; оба цвета допустимы."
     },
     {
       "id": "chromium3_phosphate",
@@ -1342,7 +1418,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "chromium3_hydroxide",
@@ -1375,7 +1453,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_phosphate",
@@ -1407,7 +1487,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_dichromate",
@@ -1440,7 +1522,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sodium_chromate",
@@ -1472,7 +1556,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_permanganate",
@@ -1505,7 +1591,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sodium_manganate",
@@ -1537,7 +1625,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_manganate",
@@ -1569,7 +1659,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "manganese_dioxide",
@@ -1603,7 +1695,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "manganese3_phosphate",
@@ -1636,7 +1730,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "barium_dichromate",
@@ -1669,7 +1765,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "ammonium_oxalate",
@@ -1702,7 +1800,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "умеренно растворим"
-      }
+      },
+      "solubilityCode": "moderately_soluble",
+      "colorNotes": ""
     },
     {
       "id": "barium_oxalate",
@@ -1734,7 +1834,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "практически нерастворим"
-      }
+      },
+      "solubilityCode": "practically_insoluble",
+      "colorNotes": ""
     },
     {
       "id": "calcium_oxalate",
@@ -1766,7 +1868,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "sodium_cobaltinitrite",
@@ -1799,7 +1903,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_sodium_cobaltinitrite",
@@ -1831,7 +1937,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_tetraiodomercurate",
@@ -1865,7 +1973,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "ammonium_iron2_sulfate",
@@ -1898,7 +2008,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium_ferricyanide",
@@ -1932,7 +2044,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_ferrocyanide",
@@ -1965,7 +2079,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "хорошо растворим"
-      }
+      },
+      "solubilityCode": "soluble",
+      "colorNotes": ""
     },
     {
       "id": "potassium_iron3_ferrocyanide",
@@ -1997,7 +2113,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "potassium2_iron2_ferricyanide",
@@ -2029,7 +2147,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron3_ferrocyanide",
@@ -2061,7 +2181,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "iron2_ferricyanide",
@@ -2093,7 +2215,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": "нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "manganese2_ferrocyanide",
@@ -2126,7 +2250,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "manganese3_ferricyanide",
@@ -2159,7 +2285,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "cobalt2_ferrocyanide",
@@ -2192,7 +2320,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "cobalt3_ferricyanide",
@@ -2225,7 +2355,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "zinc_ferrocyanide",
@@ -2258,7 +2390,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "nickel_ferrocyanide",
@@ -2290,7 +2424,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "nickel3_ferricyanide",
@@ -2323,7 +2459,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper2_ferrocyanide",
@@ -2355,7 +2493,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper3_ferricyanide",
@@ -2387,7 +2527,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver3_ferricyanide",
@@ -2419,7 +2561,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver4_ferrocyanide",
@@ -2452,7 +2596,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead2_ferrocyanide",
@@ -2484,7 +2630,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead3_ferricyanide",
@@ -2516,7 +2664,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper2_thiocyanate",
@@ -2549,7 +2699,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron3_acetate",
@@ -2582,7 +2734,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "cobalt_carbonate",
@@ -2615,7 +2769,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "lead_sulfide",
@@ -2647,7 +2803,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver_chloride",
@@ -2679,7 +2837,9 @@
         "units": "g/100 mL",
         "temperatureC": 25,
         "qualitative": "практически нерастворим"
-      }
+      },
+      "solubilityCode": "insoluble",
+      "colorNotes": ""
     },
     {
       "id": "silver_bromide",
@@ -2712,7 +2872,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver_iodide",
@@ -2745,7 +2907,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "barium_sulfate",
@@ -2777,7 +2941,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "calcium_carbonate",
@@ -2810,7 +2976,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "barium_carbonate",
@@ -2842,7 +3010,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper_hydroxide",
@@ -2874,7 +3044,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron2_hydroxide",
@@ -2906,7 +3078,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron3_hydroxide",
@@ -2938,7 +3112,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "aluminum_hydroxide",
@@ -2970,7 +3146,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "zinc_hydroxide",
@@ -3002,7 +3180,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "nickel_hydroxide",
@@ -3034,7 +3214,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "cobalt_hydroxide",
@@ -3067,7 +3249,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "manganese_hydroxide",
@@ -3100,7 +3284,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper2_oxide",
@@ -3132,7 +3318,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "copper1_oxide",
@@ -3165,7 +3353,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron2_oxide",
@@ -3197,7 +3387,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "iron3_oxide",
@@ -3229,7 +3421,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "zinc_oxide",
@@ -3261,7 +3455,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "aluminum_oxide",
@@ -3293,7 +3489,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "carbon_dioxide",
@@ -3325,7 +3523,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "sulfur_dioxide",
@@ -3357,7 +3557,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "ammonia",
@@ -3389,7 +3591,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "ammonium_hydroxide",
@@ -3421,7 +3625,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     },
     {
       "id": "silver_oxide",
@@ -3454,7 +3660,9 @@
         "units": "g/100 mL",
         "temperatureC": 20,
         "qualitative": ""
-      }
+      },
+      "solubilityCode": "unknown",
+      "colorNotes": ""
     }
   ],
   "template_reports": [
