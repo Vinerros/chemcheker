@@ -90,18 +90,18 @@
       "hazard": "низкая",
       "notes": "Растворитель.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
         "notes": ""
       },
-      "meltingPointC": null,
+      "meltingPointC": 0,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "растворитель"
       },
       "solubilityCode": "unknown",
       "colorNotes": "",
@@ -125,20 +125,20 @@
       "hazard": "окислитель",
       "notes": "Газ.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Газ при н.у.; сжижается при −183 °C; поддерживает горение"
       },
-      "meltingPointC": null,
+      "meltingPointC": -219,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "малорастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "slightly_soluble",
       "colorNotes": "",
       "molarMass": 31.998
     },
@@ -160,20 +160,20 @@
       "hazard": "горючее вещество",
       "notes": "При нагревании плавится, темнеет, становится вязкой.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Ромбическая (α) форма устойчива при к.т.; молекулярная формула S₈"
       },
-      "meltingPointC": null,
+      "meltingPointC": 113,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворима в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "insoluble",
       "colorNotes": "",
       "molarMass": 32.06
     },
@@ -195,20 +195,20 @@
       "hazard": "низкая",
       "notes": "Восстановитель.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "α-D-глюкоза Tпл 146 °C, β-D-глюкоза Tпл 150 °C; при длительном нагреве карамелизуется"
       },
-      "meltingPointC": null,
+      "meltingPointC": 146,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворима в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 180.156
     },
@@ -230,20 +230,20 @@
       "hazard": "коррозионная",
       "notes": "Сильная кислота.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Хлороводород — газ (Ткип −85 °C); концентрированный водный р-р «дымит» на воздухе из-за испарения HCl"
       },
-      "meltingPointC": null,
+      "meltingPointC": -114,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "смешивается с водой"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 36.458
     },
@@ -265,20 +265,20 @@
       "hazard": "коррозионная",
       "notes": "Концентрированная кислота опасна.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Сильный водопоглотитель; при растворении в воде выделяет большое кол-во теплоты — лить кислоту в воду, не наоборот"
       },
-      "meltingPointC": null,
-      "decompositionTempC": null,
+      "meltingPointC": 10,
+      "decompositionTempC": 337,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "смешивается с водой"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 98.072
     },
@@ -301,20 +301,20 @@
       "hazard": "раздражающее",
       "notes": "Слабая кислота.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Чистая «ледяная» уксусная кислота замерзает при 16.6 °C; резкий характерный запах"
       },
-      "meltingPointC": null,
+      "meltingPointC": 17,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "смешивается с водой"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 60.052
     },
@@ -336,20 +336,20 @@
       "hazard": "коррозионная",
       "notes": "Средней силы кислота.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Чистая H₃PO₄ — бесцветные кристаллы (Tпл 42 °C); технический продукт — сиропообразная жидкость"
       },
-      "meltingPointC": null,
+      "meltingPointC": 42,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "смешивается с водой"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 97.994
     },
@@ -372,10 +372,10 @@
       "hazard": "окислитель",
       "notes": "Нестойкое вещество.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Разлагается на H₂O + O₂ под действием света, щелочей и катализаторов (Mn²⁺, Fe³⁺, MnO₂); хранят в тёмной таре"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -383,9 +383,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "смешивается с водой"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 34.014
     },
@@ -478,20 +478,20 @@
       "hazard": "низкая",
       "notes": "Типичная растворимая соль.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
         "notes": ""
       },
-      "meltingPointC": null,
+      "meltingPointC": 770,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 74.548
     },
@@ -513,20 +513,20 @@
       "hazard": "низкая",
       "notes": "Растворимая соль.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
         "notes": ""
       },
-      "meltingPointC": null,
+      "meltingPointC": 801,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 58.44
     },
@@ -548,20 +548,20 @@
       "hazard": "раздражающее",
       "notes": "Соль аммония.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Возгоняется при 338 °C без плавления: NH₄Cl → NH₃↑ + HCl↑"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 338,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 53.489
     },
@@ -583,20 +583,20 @@
       "hazard": "окислитель",
       "notes": "Окислитель.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Выше ~400 °C разлагается с выделением O₂; сильный окислитель в расплаве"
       },
-      "meltingPointC": null,
-      "decompositionTempC": null,
+      "meltingPointC": 334,
+      "decompositionTempC": 400,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 101.102
     },
@@ -618,20 +618,20 @@
       "hazard": "окислитель",
       "notes": "Окислитель.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Слабо гигроскопичен; плавится при 307 °C; выше ~380 °C разлагается до NaNO₂ + O₂"
       },
-      "meltingPointC": null,
-      "decompositionTempC": null,
+      "meltingPointC": 307,
+      "decompositionTempC": 380,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 84.994
     },
@@ -1586,20 +1586,20 @@
       "hazard": "токсично",
       "notes": "Cr(VI), опасен.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "hygroscopic",
+        "notes": "Токсичен и канцерогенен (Cr⁶⁺); в кислой среде переходит в Na₂Cr₂O₇ (оранжевый)"
       },
-      "meltingPointC": null,
+      "meltingPointC": 792,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "очень хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "very_soluble",
       "colorNotes": "",
       "molarMass": 161.972
     },
@@ -1622,20 +1622,20 @@
       "hazard": "окислитель",
       "notes": "Сильный окислитель.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Сильный окислитель; на свету медленно разлагается; выше 240 °C: 2KMnO₄ → K₂MnO₄ + MnO₂ + O₂↑"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 240,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 158.032
     },
@@ -1692,10 +1692,10 @@
       "hazard": "окислитель",
       "notes": "Соль Mn(VI).",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "sensitive",
+        "light": "stable",
+        "moisture": "reactive",
+        "notes": "Нестабилен: в нейтральной/кислой среде диспропорционирует: 3MnO₄²⁻ + 2H₂O → 2MnO₄⁻ + MnO₂↓ + 4OH⁻; устойчив только в щелочной среде"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -1703,9 +1703,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 197.13
     },
@@ -1729,20 +1729,20 @@
       "hazard": "раздражающее",
       "notes": "Тёмный осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Катализатор разложения H₂O₂ и KClO₃; природный минерал пиролюзит; выше 535 °C → Mn₂O₃"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 535,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "нерастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "insoluble",
       "colorNotes": "",
       "molarMass": 86.936
     },
@@ -1978,10 +1978,10 @@
       "hazard": "токсично",
       "notes": "Жёлтый осадок на K+.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Аналитический осадок для обнаружения K⁺; выпадает в виде жёлтого кристаллического осадка при добавлении Na₃[Co(NO₂)₆] к раствору K⁺"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -1989,9 +1989,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "малорастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "slightly_soluble",
       "colorNotes": "",
       "molarMass": 420.041
     },
@@ -2015,10 +2015,10 @@
       "hazard": "очень токсично",
       "notes": "Ртутный комплекс.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "sensitive",
+        "moisture": "stable",
+        "notes": "Реактив Несслера (р-р в KOH); с NH₃ даёт оранжево-бурый осадок [Hg₂N]I·H₂O; крайне токсичен (Hg)"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2026,9 +2026,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 786.404
     },
@@ -2051,10 +2051,10 @@
       "hazard": "раздражающее",
       "notes": "Устойчивая соль Fe(II).",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "sensitive",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Соль Мора — двойная соль; Fe²⁺ медленно окисляется до Fe³⁺ на воздухе; устойчивее к окислению, чем FeSO₄; гексагидрат (NH₄)₂Fe(SO₄)₂·6H₂O"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2062,9 +2062,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "хорошо растворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 284.035
     },
@@ -2762,10 +2762,10 @@
       "hazard": "токсично",
       "notes": "Осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Cu²⁺ + 2SCN⁻ → неустойчивый Cu(SCN)₂, немедленно восстанавливающийся до белого CuSCN; наблюдаемый осадок — CuSCN"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2773,9 +2773,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "практически нерастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "insoluble",
       "colorNotes": "",
       "molarMass": 179.702
     },
@@ -2798,10 +2798,10 @@
       "hazard": "раздражающее",
       "notes": "Раствор.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "reactive",
+        "notes": "Сильно гидролизуется: в р-ре образуются гидроксоацетатные комплексы Fe(III), отсюда красно-бурая окраска"
       },
       "meltingPointC": null,
       "decompositionTempC": null,
@@ -2809,9 +2809,9 @@
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "растворим в воде (гидролизуется)"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "soluble",
       "colorNotes": "",
       "molarMass": 232.977
     },
@@ -2834,20 +2834,20 @@
       "hazard": "токсично",
       "notes": "Осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Разлагается ~400 °C: CoCO₃ → CoO + CO₂↑; растворяется в кислотах"
       },
       "meltingPointC": null,
-      "decompositionTempC": null,
+      "decompositionTempC": 400,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "практически нерастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "practically_insoluble",
       "colorNotes": "",
       "molarMass": 118.941
     },
@@ -2869,20 +2869,20 @@
       "hazard": "токсично",
       "notes": "Чёрный осадок.",
       "stability": {
-        "air": "unknown",
-        "light": "unknown",
-        "moisture": "unknown",
-        "notes": ""
+        "air": "stable",
+        "light": "stable",
+        "moisture": "stable",
+        "notes": "Природный минерал галенит; при горении на воздухе окисляется до PbSO₄"
       },
-      "meltingPointC": null,
+      "meltingPointC": 1114,
       "decompositionTempC": null,
       "solubilityWater": {
         "value": null,
         "units": "g/100 mL",
         "temperatureC": 20,
-        "qualitative": ""
+        "qualitative": "практически нерастворим в воде"
       },
-      "solubilityCode": "unknown",
+      "solubilityCode": "insoluble",
       "colorNotes": "",
       "molarMass": 239.26
     },
